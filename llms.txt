@@ -1,8 +1,8 @@
 # MailFix
 
-> MailFix (mailfix.vercel.app) is a free, no-signup suite of AI-powered tools and calculators built specifically for Indian professionals. It covers salary and tax calculations (FY 2025-26), HR document generation, utility tools, and AI writing assistants — calculators and utility tools run in the browser, while the six AI writing tools send the text you enter to a third-party LLM API (NVIDIA NIM) through a Vercel serverless function.
+> MailFix (mailfix.vercel.app) is a free suite of AI-assisted writing tools, salary and tax calculators, employment guides, and browser-based document utilities for people in India. Calculators and document utilities generally process inputs in the browser; the AI writing tools send the text needed to generate a response to a configured third-party AI provider through a MailFix serverless function. See the Privacy Policy for current data-handling details.
 
-MailFix is made for salaried employees, small business owners, freelancers, students, and government workers in India. Every tool is free, instant, and works without creating an account. Financial calculators use current FY 2025-26 tax slabs and Indian-specific rules (PF, HRA, professional tax, GST, 7th Pay Commission).
+MailFix covers Indian workplace communication, salary structure, payroll estimates, tax-year-specific calculations, government-pay scenarios, PDF/image utilities and everyday tools. Each calculator page should be treated as the source of truth for its current assumptions, tax year, formula, limitations and references. Outputs are estimates, not official determinations or professional advice.
 
 ## AI Writing Tools
 
@@ -15,11 +15,16 @@ MailFix is made for salaried employees, small business owners, freelancers, stud
 
 ## Salary & Tax Calculators
 
+- [Salary Breakup Calculator](https://mailfix.vercel.app/salary-breakup-calculator): Model an illustrative CTC structure with basic pay, HRA, variable pay, employer PF, gratuity and benefits. Confirm assumptions against the employer's offer or payroll policy.
+- [Full and Final Settlement Calculator](https://mailfix.vercel.app/full-and-final-settlement): Estimate final salary, leave encashment, gratuity and other settlement components using user-entered assumptions. Check eligibility and applicable rules before relying on a result.
+- [Job Offer Comparison](https://mailfix.vercel.app/job-offer-comparison): Compare fixed cash, variable pay, joining or retention bonuses, employer benefits and estimated living costs across two offers.
+- [Salary Slip Calculator](https://mailfix.vercel.app/salary-slip-calculator): Prepare an illustrative salary-slip breakdown from entered earnings and deductions; it is not an employer-issued payslip.
+
 - [Notice Period Buyout Calculator](https://mailfix.vercel.app/notice-period-calculator): Calculates exact notice period buyout recovery amount for Indian corporate and IT employees. Supports Basic vs Gross salary formulas, 30 vs 26-day per-day rates, leave encashment offset, CBIC 18% GST rules, and auto-drafts HR early release emails.
 - [SIP & Step-Up Calculator](https://mailfix.vercel.app/sip-calculator): Mutual fund SIP and annual step-up compounding calculator for India. Computes total invested capital, estimated returns, inflation-adjusted value, and Budget 2024-25 revised Section 112A LTCG tax (₹1.25L exemption + 12.5% tax).
 - [NPS Pension & Corpus Calculator](https://mailfix.vercel.app/nps-calculator): Projects National Pension System Tier 1 retirement corpus, 60% tax-free lump sum withdrawal under Section 10(12A), lifetime monthly annuity pension, and annual Section 80CCD(1B) ₹50,000 extra tax saving.
 
-- [CTC to In-Hand Salary Calculator](https://mailfix.vercel.app/ctc-calculator): Calculates exact monthly take-home salary from annual CTC. Accounts for PF (12% of basic), professional tax, HRA, and income tax under New or Old regime. FY 2025-26 slabs. Shows itemised deduction breakdown.
+- [CTC to In-Hand Salary Calculator](https://mailfix.vercel.app/ctc-calculator): Calculates exact monthly take-home salary from annual CTC. Accounts for PF (12% of basic), professional tax, HRA, and income tax under New or Old regime. the tax year stated on the tool page slabs. Shows itemised deduction breakdown.
 - [HRA Exemption Calculator](https://mailfix.vercel.app/hra-calculator): Computes tax-free HRA under Section 10(13A). Uses the minimum-of-three formula: actual HRA, 50%/40% of basic (metro/non-metro), rent paid minus 10% of basic. FY 2025-26.
 - [Old vs New Tax Regime Calculator (ITR)](https://mailfix.vercel.app/itr-calculator): Side-by-side tax comparison for FY 2025-26. New Regime: ₹12 lakh effectively tax-free after 87A rebate. Old Regime: supports 80C, HRA, 80D, home loan deductions. Recommends better regime.
 - [City Salary Comparison](https://mailfix.vercel.app/city-compare): Compares purchasing power of salaries across Indian cities. Normalises for cost of living — rent, food, transport — across Tier-1 metros, Tier-2 cities, and smaller urban centres.
@@ -38,6 +43,9 @@ MailFix is made for salaried employees, small business owners, freelancers, stud
 
 ## Document Generators & PDF Utilities
 
+- [PDF to Images Converter](https://mailfix.vercel.app/pdf-to-image): Render PDF pages as JPG or PNG images and download them together in a ZIP file. Processing runs in the browser.
+- [Images to PDF Converter](https://mailfix.vercel.app/image-to-pdf): Combine one or more JPG, PNG or WebP images into a PDF, reorder pages and choose page size, orientation and margins. Processing runs in the browser.
+
 - [Form 12BB Generator](https://mailfix.vercel.app/form-12bb): Free official Form 12BB investment declaration under Rule 26C for employer payroll TDS. Includes HRA landlord PAN verification, Section 24b home loan interest, and Chapter VI-A deductions (80C, 80D, 80CCD 1B). Instant printable A4 format and copyable text for HRMS portals.
 
 - [GST Invoice Generator](https://mailfix.vercel.app/gst-invoice): Generates valid GST tax invoices with GSTIN, HSN codes, CGST/SGST (intrastate) and IGST (interstate) breakdown. Print or download as PDF. Covers all GST rates (5%, 12%, 18%, 28%).
@@ -45,9 +53,11 @@ MailFix is made for salaried employees, small business owners, freelancers, stud
 
 ## Other Pages
 
-- [Privacy Policy](https://mailfix.vercel.app/privacy): No user accounts. Text entered in AI tools is sent to the NVIDIA NIM LLM API for processing and is not stored by MailFix. Analytics via Google Analytics only. Ad-supported via Google AdSense.
+- [Privacy Policy](https://mailfix.vercel.app/privacy): No user accounts. Text entered in AI tools is sent to the NVIDIA NIM LLM API for processing and is not stored by MailFix. Analytics technologies may be used as described in the Privacy Policy. Ad-supported via Google AdSense.
 
 ## About MailFix
+
+- [About, Methodology & Editorial Standards](https://mailfix.vercel.app/about): Explains the purpose of the tools, calculation assumptions, source preferences, privacy boundaries and correction process.
 
 - **Domain**: mailfix.vercel.app
 - **Audience**: Indian salaried professionals, small business owners, freelancers, government employees, students
@@ -61,7 +71,7 @@ MailFix is made for salaried employees, small business owners, freelancers, stud
 
 - [Income Tax Slabs FY 2025-26 — New & Old Regime](https://mailfix.vercel.app/income-tax-slabs): Complete income tax slab tables for FY 2025-26 (AY 2026-27). New regime: 0% up to ₹4L, 5% up to ₹8L, 10% up to ₹12L, effectively ₹0 tax due to 87A rebate for income ≤₹12L. Old regime: 5%/20%/30% slabs with full deductions. Surcharge rates for income above ₹50L. 4% health and education cess. Side-by-side comparison table by income level.
 - [How CTC is Calculated in India](https://mailfix.vercel.app/how-ctc-is-calculated): Explains every CTC component — basic salary (40-50% of CTC), HRA (40-50% of basic), special allowance, employer PF (12% of basic), gratuity (4.81% of basic), variable pay/bonus. Includes a real ₹10 LPA salary breakdown table showing CTC vs gross vs in-hand. Explains why CTC is always higher than take-home.
-- [New vs Old Tax Regime — FY 2025-26 Comparison](https://mailfix.vercel.app/new-vs-old-tax-regime): Detailed comparison with break-even analysis at ₹3.75 lakh deductions. Tax comparison tables for incomes from ₹8L to ₹30L. Lists all deductions available only in Old Regime (80C, HRA, 24b, 80D). Explains switching rules for salaried vs business income earners.
+- [New vs Old Tax Regime — tax-year-specific Comparison](https://mailfix.vercel.app/new-vs-old-tax-regime): Detailed comparison with break-even analysis at ₹3.75 lakh deductions. Tax comparison tables for incomes from ₹8L to ₹30L. Lists all deductions available only in Old Regime (80C, HRA, 24b, 80D). Explains switching rules for salaried vs business income earners.
 - [What is Form 16](https://mailfix.vercel.app/what-is-form-16): Complete guide to Form 16 for salaried employees. Explains Part A (TRACES-generated, quarter-wise TDS) vs Part B (employer-generated, salary and deduction breakdown). Step-by-step guide to using Form 16 to file ITR. What to do if employer hasn't issued Form 16. Difference between Form 16, 16A, and 16B.
 - [Professional Tax in India by State](https://mailfix.vercel.app/professional-tax-india): State-wise professional tax slab tables for Maharashtra (₹2,500/year), Karnataka (up to ₹2,400), West Bengal, Tamil Nadu, Andhra Pradesh, Telangana, Gujarat, Kerala. Lists states with zero professional tax (Delhi, UP, Rajasthan, Haryana, MP, Bihar, etc.). Notes Maharashtra women exemption up to ₹25,000/month.
 - [Salary & Payslip Terms Glossary](https://mailfix.vercel.app/salary-glossary): Plain-language definitions of 30+ salary and tax terms: CTC, Gross Salary, In-Hand, TDS, EPF, EPS, ESOP, FBP, Form 16, Form 26AS, Gratuity, HRA, ITR, LTA, NPS, Professional Tax, Standard Deduction, Surcharge, TAN, UAN, Variable Pay. Cross-linked to relevant calculators and guides.
