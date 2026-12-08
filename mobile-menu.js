@@ -1,6 +1,10 @@
 /* MailFix shared mobile drawer + Ctrl+K Quick Tool Search */
 (function(){
   var TOOLS=[
+    {t:'🪄 AI Background Remover (Transparent PNG)',u:'/remove-background',c:'Client AI',k:'bg remover cutout transparent png white passport'},
+    {t:'✨ Image to Prompt Generator',u:'/image-to-prompt',c:'AI Studio',k:'image to prompt midjourney flux describe photo'},
+    {t:'🔄 Image Converter (JPG, PNG & WebP)',u:'/image-converter',c:'Client Image',k:'convert jpg png webp format'},
+    {t:'📐 Social & Custom Image Resizer',u:'/image-resizer',c:'Client Image',k:'resize pixels instagram youtube banner passport'},
     {t:'🧾 GST Invoice Generator (Tax Bill, UPI QR & PDF)',u:'/gst-invoice',c:'Business',k:'gst bill invoice tax hsn sac cgst sgst igst pdf upi'},
     {t:'📑 Merge PDF Files Online',u:'/merge-pdf',c:'Client PDF',k:'combine join pdf files browser'},
     {t:'✂️ Split PDF & Extract Pages',u:'/split-pdf',c:'Client PDF',k:'extract pages range zip pdf'},
@@ -165,7 +169,11 @@
       '<a href="/merge-pdf" class="mobile-menu-link">📑 Merge PDF</a>'+
       '<a href="/split-pdf" class="mobile-menu-link">✂️ Split PDF</a>'+
       '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
+      '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
+      '<a href="/image-to-prompt" class="mobile-menu-link">✨ Image to Prompt</a>'+
       '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
+      '<a href="/image-converter" class="mobile-menu-link">🔄 Image Converter</a>'+
+      '<a href="/image-resizer" class="mobile-menu-link">📐 Image Resizer</a>'+
       '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
       '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
       '<a href="/photo-resizer" class="mobile-menu-link">📐 Exam Photo Resizer</a>'+

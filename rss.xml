@@ -108,5 +108,19 @@
       <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
       <description>Shrink JPG, PNG & WebP photos and convert formats locally inside your browser with batch ZIP download.</description>
     </item>
+    <item>
+      <title>Client-Side AI Background Remover & Image to Prompt Studio</title>
+      <link>https://mailfix.vercel.app/remove-background</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/remove-background#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Cut out subjects locally inside your browser for transparent PNGs or passport backdrops, plus generate editable prompts from any image.</description>
+    </item>
+    <item>
+      <title>Batch Image Converter & Social Media Resizer (Client-Side)</title>
+      <link>https://mailfix.vercel.app/image-converter</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/image-converter#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Convert JPG, PNG & WebP in bulk and resize images to Instagram, YouTube, LinkedIn, or custom pixel dimensions locally.</description>
+    </item>
   </channel>
 </rss>

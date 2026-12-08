@@ -112,3 +112,7 @@ All 8th CPC calculations are scenario estimates. Do not treat future factors, pa
 - [Split PDF & Extract Pages](https://mailfix.vercel.app/split-pdf): Extract PDF page ranges or split every page into a ZIP locally.
 - [Compress PDF Online](https://mailfix.vercel.app/compress-pdf): Shrink PDF file size for government portals and email 100% locally.
 - [Image Compressor & Converter](https://mailfix.vercel.app/image-compressor): Batch compress JPG, PNG, WebP images and convert formats locally.
+- [AI Background Remover](https://mailfix.vercel.app/remove-background): Remove backgrounds locally in your browser and export transparent PNG or solid color backdrops.
+- [Image to Prompt Generator](https://mailfix.vercel.app/image-to-prompt): Turn reference images into editable Midjourney/Flux prompts via local palette analysis or consented AI Vision.
+- [JPG, PNG & WebP Image Converter](https://mailfix.vercel.app/image-converter): Batch convert between JPG, PNG, and WebP locally.
+- [Social & Custom Image Resizer](https://mailfix.vercel.app/image-resizer): Resize images to exact pixel dimensions or social media presets locally.
