@@ -22,3 +22,21 @@ body.mobile-menu-open{overflow:hidden}
 }
 @media(min-width:769px){.mobile-menu-toggle,.mobile-menu-panel{display:none!important}}
 @media(prefers-reduced-motion:reduce){.mobile-menu-panel,.mobile-menu-toggle{transition:none!important}}
+
+/* MailFix Ctrl+K Command Palette */
+.mf-search-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;background:#fff;color:#1e1317;border:2px solid #1e1317;border-radius:9px;box-shadow:2px 2px 0 #1e1317;font:700 12px/1 'Plus Jakarta Sans',sans-serif;cursor:pointer;white-space:nowrap}
+.mf-search-btn:hover{background:#e3e9df}
+.mf-search-kbd{font-size:10px;font-weight:800;padding:2px 5px;border:1px solid #9aa796;border-radius:4px;background:#eff2ec;color:#525d52}
+@media(max-width:768px){.mf-search-kbd{display:none}.mf-search-btn{padding:6px 9px;font-size:11px}}
+.mf-cmd-backdrop{position:fixed;inset:0;z-index:9999;background:rgba(30,19,23,.56);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;padding:8vh 16px 24px}
+.mf-cmd-backdrop.is-open{display:flex}
+.mf-cmd-modal{width:100%;max-width:600px;background:#fcfdfb;border:3px solid #1e1317;border-radius:16px;box-shadow:6px 6px 0 #1e1317;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif}
+.mf-cmd-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:2px solid #1e1317;background:#e3e9df}
+.mf-cmd-input{flex:1;min-width:0;border:2px solid #1e1317;border-radius:10px;padding:10px 12px;font:700 14px 'Plus Jakarta Sans',sans-serif;background:#fff;color:#191718;outline:none}
+.mf-cmd-input:focus{border-color:#6e1e33}
+.mf-cmd-close{padding:8px 11px;border:2px solid #1e1317;border-radius:8px;background:#fff;font:800 12px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.mf-cmd-list{max-height:56vh;overflow-y:auto;padding:10px}
+.mf-cmd-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;border:1.5px solid transparent;text-decoration:none;color:#191718;font-size:13.5px;font-weight:700}
+.mf-cmd-item:hover,.mf-cmd-item.is-active{background:#e3e9df;border-color:#1e1317}
+.mf-cmd-cat{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#6e1e33;background:#fff;border:1px solid #c3cec0;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.mf-cmd-foot{padding:8px 16px;border-top:1.5px solid #c3cec0;background:#f7f9f5;font-size:11px;font-weight:700;color:#525d52;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}

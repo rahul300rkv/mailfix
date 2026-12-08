@@ -106,3 +106,9 @@ MailFix covers Indian workplace communication, salary structure, payroll estimat
 - [8th Pay Commission DA and DR: Difference, Merger Questions and Calculation](https://mailfix.vercel.app/8th-pay-commission-da-dr-guide): Learn the difference between dearness allowance and dearness relief, and why future treatment must follow orders.
 
 All 8th CPC calculations are scenario estimates. Do not treat future factors, pay-matrix cells, allowance rates, minimum pay, pension formulas or arrears periods as official unless confirmed by government notification or order.
+
+## Client-Side PDF & Image Utilities
+- [Merge PDF Online](https://mailfix.vercel.app/merge-pdf): Combine and reorder multiple PDF documents 100% locally in your browser.
+- [Split PDF & Extract Pages](https://mailfix.vercel.app/split-pdf): Extract PDF page ranges or split every page into a ZIP locally.
+- [Compress PDF Online](https://mailfix.vercel.app/compress-pdf): Shrink PDF file size for government portals and email 100% locally.
+- [Image Compressor & Converter](https://mailfix.vercel.app/image-compressor): Batch compress JPG, PNG, WebP images and convert formats locally.

@@ -5,7 +5,7 @@
     <link>https://mailfix.vercel.app/</link>
     <description>Latest salary calculators, career tools, tax exemption calculators, and formal letter templates for Indian salaried professionals.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 29 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://mailfix.vercel.app/rss.xml" rel="self" type="application/rss+xml"/>
 
     <item>
@@ -86,6 +86,27 @@
       <guid isPermaLink="true">https://mailfix.vercel.app/resignation</guid>
       <pubDate>Wed, 28 Oct 2026 13:00:00 +0000</pubDate>
       <description>Generate formal, polite, immediate, or firm resignation letters, and WhatsApp nudges for relieving letter &amp; FNF.</description>
+    </item>
+    <item>
+      <title>Upgraded Free GST Invoice Generator with Live Preview & UPI QR</title>
+      <link>https://mailfix.vercel.app/gst-invoice</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/gst-invoice#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Create Tax Invoices, Bills of Supply & Proforma bills online with instant live preview, HSN quick-fill, UPI QR code, and A4 PDF export.</description>
+    </item>
+    <item>
+      <title>Free 100% Client-Side PDF Tools: Merge, Split & Compress PDF</title>
+      <link>https://mailfix.vercel.app/merge-pdf</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/merge-pdf#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Merge PDFs, extract or split pages to ZIP, and compress PDFs locally inside your browser with zero server uploads.</description>
+    </item>
+    <item>
+      <title>Batch Image Compressor & WebP Converter (Client-Side)</title>
+      <link>https://mailfix.vercel.app/image-compressor</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/image-compressor#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Shrink JPG, PNG & WebP photos and convert formats locally inside your browser with batch ZIP download.</description>
     </item>
   </channel>
 </rss>

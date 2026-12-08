@@ -1,10 +1,151 @@
-/* MailFix shared mobile drawer. Keep menu content here so every page stays identical. */
+/* MailFix shared mobile drawer + Ctrl+K Quick Tool Search */
 (function(){
+  var TOOLS=[
+    {t:'🧾 GST Invoice Generator (Tax Bill, UPI QR & PDF)',u:'/gst-invoice',c:'Business',k:'gst bill invoice tax hsn sac cgst sgst igst pdf upi'},
+    {t:'📑 Merge PDF Files Online',u:'/merge-pdf',c:'Client PDF',k:'combine join pdf files browser'},
+    {t:'✂️ Split PDF & Extract Pages',u:'/split-pdf',c:'Client PDF',k:'extract pages range zip pdf'},
+    {t:'🗜️ Compress PDF Size (KB/MB)',u:'/compress-pdf',c:'Client PDF',k:'reduce shrink pdf kb mb exam portal'},
+    {t:'🖼️ Image Compressor & WebP/JPG Converter',u:'/image-compressor',c:'Client Image',k:'compress photo jpg png webp resize kb'},
+    {t:'🗂️ Images to PDF Converter',u:'/image-to-pdf',c:'Client PDF',k:'jpg png to pdf'},
+    {t:'📄 PDF to JPG / PNG Images',u:'/pdf-to-image',c:'Client PDF',k:'pdf to image png jpg zip'},
+    {t:'📐 Exam Photo & Signature Resizer',u:'/photo-resizer',c:'Client Image',k:'upsc ssc passport photo signature kb pixel'},
+    {t:'📷 QR Code & PhonePe / UPI QR Generator',u:'/qr-generator',c:'Client Tool',k:'qr code upi phonepe gpay wifi vcard'},
+    {t:'🔧 JSON Formatter, Validator & CSV/YAML',u:'/json-tools',c:'Developer',k:'json format validate minify csv yaml'},
+    {t:'📧 Hinglish AI Email Fixer',u:'/',c:'AI Writing',k:'email fixer rewrite polite formal'},
+    {t:'✉️ HR Email Generator',u:'/hr-email-generator',c:'AI Writing',k:'hr leave salary increment mail'},
+    {t:'🎓 Job Application Email Writer',u:'/job-application',c:'AI Writing',k:'fresher job cover email'},
+    {t:'🏛️ Sarkari Letter Generator',u:'/sarkari-letter',c:'AI Writing',k:'bank rti electricity govt application'},
+    {t:'🚪 Resignation Letter Kit',u:'/resignation',c:'AI Writing',k:'resign notice period relieving'},
+    {t:'📱 WhatsApp Business (Dhanda)',u:'/whatsapp-dhanda',c:'AI Writing',k:'whatsapp payment reminder quote hinglish'},
+    {t:'✍️ AI Paraphrase Tool',u:'/paraphrase',c:'AI Writing',k:'rewrite fluency formal'},
+    {t:'🏠 Rent Receipt Generator (HRA)',u:'/rent-receipt',c:'Tax & Docs',k:'hra rent receipt pdf'},
+    {t:'📑 Form 12BB Declaration Generator',u:'/form-12bb',c:'Tax & Docs',k:'form 12bb investment declaration'},
+    {t:'💰 CTC to In-Hand Salary Calculator',u:'/ctc-calculator',c:'Salary',k:'take home ctc salary 2026'},
+    {t:'🧩 Salary Breakup Calculator',u:'/salary-breakup-calculator',c:'Salary',k:'basic hra pf ctc split'},
+    {t:'📄 Salary Slip / Payslip Generator',u:'/salary-slip-calculator',c:'Salary',k:'payslip pdf'},
+    {t:'📈 Increment & Hike Calculator',u:'/increment-calculator',c:'Salary',k:'hike percentage salary increment'},
+    {t:'⚖️ Job Offer Comparison Calculator',u:'/job-offer-comparison',c:'Salary',k:'compare two offers ctc'},
+    {t:'🏙️ City Salary & Cost Comparison',u:'/city-compare',c:'Salary',k:'bangalore mumbai delhi indore pune'},
+    {t:'🧾 Full & Final Settlement Calculator',u:'/full-and-final-settlement',c:'Salary',k:'fnf exit gratuity leave notice'},
+    {t:'💼 Notice Period Buyout Calculator',u:'/notice-period-calculator',c:'Salary',k:'shortfall buyout gst notice'},
+    {t:'🏖️ Leave Encashment Calculator',u:'/leave-encashment',c:'Salary',k:'earned leave exemption'},
+    {t:'📊 Income Tax Calculator (ITR 2026–27)',u:'/itr-calculator',c:'Tax',k:'old vs new regime tax slab'},
+    {t:'🏠 HRA Exemption Calculator',u:'/hra-calculator',c:'Tax',k:'section 10 13a rent metro'},
+    {t:'🏠 Home Loan Tax Benefit Calculator',u:'/home-loan-tax-benefit-calculator',c:'Tax',k:'24b 80c second home loan'},
+    {t:'🏦 EPF / PF Calculator',u:'/pf-calculator',c:'PF & Pension',k:'epf admin charges interest'},
+    {t:'🏦 PF Transfer Form 13 Guide',u:'/pf-transfer-guide',c:'Guide',k:'epfo one member form 13'},
+    {t:'🛡️ NPS Pension Calculator',u:'/nps-calculator',c:'PF & Pension',k:'nps tier 1 corpus'},
+    {t:'🎯 Retirement Corpus Calculator',u:'/retirement-calculator',c:'Finance',k:'inflation pension retirement'},
+    {t:'📈 SIP & Step-Up Wealth Calculator',u:'/sip-calculator',c:'Finance',k:'mutual fund post office rd sip'},
+    {t:'💳 Loan EMI Calculator',u:'/emi-calculator',c:'Finance',k:'home car personal reducing emi'},
+    {t:'🏠 Rent vs Buy House Calculator',u:'/rent-vs-buy-calculator',c:'Finance',k:'buy house vs rent'},
+    {t:'📘 8th Pay Commission Tools & Guides',u:'/8th-pay-commission-tools',c:'8th CPC',k:'fitment factor arrears da pension pay matrix'},
+    {t:'🚗 Vehicle Scrap Value Calculator',u:'/vehicle-scrappage',c:'Utility',k:'car bike scrap value india'},
+    {t:'📅 Date, Age & Working Days Calculator',u:'/date-calculator',c:'Utility',k:'age days difference'},
+    {t:'💪 Health Calculators (BMI, BMR, TDEE)',u:'/health-calculator',c:'Health',k:'bmi bmr calorie body fat'},
+    {t:'🍼 Pregnancy EDD Calculator',u:'/edd-calculator',c:'Health',k:'due date week'},
+    {t:'🇨🇦 Canada CRS Score Calculator',u:'/crs-calculator',c:'Immigration',k:'express entry score'},
+    {t:'📖 GST Tax Invoice Rules & HSN Guide',u:'/gst-invoice-guide',c:'Guide',k:'rule 46 hsn e-invoice'},
+    {t:'📘 Professional Tax Slabs by State',u:'/professional-tax-india',c:'Guide',k:'mp gujarat kerala odisha wb pt'},
+    {t:'📘 Income Tax Slabs FY 2025–26 / 2026–27',u:'/income-tax-slabs',c:'Guide',k:'slab rate'},
+    {t:'📘 Gratuity Rules & Eligibility India',u:'/gratuity-rules-india',c:'Guide',k:'5 years limit formula'},
+    {t:'🗺️ All Tools Directory (Sitemap)',u:'/sitemap',c:'Directory',k:'all tools list'}
+  ];
+
+  function setupCommandPalette(){
+    if(document.getElementById('mfCmdBackdrop'))return;
+    var bd=document.createElement('div');
+    bd.id='mfCmdBackdrop';bd.className='mf-cmd-backdrop';bd.setAttribute('role','dialog');bd.setAttribute('aria-modal','true');bd.setAttribute('aria-label','Quick tool search');
+    bd.innerHTML='<div class="mf-cmd-modal">'
+      +'<div class="mf-cmd-head">'
+      +'<input type="search" id="mfCmdInput" class="mf-cmd-input" placeholder="Search 80+ tools & calculators (e.g. GST, Merge PDF, Compress, CTC)..." autocomplete="off"/>'
+      +'<button type="button" id="mfCmdClose" class="mf-cmd-close" aria-label="Close search">Esc</button>'
+      +'</div>'
+      +'<div id="mfCmdList" class="mf-cmd-list"></div>'
+      +'<div class="mf-cmd-foot"><span>🔒 Document &amp; PDF tools run 100% locally in your browser</span><span>↑↓ Navigate · Enter Open</span></div>'
+      +'</div>';
+    document.body.appendChild(bd);
+
+    var inp=document.getElementById('mfCmdInput');
+    var list=document.getElementById('mfCmdList');
+    var activeIdx=0,visible=[];
+
+    function renderList(q){
+      var terms=(q||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+      visible=TOOLS.filter(function(item){
+        if(!terms.length)return true;
+        var hay=(item.t+' '+item.c+' '+item.k+' '+item.u).toLowerCase();
+        return terms.every(function(term){return hay.indexOf(term)!==-1;});
+      }).slice(0,18);
+      if(activeIdx>=visible.length)activeIdx=0;
+      list.innerHTML='';
+      if(!visible.length){
+        var empty=document.createElement('div');empty.style.cssText='padding:20px;text-align:center;font-size:13px;color:#525d52;font-weight:700';
+        empty.textContent='No matching tool found. Try "GST", "PDF", "Compress", "CTC", or "HRA".';
+        list.appendChild(empty);return;
+      }
+      visible.forEach(function(item,idx){
+        var a=document.createElement('a');a.href=item.u;a.className='mf-cmd-item'+(idx===activeIdx?' is-active':'');
+        var sp=document.createElement('span');sp.textContent=item.t;
+        var cat=document.createElement('span');cat.className='mf-cmd-cat';cat.textContent=item.c;
+        a.append(sp,cat);list.appendChild(a);
+      });
+    }
+
+    function openSearch(prefill){
+      bd.classList.add('is-open');
+      if(typeof prefill==='string')inp.value=prefill;
+      activeIdx=0;renderList(inp.value);
+      setTimeout(function(){inp.focus();},20);
+    }
+    function closeSearch(){bd.classList.remove('is-open');}
+
+    window.mailfixOpenSearch=openSearch;
+    inp.addEventListener('input',function(){activeIdx=0;renderList(inp.value);});
+    document.getElementById('mfCmdClose').addEventListener('click',closeSearch);
+    bd.addEventListener('click',function(e){if(e.target===bd)closeSearch();});
+    inp.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'){e.preventDefault();if(visible.length){activeIdx=(activeIdx+1)%visible.length;renderList(inp.value);}}
+      else if(e.key==='ArrowUp'){e.preventDefault();if(visible.length){activeIdx=(activeIdx-1+visible.length)%visible.length;renderList(inp.value);}}
+      else if(e.key==='Enter'&&visible[activeIdx]){e.preventDefault();window.location.href=visible[activeIdx].u;}
+      else if(e.key==='Escape'){closeSearch();}
+    });
+    document.addEventListener('keydown',function(e){
+      var tag=(e.target&&e.target.tagName)||'';
+      var editing=tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||(e.target&&e.target.isContentEditable);
+      if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+        e.preventDefault();
+        if(bd.classList.contains('is-open'))closeSearch();else openSearch('');
+      }else if(e.key==='/'&&!editing&&!bd.classList.contains('is-open')){
+        e.preventDefault();openSearch('');
+      }else if(e.key==='Escape'&&bd.classList.contains('is-open')){
+        closeSearch();
+      }
+    });
+    document.addEventListener('click',function(e){
+      var trig=e.target.closest('[data-open-search]');
+      if(trig){e.preventDefault();openSearch('');}
+    });
+  }
+
   function init(){
+    setupCommandPalette();
     var nav=document.querySelector('nav[aria-label="Primary"], nav');
     if(!nav)return;
     var navInner=nav.querySelector('.nav-inner')||nav;
     var toggle=document.getElementById('mobileMenuBtn')||document.querySelector('.mobile-toggle');
+
+    // Inject compact quick-search trigger into nav bar once
+    if(!navInner.querySelector('.mf-search-btn')){
+      var sBtn=document.createElement('button');
+      sBtn.type='button';sBtn.className='mf-search-btn';
+      sBtn.setAttribute('data-open-search','1');
+      sBtn.setAttribute('aria-label','Search all MailFix tools');
+      sBtn.innerHTML='🔍 <span>Search Tools</span> <span class="mf-search-kbd">Ctrl+K</span>';
+      if(toggle&&toggle.parentNode){toggle.parentNode.insertBefore(sBtn,toggle);}
+      else{navInner.appendChild(sBtn);}
+    }
+
     if(!toggle){
       toggle=document.createElement('button');toggle.type='button';toggle.id='mobileMenuBtn';toggle.className='mobile-menu-toggle';
       toggle.setAttribute('aria-label','Open menu');toggle.setAttribute('aria-controls','mobilePanel');toggle.setAttribute('aria-expanded','false');
@@ -13,19 +154,42 @@
     }else{toggle.classList.add('mobile-menu-toggle');toggle.setAttribute('aria-label','Open menu');toggle.setAttribute('aria-controls','mobilePanel');}
     var old=document.getElementById('mobilePanel');if(old)old.remove();
     var panel=document.createElement('aside');panel.id='mobilePanel';panel.className='mobile-menu-panel';panel.setAttribute('aria-label','Site navigation');panel.setAttribute('aria-hidden','true');panel.inert=true;
-    panel.innerHTML=`
-      <div class="mobile-menu-head"><a href="/" class="mobile-menu-brand">MailFix</a>
-        <button type="button" class="mobile-menu-close" id="closeMobileBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-      </div>
-      <div class="mobile-menu-body">
-        <a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>
-        <p class="mobile-menu-section">AI Tools</p>
-        <a href="/" class="mobile-menu-link">📧 Email Fixer</a><a href="/hr-email-generator" class="mobile-menu-link">✉️ HR Email Generator</a><a href="/job-application" class="mobile-menu-link">🎓 Job Application</a><a href="/sarkari-letter" class="mobile-menu-link">🏛️ Sarkari Letter</a><a href="/resignation" class="mobile-menu-link">🚪 Resignation Kit</a><a href="/whatsapp-dhanda" class="mobile-menu-link">📱 WhatsApp Dhanda</a><a href="/paraphrase" class="mobile-menu-link">✍️ Paraphrase Tool</a>
-        <p class="mobile-menu-section">Calculators & Guides</p>
-        <a href="/notice-period-calculator" class="mobile-menu-link">💼 Notice Period Buyout</a><a href="/sip-calculator" class="mobile-menu-link">📈 SIP & Step-Up Calculator</a><a href="/emi-calculator" class="mobile-menu-link">💳 EMI Calculator</a><a href="/8th-pay-commission-tools" class="mobile-menu-link">📘 8th CPC Tools & Guides</a><a href="/rent-vs-buy-calculator" class="mobile-menu-link">🏠 Rent vs Buy Calculator</a><a href="/crs-calculator" class="mobile-menu-link">🇨🇦 CRS Calculator</a><a href="/edd-calculator" class="mobile-menu-link">🍼 EDD Calculator</a><a href="/nps-calculator" class="mobile-menu-link">🛡️ NPS Pension Calculator</a><a href="/salary-breakup-calculator" class="mobile-menu-link">🧩 Salary Breakup</a><a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a><a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a><a href="/job-offer-comparison" class="mobile-menu-link">⚖️ Job Offer Comparison</a><a href="/minimum-wages-india" class="mobile-menu-link">📘 Minimum Wages Guide</a><a href="/ctc-calculator" class="mobile-menu-link">💰 CTC to In-Hand</a><a href="/city-compare" class="mobile-menu-link">🏙️ City Salary Compare</a><a href="/hra-calculator" class="mobile-menu-link">🏠 HRA Exemption</a><a href="/itr-calculator" class="mobile-menu-link">📊 ITR / Tax</a><a href="/increment-calculator" class="mobile-menu-link">📈 Govt Increment</a><a href="/leave-encashment" class="mobile-menu-link">🏖️ Leave Encashment</a><a href="/retirement-calculator" class="mobile-menu-link">🎯 Retirement</a><a href="/home-loan-tax-benefit-calculator" class="mobile-menu-link">🏠 Home Loan Tax</a>
-        <p class="mobile-menu-section">Utilities</p>
-        <a href="/photo-resizer" class="mobile-menu-link">🖼️ Photo Resizer</a><a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a><a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a><a href="/exam-photo-signature-guide" class="mobile-menu-link">🎓 Exam Photo Guide</a><a href="/qr-generator" class="mobile-menu-link">📷 QR Generator</a><a href="/json-tools" class="mobile-menu-link">🔧 JSON Tools</a><a href="/date-calculator" class="mobile-menu-link">📅 Date & Age</a><a href="/health-calculator" class="mobile-menu-link">💪 Health Calculators</a><a href="/vehicle-scrappage" class="mobile-menu-link">🚗 Vehicle Scrappage</a><a href="/form-12bb" class="mobile-menu-link">📑 Form 12BB Generator</a><a href="/rent-receipt" class="mobile-menu-link">📄 Rent Receipt</a><a href="/pf-transfer-guide" class="mobile-menu-link">🏦 PF Transfer Guide</a><a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice</a><a href="/gst-invoice-guide" class="mobile-menu-link">📖 GST Invoice Guide</a>
-      </div>`;
+    panel.innerHTML=
+      '<div class="mobile-menu-head"><a href="/" class="mobile-menu-brand">MailFix</a>'+
+      '<button type="button" class="mobile-menu-close" id="closeMobileBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'+
+      '</div>'+
+      '<div class="mobile-menu-body">'+
+      '<a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>'+
+      '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
+      '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Generator</a>'+
+      '<a href="/merge-pdf" class="mobile-menu-link">📑 Merge PDF</a>'+
+      '<a href="/split-pdf" class="mobile-menu-link">✂️ Split PDF</a>'+
+      '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
+      '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
+      '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
+      '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
+      '<a href="/photo-resizer" class="mobile-menu-link">📐 Exam Photo Resizer</a>'+
+      '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
+      '<p class="mobile-menu-section">AI Tools</p>'+
+      '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+
+      '<a href="/hr-email-generator" class="mobile-menu-link">✉️ HR Email Generator</a>'+
+      '<a href="/job-application" class="mobile-menu-link">🎓 Job Application</a>'+
+      '<a href="/sarkari-letter" class="mobile-menu-link">🏛️ Sarkari Letter</a>'+
+      '<a href="/resignation" class="mobile-menu-link">🚪 Resignation Kit</a>'+
+      '<a href="/whatsapp-dhanda" class="mobile-menu-link">📱 WhatsApp Dhanda</a>'+
+      '<a href="/paraphrase" class="mobile-menu-link">✍️ Paraphrase Tool</a>'+
+      '<p class="mobile-menu-section">Calculators &amp; Guides</p>'+
+      '<a href="/ctc-calculator" class="mobile-menu-link">💰 CTC to In-Hand</a>'+
+      '<a href="/itr-calculator" class="mobile-menu-link">📊 ITR / Tax</a>'+
+      '<a href="/hra-calculator" class="mobile-menu-link">🏠 HRA Exemption</a>'+
+      '<a href="/sip-calculator" class="mobile-menu-link">📈 SIP &amp; Step-Up Calculator</a>'+
+      '<a href="/emi-calculator" class="mobile-menu-link">💳 EMI Calculator</a>'+
+      '<a href="/8th-pay-commission-tools" class="mobile-menu-link">📘 8th CPC Tools &amp; Guides</a>'+
+      '<a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a>'+
+      '<a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a>'+
+      '<a href="/rent-receipt" class="mobile-menu-link">📄 Rent Receipt</a>'+
+      '<a href="/sitemap" class="mobile-menu-link">🗺️ View All 80+ Tools</a>'+
+      '</div>';
     document.body.appendChild(panel);
     var close=panel.querySelector('#closeMobileBtn');
     function open(){panel.classList.add('is-open');panel.setAttribute('aria-hidden','false');panel.inert=false;toggle.setAttribute('aria-expanded','true');document.body.classList.add('mobile-menu-open');document.body.style.overflow='hidden';close.focus();}
