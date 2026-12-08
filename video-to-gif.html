@@ -7,31 +7,75 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#6E1E33"/>
-<title>Video to GIF Converter with Size Limit (2MB / 5MB / 8MB) – Free Local Tool | MailFix</title>
-<meta name="description" content="Convert MP4, WebM, or MOV video clips into crisp animated GIFs 100% locally in your browser. Trim start/end time and set an exact 2MB, 5MB, 8MB Discord, or 16MB file size limit."/>
+<title>Video to GIF Converter (2MB / 5MB / 8MB Size Cap) | MailFix</title>
+<link rel="icon" href="/favicon.ico"/>
+<meta name="description" content="Convert MP4, WebM &amp; MOV clips to animated GIFs 100% locally in your browser. Trim timestamps &amp; auto-fit under 2MB, 5MB, 8MB Discord, or 16MB limits free."/>
 <link rel="canonical" href="https://mailfix.vercel.app/video-to-gif"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
+<meta property="og:site_name" content="MailFix"/>
+<meta property="og:locale" content="en_IN"/>
 <meta property="og:url" content="https://mailfix.vercel.app/video-to-gif"/>
-<meta property="og:title" content="Video to GIF Converter with Exact File Size Limit | MailFix"/>
-<meta property="og:description" content="Trim video clips and convert MP4/WebM/MOV to GIF under 2MB, 5MB, 8MB Discord, or 16MB right in your browser — zero server uploads."/>
+<meta property="og:title" content="Video to GIF Converter (2MB / 5MB / 8MB Size Cap) | MailFix"/>
+<meta property="og:description" content="Trim MP4/WebM/MOV clips and export smooth GIFs guaranteed under 2MB, 5MB, 8MB Discord, or 16MB directly inside your browser — zero uploads."/>
 <meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+<meta property="og:image:alt" content="MailFix Client-Side Video to GIF Converter with File Size Limit"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Video to GIF Converter with File Size Cap | MailFix"/>
-<meta name="twitter:description" content="100% browser-based Video to GIF maker with auto resolution/FPS scaling to stay under your target MB limit."/>
+<meta name="twitter:title" content="Video to GIF Converter (2MB / 5MB / 8MB Size Cap) | MailFix"/>
+<meta name="twitter:description" content="100% browser-based Video to GIF maker with auto width/FPS scaling to fit under your MB size cap."/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": ["WebApplication", "SoftwareApplication"],
-  "name": "Video to GIF Converter with Size Limit",
-  "description": "Free client-side MP4/WebM/MOV to GIF converter with clip trim sliders and automatic file-size cap optimization (2MB, 5MB, 8MB Discord, 16MB).",
+  "name": "Video to GIF Converter with File Size Limit",
+  "description": "Free 100% client-side MP4, WebM, and MOV to animated GIF converter with clip trimming sliders and automatic optimization to fit under 2MB, 5MB, 8MB Discord, or 16MB size caps.",
   "url": "https://mailfix.vercel.app/video-to-gif",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Any — runs in web browser",
-  "browserRequirements": "Requires JavaScript and HTML5 Canvas. All video frames stay on your device.",
+  "browserRequirements": "Requires JavaScript and HTML5 Canvas. Zero server uploads.",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "featureList": [
+    "100% offline browser processing with HTML5 Canvas + pure JavaScript",
+    "Clip start and end time sliders with live loop preview",
+    "Automatic two-pass resolution/FPS scaling under 2MB, 5MB, 8MB, or 16MB limit",
+    "Supports MP4, WebM, and iPhone MOV videos with zero watermarks"
+  ],
+  "potentialAction": {
+    "@type": "UseAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://mailfix.vercel.app/video-to-gif?cap={maxSizeMB}",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    }
+  },
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
   "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"},
   "inLanguage": "en-IN",
   "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Video to GIF Converter with Size Limit",
+  "url": "https://mailfix.vercel.app/video-to-gif",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".geo-summary", "h1", ".faq"]
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to convert a video to a GIF under 8MB or 5MB in your browser",
+  "totalTime": "PT1M",
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Load a local video file", "text": "Drop or select an MP4, WebM, or MOV video file. It stays strictly on your device."},
+    {"@type": "HowToStep", "position": 2, "name": "Set start and end clip timestamps", "text": "Adjust the Start Time and End Time sliders and click Preview Clip Loop to verify your clip."},
+    {"@type": "HowToStep", "position": 3, "name": "Pick a target file size limit", "text": "Select 2 MB, 5 MB, 8 MB (Discord), or 16 MB so MailFix auto-scales output if needed."},
+    {"@type": "HowToStep", "position": 4, "name": "Convert and download GIF", "text": "Click Convert Video to GIF and download the finished animated GIF without watermarks."}
+  ]
 }</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -59,7 +103,15 @@
       "name": "How does the target file size limit (2MB, 5MB, 8MB Discord) work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the encoded GIF exceeds your chosen MB limit, the converter automatically calculates the required scaling factor, lowers width or palette colors, and re-encodes so your GIF stays comfortably under the limit."
+        "text": "If the first pass GIF exceeds your selected MB limit, the converter computes the exact scaling ratio, reduces width or frame rate cleanly, and runs an automatic optimization pass so your GIF fits under the cap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the best GIF width and FPS settings for Discord and GitHub?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For clips under 8 seconds, 480px width at 10 fps with 256 colors typically stays under 5–8 MB for Discord and GitHub Pull Requests. For 10–15 second recordings, use 360px width at 8 fps."
       }
     },
     {
@@ -67,7 +119,15 @@
       "name": "What video formats are supported?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Any video format playable in your browser, including MP4 (H.264), WebM (VP8/VP9), and iPhone MOV clips."
+        "text": "Any video format natively playable in modern browsers, including MP4 (H.264), WebM (VP8/VP9), and iPhone MOV clips."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the exported GIF have any watermark?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All GIF exports are 100% watermark-free, unlimited, and require no account or signup."
       }
     }
   ]
@@ -143,6 +203,10 @@ nav{position:sticky;top:0;z-index:100;background:#fcfdfb;border-bottom:2px solid
 .result-box{display:none;margin-top:16px;padding:16px;border:2px solid #1e1317;border-radius:12px;background:#fff;text-align:center}
 .result-box.show{display:block}
 .result-box img{max-width:100%;max-height:380px;border:2px solid #1e1317;border-radius:10px;background:#f1f5f9}
+.geo-summary{background:#ecfdf5;border:2px solid #065f46;border-radius:12px;padding:14px 16px;margin-bottom:16px;font-size:13.5px;color:#064e3b}
+.geo-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 18px;border:2px solid #1e1317}
+.geo-table th,.geo-table td{padding:8px 10px;border:1px solid #c3cec0;text-align:left}
+.geo-table thead th{background:#e3e9df;font-weight:900}
 .faq details{border-top:1.5px solid #c3cec0;padding:11px 0}
 .faq summary{font-weight:800;cursor:pointer;font-size:14px}
 .faq p{margin:7px 0 0;font-size:13.5px;color:#525d52}
@@ -293,21 +357,57 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
       </section>
 
       <article class="card">
-        <h2 style="margin-top:0">Why Use a Size-Capped Video to GIF Converter?</h2>
-        <p>Platforms like Discord (8–10 MB free tier), GitHub Pull Requests (10 MB), Slack, Notion, and email clients silently reject oversized GIFs. Instead of guessing width and frame rate manually, choose your target limit above — MailFix automatically calculates resolution and runs a fast optimization pass if your GIF lands above the cap.</p>
+        <div class="geo-summary">
+          <strong>Quick Answer — How to Make a GIF Under 8 MB or 5 MB Privately:</strong> Drop any MP4/WebM/MOV clip above, trim the clip to 3–10 seconds, choose <strong>5 MB</strong> or <strong>8 MB (Discord)</strong>, and click Convert. MailFix processes frames 100% locally in your browser with zero uploads and auto-scales resolution if Pass 1 exceeds your limit.
+        </div>
+
+        <p style="font-size:12px;font-weight:800;color:#525d52;margin:0 0 10px">Last updated: December 8, 2026 · 100% browser-side Canvas + gifenc encoder · Zero watermarks</p>
+
+        <h2 style="margin-top:0">Platform GIF File Size Limits &amp; Recommended Export Presets</h2>
+        <p>Chat apps, code hosts, and social platforms reject GIFs above strict file-size thresholds. Use these verified presets to avoid failed uploads:</p>
+        <div style="overflow-x:auto">
+          <table class="geo-table">
+            <thead>
+              <tr>
+                <th>Platform / Use Case</th>
+                <th>Hard Upload Limit</th>
+                <th>Recommended Tool Cap</th>
+                <th>Ideal Width &amp; FPS (5–8s Clip)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Email Newsletters / Gmail</strong></td><td>&lt; 2 MB recommended</td><td>2 MB (Tiny)</td><td>280–360 px · 8 fps</td></tr>
+              <tr><td><strong>Notion / Slack Fast Preview</strong></td><td>5 MB crisp auto-play</td><td>5 MB (Web / Slack)</td><td>480 px · 10 fps</td></tr>
+              <tr><td><strong>Discord Free Tier / GitHub PR</strong></td><td>10 MB max</td><td>8 MB (Discord)</td><td>480–600 px · 10 fps</td></tr>
+              <tr><td><strong>Twitter / X / Telegram</strong></td><td>15–16 MB max</td><td>16 MB (Large)</td><td>600–720 px · 12–15 fps</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>How MailFix Guarantees Privacy Without Slow Server Uploads</h2>
+        <p>Traditional online GIF makers upload your entire screen recording or personal video to remote cloud servers, queue your job, and stamp watermarks unless you pay. MailFix runs pure JavaScript color quantization directly in memory inside your browser tab — meaning zero bandwidth wasted uploading multi-hundred-megabyte source files and complete privacy for product demos, bug reports, and personal clips.</p>
+
         <section class="faq">
           <h2>Frequently Asked Questions</h2>
           <details open>
-            <summary>Are my videos uploaded to any server?</summary>
-            <p>Never. Frame capture and GIF color quantization run inside your own browser using HTML5 Canvas and pure JavaScript.</p>
+            <summary>Are my videos uploaded to any server when converting to GIF?</summary>
+            <p>Never. Frame extraction and GIF palette quantization run 100% inside your own browser via HTML5 Canvas and JavaScript.</p>
           </details>
           <details>
-            <summary>How can I keep a longer 10–15 second clip under 5 MB?</summary>
-            <p>Select <strong>360px width</strong> and <strong>8 fps</strong>, or leave the <strong>5 MB size limit</strong> selected so the converter automatically scales width down until it fits.</p>
+            <summary>How does the target file size limit (2 MB, 5 MB, 8 MB Discord) work?</summary>
+            <p>If Pass 1 produces a GIF larger than your selected cap, the converter calculates the exact resize ratio, lowers width or frame rate cleanly, and re-encodes Pass 2 so the final download fits under your target MB limit.</p>
+          </details>
+          <details>
+            <summary>What are the best GIF width and FPS settings for Discord and GitHub?</summary>
+            <p>For clips under 8 seconds, <strong>480 px width at 10 fps</strong> stays crisp and reliably lands below 8 MB for Discord and GitHub Pull Requests. For 10–15 second UI walkthroughs, pick <strong>360 px at 8 fps</strong>.</p>
+          </details>
+          <details>
+            <summary>What video formats are supported?</summary>
+            <p>Any video playable in modern browsers, including MP4 (H.264), WebM (VP8/VP9), and iPhone MOV recordings.</p>
           </details>
           <details>
             <summary>Do you also have a client-side Video Trimmer that keeps audio?</summary>
-            <p>Yes — open our <a href="/video-trimmer">Browser Video Trimmer</a> to cut MP4/WebM clips locally with optional WhatsApp (16 MB) or Discord (10 MB) size limits.</p>
+            <p>Yes — open our <a href="/video-trimmer">Browser Video Trimmer</a> to cut MP4/WebM clips with sound and target WhatsApp 16 MB or Discord 10 MB limits.</p>
           </details>
         </section>
       </article>
@@ -436,6 +536,11 @@ $('startNum').addEventListener('change', () => syncTrim('start', true));
 $('endNum').addEventListener('change', () => syncTrim('end', true));
 ['gifWidth', 'gifFps', 'gifColors'].forEach(id => $(id).addEventListener('change', updateEstimate));
 
+const capParam = new URLSearchParams(location.search).get('cap');
+if (capParam !== null && ['0','2','5','8','16'].includes(capParam)) {
+  targetCapMB = Number(capParam);
+  $('capBar').querySelectorAll('button').forEach(x => x.classList.toggle('active', x.dataset.cap === capParam));
+}
 $('capBar').addEventListener('click', e => {
   const b = e.target.closest('[data-cap]');
   if (!b) return;

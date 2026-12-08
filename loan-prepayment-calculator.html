@@ -7,40 +7,76 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#6E1E33"/>
-<title>Loan Prepayment Calculator with Interactive Sliders &amp; Prepay vs SIP Chart | MailFix</title>
-<meta name="description" content="Drag interactive sliders for extra monthly payment, annual step-up, and lumpsum prepayment to watch a live chart calculate how many years and rupees or dollars you save — plus Prepay vs SIP comparison."/>
+<title>Loan Prepayment Calculator &amp; Prepay vs SIP Chart | MailFix</title>
+<link rel="icon" href="/favicon.ico"/>
+<meta name="description" content="Drag extra monthly EMI, step-up &amp; lumpsum sliders to calculate years &amp; rupees or dollars saved in real time. Compare loan prepayment vs SIP returns free."/>
 <link rel="canonical" href="https://mailfix.vercel.app/loan-prepayment-calculator"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
+<meta property="og:site_name" content="MailFix"/>
+<meta property="og:locale" content="en_IN"/>
 <meta property="og:url" content="https://mailfix.vercel.app/loan-prepayment-calculator"/>
-<meta property="og:title" content="Loan Prepayment Calculator with Live Sliders &amp; Prepay vs SIP Chart | MailFix"/>
-<meta property="og:description" content="Drag extra monthly EMI, annual step-up, and lumpsum prepayment sliders to see real-time interest and years saved in ₹ INR or $ USD."/>
+<meta property="og:title" content="Loan Prepayment Calculator &amp; Prepay vs SIP Chart | MailFix"/>
+<meta property="og:description" content="Drag extra monthly EMI, step-up &amp; lumpsum sliders to see exact years &amp; rupees or dollars saved live, plus Prepay vs SIP wealth verdict."/>
 <meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+<meta property="og:image:alt" content="MailFix Interactive Loan Prepayment Calculator and Prepay vs SIP Chart"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Loan Prepayment Calculator with Live Sliders &amp; Prepay vs SIP Chart | MailFix"/>
-<meta name="twitter:description" content="Interactive loan prepayment simulator: see exact interest saved, years shaved off tenure, and Prepay Loan vs Invest in SIP comparison."/>
+<meta name="twitter:title" content="Loan Prepayment Calculator &amp; Prepay vs SIP Chart | MailFix"/>
+<meta name="twitter:description" content="Interactive loan prepayment simulator: calculate interest saved, tenure cut, and Prepay vs SIP wealth in INR &amp; USD."/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": ["WebApplication", "SoftwareApplication"],
   "name": "Interactive Loan Prepayment & Prepay vs SIP Calculator",
-  "description": "Free interactive loan prepayment calculator with live sliders for extra monthly payments, annual EMI step-up, annual lumpsum, 13th EMI toggle, and real-time Prepay vs SIP wealth chart in INR and USD.",
+  "description": "Free client-side loan prepayment calculator with real-time sliders for extra monthly payment, annual EMI step-up, annual lumpsum, 13th EMI toggle, and Prepay vs SIP comparison in INR and USD.",
   "url": "https://mailfix.vercel.app/loan-prepayment-calculator",
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "Any — runs in web browser",
-  "browserRequirements": "Requires JavaScript. 100% client-side calculation.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "INR",
-    "availability": "https://schema.org/InStock"
+  "browserRequirements": "Requires JavaScript and HTML5 Canvas. 100% client-side calculation.",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "featureList": [
+    "Real-time HTML5 Canvas balance and wealth comparison chart",
+    "INR Lakhs/Crores and USD currency modes",
+    "Extra monthly payment, annual step-up %, annual lumpsum & 13th EMI toggle",
+    "Equal-cashflow Prepay Loan vs Invest Extra in SIP simulator",
+    "Shareable URL query parameter state & CSV amortization download"
+  ],
+  "potentialAction": {
+    "@type": "UseAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://mailfix.vercel.app/loan-prepayment-calculator?c={currency}&p={principal}&r={rate}&y={years}&e={extra}&s={stepUp}&l={lumpsum}&extraEmi={use13th}&sip={sipRate}",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    }
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "MailFix",
-    "url": "https://mailfix.vercel.app/"
-  },
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
+  "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"},
   "inLanguage": "en-IN",
   "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Loan Prepayment Calculator & Prepay vs SIP Chart",
+  "url": "https://mailfix.vercel.app/loan-prepayment-calculator",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".geo-summary", "h1", ".faq"]
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to calculate loan prepayment savings and compare Prepay vs SIP",
+  "totalTime": "PT1M",
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Select currency and loan details", "text": "Choose ₹ INR or $ USD and enter or slide your loan principal, annual interest rate, and original tenure in years."},
+    {"@type": "HowToStep", "position": 2, "name": "Adjust extra monthly payment and step-up", "text": "Drag the Extra Monthly Payment slider, set an annual step-up percentage, add a yearly bonus lumpsum, or turn on the 13th EMI toggle."},
+    {"@type": "HowToStep", "position": 3, "name": "Inspect live savings and curve chart", "text": "View total interest saved, months shaved off your loan, new payoff date, and hover over the chart to inspect year-by-year balances."},
+    {"@type": "HowToStep", "position": 4, "name": "Compare Prepay vs SIP", "text": "Switch to the Prepay vs SIP Wealth chart tab and enter your expected post-tax SIP return to see which strategy builds more long-term net wealth."}
+  ]
 }</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -60,7 +96,7 @@
       "name": "How much interest can I save by paying one extra EMI every year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On a typical 20-year home loan at 8.5% interest, paying just one extra EMI per year (the 13th EMI rule) cuts roughly 3 to 3.5 years off your loan tenure and saves around 18% to 22% of total interest paid."
+        "text": "On a ₹50,00,000 20-year home loan at 8.5% interest (EMI ₹43,391), paying 1 extra EMI every 12 months cuts 39 months (3 years 3 months) off your tenure and saves ₹10,29,139 in total interest."
       }
     },
     {
@@ -68,7 +104,15 @@
       "name": "Should I prepay my home loan or invest the extra money in a SIP?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare your effective post-tax loan interest rate against your expected post-tax SIP return. If your home loan rate is 8.75% and equity SIP returns 12% pre-tax (around 10.5% to 11% after 12.5% LTCG tax), investing often builds higher net wealth over 15+ years — whereas prepaying gives a guaranteed, risk-free 8.75% return and faster debt freedom."
+        "text": "Compare your effective post-tax loan interest rate against your expected post-tax SIP return. If your home loan costs 8.5% and equity SIP yields 11% post-tax over the same horizon, investing builds slightly more wealth — whereas prepaying locks in a guaranteed 8.5% risk-free return and earlier debt freedom."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I reduce EMI or reduce tenure after making a loan prepayment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose reduce tenure whenever cashflow allows. Keeping your regular EMI unchanged while shortening the loan duration maximizes compounding interest savings and eliminates years of future instalments."
       }
     },
     {
@@ -84,7 +128,7 @@
       "name": "Why is early loan prepayment much more effective than late prepayment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In reducing-balance loans, interest is charged on the remaining principal every month. Extra principal paid in Years 1 to 5 eliminates compounding interest charges for the remaining 15+ years of the schedule."
+        "text": "In reducing-balance loans, interest is charged monthly on the remaining principal. Extra principal paid in Years 1 to 5 removes compounding interest charges across the remaining 15+ years."
       }
     }
   ]
@@ -202,6 +246,11 @@ th:first-child,td:first-child{text-align:left;font-weight:800}
 thead th{position:sticky;top:0;background:var(--green-xs);color:var(--black);font-weight:900;border-bottom:2px solid var(--black)}
 tbody tr:nth-child(even){background:#FAFBF9}
 
+.geo-summary{background:#ECFDF5;border:2px solid #065f46;border-radius:12px;padding:15px 18px;margin-bottom:18px;font-size:13.5px;color:#064e3b}
+.geo-summary strong{color:#022c22}
+.geo-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 18px;border:2px solid var(--black)}
+.geo-table th,.geo-table td{padding:9px 11px;border:1px solid #C3CEC0;text-align:left;white-space:normal}
+.geo-table thead th{background:#E3E9DF;color:var(--black);font-weight:900}
 .faq details{border-top:1.5px solid var(--border);padding:12px 0}
 .faq summary{font-weight:800;cursor:pointer;font-size:14px;color:var(--black)}
 .faq p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
@@ -427,32 +476,64 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
       </section>
 
       <article class="card">
-        <h2 style="margin-top:0">How Small Monthly Prepayments Slash Years Off Your Loan</h2>
-        <p>Most borrowers focus only on getting a 0.25% lower interest rate, yet prepaying an extra 10% to 20% toward principal every month often cuts <strong>35% to 50% off total interest</strong>. Because interest in a reducing-balance loan is calculated monthly on outstanding principal, every rupee or dollar prepaid early removes compounding interest for the rest of the loan tenure.</p>
-        <h3>3 Prepayment Strategies That Work Without Straining Monthly Cashflow</h3>
+        <div class="geo-summary">
+          <strong>Quick Answer — Loan Prepayment Impact (Verified Math):</strong> On a standard <strong>₹50,00,000 home loan at 8.5% for 20 years</strong> (EMI ₹43,391), paying just <strong>₹10,000 extra per month</strong> saves <strong>₹21,78,721</strong> in interest and cuts <strong>7 years 1 month</strong> off your loan. Adding a 10% annual step-up saves <strong>₹25,72,923</strong> and finishes the loan <strong>9 years 1 month early</strong>.
+        </div>
+
+        <p style="font-size:12px;font-weight:800;color:var(--muted);margin:0 0 10px">Last updated: December 8, 2026 · Formula verified for reducing-balance loans (INR &amp; USD) &amp; RBI floating-rate rules</p>
+
+        <h2 style="margin-top:0">Loan Prepayment Savings Benchmark Table (₹50 Lakh @ 8.5%, 20 Yrs)</h2>
+        <p>Use this verified benchmark to see how small extra payments dramatically reduce total interest (Baseline EMI: <strong>₹43,391/mo</strong>, Baseline Total Interest: <strong>₹54,13,879</strong>):</p>
+        <div style="overflow-x:auto">
+          <table class="geo-table">
+            <thead>
+              <tr>
+                <th>Prepayment Strategy</th>
+                <th>Final Loan Tenure</th>
+                <th>Time Saved</th>
+                <th>Total Interest Paid</th>
+                <th>Total Interest Saved</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>No Prepayment (Baseline)</strong></td><td>20 yrs (240 mos)</td><td>—</td><td>₹54,13,879</td><td>₹0</td></tr>
+              <tr><td><strong>13th EMI Rule (+1 EMI/yr)</strong></td><td>16 yrs 9 mos (201 mos)</td><td>3 yrs 3 mos</td><td>₹43,84,740</td><td><strong>₹10,29,139</strong></td></tr>
+              <tr><td><strong>+₹10,000 / month (Flat)</strong></td><td>12 yrs 11 mos (155 mos)</td><td>7 yrs 1 mo</td><td>₹32,35,158</td><td><strong>₹21,78,721</strong></td></tr>
+              <tr><td><strong>+₹10,000 / mo + 5% Step-Up</strong></td><td>11 yrs 10 mos (142 mos)</td><td>8 yrs 2 mos</td><td>₹30,29,424</td><td><strong>₹23,84,455</strong></td></tr>
+              <tr><td><strong>+₹10,000 / mo + 10% Step-Up</strong></td><td>10 yrs 11 mos (131 mos)</td><td>9 yrs 1 mo</td><td>₹28,40,956</td><td><strong>₹25,72,923</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>How the Equal-Cashflow Prepay vs SIP Comparison Works</h2>
+        <p>Many calculators compare loan prepayment against SIP unfairly by ignoring what happens to your freed-up monthly EMI once the loan ends early. MailFix compares <strong>identical monthly outgo across all 20 years</strong>:</p>
         <ul>
-          <li><strong>The 13th EMI Rule:</strong> Pay just one extra EMI per year (from a tax refund or bonus). On a 20-year 8.5% loan, this alone finishes the loan roughly 3.3 years early.</li>
-          <li><strong>5%–10% Annual Step-Up:</strong> As your annual salary increments arrive, boost your extra monthly prepayment by 5% to 10% each year so debt payoff accelerates exponentially.</li>
-          <li><strong>Prepay vs SIP Arbitrage:</strong> Toggle on the SIP comparison above and enter your realistic post-tax mutual fund return (e.g., 10.5%–11% after LTCG tax). When your loan rate exceeds safe post-tax fixed-income yields, prepaying gives guaranteed risk-free savings.</li>
+          <li><strong>Path A (Prepay Loan + Reinvest Freed EMI):</strong> Extra cash reduces loan principal first; once your loan closes early, the entire freed monthly budget (Regular EMI + Extra Payment) compounds in a SIP until the original tenure end.</li>
+          <li><strong>Path B (Pay Regular EMI + Invest Extra in SIP):</strong> You keep paying the regular EMI until the end and invest every extra rupee/dollar directly into a mutual fund SIP from Month 1.</li>
+          <li><strong>Break-Even Rule:</strong> Prepaying guarantees a risk-free return equal to your effective loan interest rate. Investing in equity SIP only wins if your <em>post-tax</em> SIP CAGR exceeds your loan rate over the full tenure.</li>
         </ul>
 
         <section class="faq">
           <h2>Frequently Asked Questions</h2>
           <details open>
             <summary>How much interest can I save by paying one extra EMI every year?</summary>
-            <p>On a ₹50 lakh 20-year home loan at 8.5%, paying just 1 extra EMI every 12 months cuts your tenure by about 3 years 4 months and saves over ₹9.6 lakh in total interest.</p>
+            <p>On a ₹50,00,000 20-year home loan at 8.5% interest (EMI ₹43,391), paying 1 extra EMI every 12 months cuts <strong>39 months (3 years 3 months)</strong> off your tenure and saves <strong>₹10,29,139</strong> in total interest.</p>
+          </details>
+          <details>
+            <summary>Should I prepay my home loan or invest the extra money in a SIP?</summary>
+            <p>Compare your effective loan interest rate against your expected post-tax SIP return. If your home loan costs 8.5% and equity SIP returns 11% post-tax over 20 years, SIP compounding typically generates higher wealth — whereas prepaying guarantees an 8.5% risk-free return and earlier debt freedom.</p>
           </details>
           <details>
             <summary>Should I ask my bank to reduce EMI or reduce tenure after a prepayment?</summary>
-            <p>Almost always choose <strong>reduce tenure</strong> (keeping your regular EMI unchanged). Reducing EMI gives immediate monthly relief, whereas reducing tenure keeps principal repayment high and maximizes total interest saved.</p>
+            <p>Choose <strong>reduce tenure</strong> whenever monthly cashflow allows. Keeping your regular EMI unchanged while shortening the duration maximizes total interest saved and eliminates years of future payments.</p>
           </details>
           <details>
-            <summary>Is it better to prepay a home loan or invest in a mutual fund SIP?</summary>
-            <p>Use the <strong>Prepay vs SIP</strong> toggle in this calculator: both strategies spend the exact same monthly cashflow over the original tenure. If your expected post-tax SIP return is higher than your effective loan interest rate (after any Section 24(b) Old-Regime tax benefit), SIP wealth wins mathematically — while prepaying removes debt risk sooner.</p>
+            <summary>Do Indian banks charge a prepayment penalty on floating-rate home loans?</summary>
+            <p>Under RBI guidelines, banks and housing finance companies cannot charge foreclosure or prepayment penalties on floating-rate term loans sanctioned to individual borrowers for non-business purposes.</p>
           </details>
           <details>
-            <summary>Can I use this prepayment simulator for US/Global mortgages in USD?</summary>
-            <p>Yes. Click the <strong>$ USD (Dollars)</strong> button at the top of the calculator to switch all inputs, presets, sliders, charts, and CSV exports to USD formatting.</p>
+            <summary>Why is early loan prepayment much more effective than late prepayment?</summary>
+            <p>In reducing-balance loans, interest is calculated monthly on outstanding principal. Extra principal paid in Years 1 to 5 eliminates compounding interest charges for the remaining 15+ years.</p>
           </details>
         </section>
       </article>
@@ -927,7 +1008,7 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
   $('shareBtn').addEventListener('click', async () => {
     const q = new URLSearchParams({
       c: currency, p: $('principalNum').value, r: $('rateNum').value, y: $('tenureNum').value,
-      e: $('extraNum').value, s: $('stepUpNum').value, l: $('lumpsumNum').value
+      e: $('extraNum').value, s: $('stepUpNum').value, l: $('lumpsumNum').value, extraEmi: $('extraEmiToggle').checked ? '1' : '0', sip: $('sipRateNum').value
     });
     const url = location.origin + location.pathname + '?' + q.toString();
     try { await navigator.clipboard.writeText(url); $('shareBtn').textContent = '✅ Link Copied!'; setTimeout(() => $('shareBtn').textContent = '🔗 Copy Scenario Link', 2200); }
@@ -944,6 +1025,8 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
   if (sp.get('e')) $('extraNum').value = $('extraRange').value = sp.get('e');
   if (sp.get('s')) $('stepUpNum').value = $('stepUpRange').value = sp.get('s');
   if (sp.get('l')) $('lumpsumNum').value = $('lumpsumRange').value = sp.get('l');
+  if (sp.get('extraEmi') === '1') $('extraEmiToggle').checked = true;
+  if (sp.get('sip')) $('sipRateNum').value = $('sipRateRange').value = sp.get('sip');
 
   window.addEventListener('resize', () => { if (lastSim) drawChart(lastSim); });
   simulate();

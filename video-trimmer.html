@@ -7,31 +7,75 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#6E1E33"/>
-<title>Free Video Trimmer &amp; Compressor (WhatsApp 16MB / Discord 10MB) | MailFix</title>
-<meta name="description" content="Trim MP4, WebM, and MOV videos online 100% in your browser. Cut exact start/end times and compress output to stay under WhatsApp 16MB or Discord 10MB limits with zero uploads."/>
+<title>Video Trimmer &amp; Compressor (WhatsApp 16MB Cap) | MailFix</title>
+<link rel="icon" href="/favicon.ico"/>
+<meta name="description" content="Trim MP4, WebM &amp; MOV videos 100% locally in your browser with audio. Cut exact timestamps &amp; fit under WhatsApp 16MB, Discord 10MB, or Email 5MB limits free."/>
 <link rel="canonical" href="https://mailfix.vercel.app/video-trimmer"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
+<meta property="og:site_name" content="MailFix"/>
+<meta property="og:locale" content="en_IN"/>
 <meta property="og:url" content="https://mailfix.vercel.app/video-trimmer"/>
-<meta property="og:title" content="Browser Video Trimmer with Target MB Size Cap | MailFix"/>
-<meta property="og:description" content="Cut video clips locally on your device and auto-fit bitrate for WhatsApp Status (16MB), Discord (10MB), or Email (5MB)."/>
+<meta property="og:title" content="Video Trimmer &amp; Compressor (WhatsApp 16MB Cap) | MailFix"/>
+<meta property="og:description" content="Cut exact video timestamps locally on your device and auto-fit bitrate for WhatsApp Status (16MB), Discord (10MB), or Email (5MB)."/>
 <meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+<meta property="og:image:alt" content="MailFix Client-Side Browser Video Trimmer with MB Size Cap"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Free Browser Video Trimmer &amp; Size Limiter | MailFix"/>
-<meta name="twitter:description" content="100% client-side video cutter & compressor — zero server uploads, instant download."/>
+<meta name="twitter:title" content="Video Trimmer &amp; Compressor (WhatsApp 16MB Cap) | MailFix"/>
+<meta name="twitter:description" content="100% client-side browser video cutter &amp; compressor — zero uploads, audio preserved."/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": ["WebApplication", "SoftwareApplication"],
-  "name": "Client-Side Video Trimmer with File Size Cap",
-  "description": "Free browser-based video trimmer and bitrate compressor for WhatsApp 16MB, Discord 10MB, and Email 5MB size limits.",
+  "name": "Browser Video Trimmer with Target Size Limit",
+  "description": "Free 100% client-side browser video trimmer and bitrate compressor for WhatsApp 16MB, Discord 10MB, and Email 5MB size caps without server uploads.",
   "url": "https://mailfix.vercel.app/video-trimmer",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Any — runs in web browser",
-  "browserRequirements": "Requires HTML5 Video, Canvas, and MediaRecorder. 100% client-side.",
+  "browserRequirements": "Requires HTML5 Video, Canvas, and MediaRecorder. Zero uploads.",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "featureList": [
+    "100% client-side MP4/WebM/MOV trimming via Canvas and MediaRecorder",
+    "Automatic bitrate target calculation for 16MB WhatsApp, 10MB Discord, and 5MB Email",
+    "Original audio track preservation or optional silent clip mute",
+    "Resolution downscaling options (1080p, 720p, 480p)"
+  ],
+  "potentialAction": {
+    "@type": "UseAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://mailfix.vercel.app/video-trimmer?cap={maxSizeMB}",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    }
+  },
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
   "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"},
   "inLanguage": "en-IN",
   "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Video Trimmer & Compressor with File Size Limit",
+  "url": "https://mailfix.vercel.app/video-trimmer",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".geo-summary", "h1", ".faq"]
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to trim a video and compress it under 16MB WhatsApp or 10MB Discord locally",
+  "totalTime": "PT1M",
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Select your local video", "text": "Drop an MP4, WebM, or MOV video file into the browser workspace — no server upload occurs."},
+    {"@type": "HowToStep", "position": 2, "name": "Set Start and End timestamps", "text": "Drag the Start and End sliders and click Preview Clip to verify the exact cut."},
+    {"@type": "HowToStep", "position": 3, "name": "Choose target size limit", "text": "Pick 16 MB (WhatsApp), 10 MB (Discord), 5 MB (Email), or High Quality."},
+    {"@type": "HowToStep", "position": 4, "name": "Trim and download", "text": "Click Trim & Export Video, wait for clip capture to finish, and download your trimmed video file."}
+  ]
 }</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -51,7 +95,7 @@
       "name": "Are my personal videos sent to any server when trimming?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. MailFix uses your browser's native HTML5 Canvas and MediaRecorder engine so every frame stays strictly on your device."
+        "text": "No. MailFix uses your browser's native HTML5 Canvas and MediaRecorder engine so every video frame stays strictly on your device."
       }
     },
     {
@@ -59,7 +103,31 @@
       "name": "How does target size mode (16MB WhatsApp, 10MB Discord, 5MB Email) work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The trimmer computes the optimal video bitrate from your clip duration and chosen MB target, scales resolution safely if needed, and records your trimmed clip to fit inside that limit."
+        "text": "The trimmer computes the exact target video bitrate from your trimmed duration and chosen MB cap, scales oversized 4K/1080p frames safely when needed, and records your clip to stay within that upload limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the trimmed clip preserve original audio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Keep Original Audio is enabled by default, and you can also switch to Mute Audio for silent screen recordings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What file format does the trimmed video download as?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your browser exports the highest-compatibility native format it supports: MP4 (H.264) on Safari and newer Chromium browsers, or WebM (VP9/VP8) on desktop."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does trimming take the duration of the selected clip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Browser MediaRecorder captures synchronized video and audio in real time without requiring massive 30 MB WebAssembly binaries or special server headers."
       }
     }
   ]
@@ -129,6 +197,10 @@ nav{position:sticky;top:0;z-index:100;background:#fcfdfb;border-bottom:2px solid
 .result-box{display:none;margin-top:16px;padding:16px;border:2px solid #1e1317;border-radius:12px;background:#fff;text-align:center}
 .result-box.show{display:block}
 .result-box video{width:100%;max-height:360px;border:2px solid #1e1317;border-radius:10px;background:#111}
+.geo-summary{background:#ecfdf5;border:2px solid #065f46;border-radius:12px;padding:14px 16px;margin-bottom:16px;font-size:13.5px;color:#064e3b}
+.geo-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 18px;border:2px solid #1e1317}
+.geo-table th,.geo-table td{padding:8px 10px;border:1px solid #c3cec0;text-align:left}
+.geo-table thead th{background:#e3e9df;font-weight:900}
 .faq details{border-top:1.5px solid #c3cec0;padding:11px 0}
 .faq summary{font-weight:800;cursor:pointer;font-size:14px}
 .faq p{margin:7px 0 0;font-size:13.5px;color:#525d52}
@@ -258,13 +330,53 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
       </section>
 
       <article class="card">
-        <h2 style="margin-top:0">Private Browser-Based Video Trimming Without Uploads</h2>
-        <p>Uploading private phone recordings or screen captures to random cloud trimmers wastes bandwidth and exposes sensitive footage. MailFix processes frames inside your browser tab, calculating the exact bitrate required to fit your trimmed clip under WhatsApp's 16 MB or Discord's 10 MB upload cap.</p>
+        <div class="geo-summary">
+          <strong>Quick Answer — Trim &amp; Fit Video Under 16 MB or 10 MB Privately:</strong> Drop any MP4, WebM, or MOV video above, drag the Start and End sliders, select <strong>16 MB (WhatsApp)</strong> or <strong>10 MB (Discord)</strong>, and click Trim. Everything runs inside your browser tab with zero server uploads.
+        </div>
+
+        <p style="font-size:12px;font-weight:800;color:#525d52;margin:0 0 10px">Last updated: December 8, 2026 · Native HTML5 Canvas + MediaRecorder engine · Zero uploads</p>
+
+        <h2 style="margin-top:0">Messaging &amp; Social Video File Size Limits Reference</h2>
+        <p>When sharing phone recordings or gameplay clips, platforms enforce strict upload limits. Use MailFix's bitrate-calculated presets to stay under every cap:</p>
+        <div style="overflow-x:auto">
+          <table class="geo-table">
+            <thead>
+              <tr>
+                <th>App / Platform</th>
+                <th>Video Limit</th>
+                <th>MailFix Target Mode</th>
+                <th>Best Resolution Setting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>WhatsApp Video / Status</strong></td><td>16 MB media cap</td><td>16 MB (WhatsApp)</td><td>720p or Original</td></tr>
+              <tr><td><strong>Discord (Non-Nitro)</strong></td><td>10 MB upload cap</td><td>10 MB (Discord)</td><td>720p Standard</td></tr>
+              <tr><td><strong>Email / Outlook / Helpdesk</strong></td><td>5–25 MB attachment</td><td>5 MB (Email)</td><td>480p Compact</td></tr>
+              <tr><td><strong>Archive / Editing Clip</strong></td><td>No hard cap</td><td>High Quality (No Cap)</td><td>Keep Original Resolution</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>How Bitrate Target Sizing Preserves Crisp Detail</h2>
+        <p>For a target limit of <em>M</em> megabytes over a trimmed duration of <em>D</em> seconds, MailFix calculates the exact safe video bitrate <code>((M × 8 × 1024² × 0.85) / D) - audioBitrate</code> and caps oversized 4K frames to 720p when targeting 10 MB or 5 MB limits so compression artifacts stay minimal. Need an animated image instead? Switch in one click to our <a href="/video-to-gif">Video to GIF Converter (Size Cap)</a>.</p>
+
         <section class="faq">
           <h2>Frequently Asked Questions</h2>
           <details open>
+            <summary>Are my personal videos sent to any server when trimming?</summary>
+            <p>No. MailFix uses your browser's native HTML5 Canvas and MediaRecorder engine so every video frame stays strictly on your device.</p>
+          </details>
+          <details>
+            <summary>How does target size mode (16 MB WhatsApp, 10 MB Discord, 5 MB Email) work?</summary>
+            <p>The trimmer calculates the optimal video bitrate from your trimmed duration and selected MB cap, scales oversized 4K/1080p frames when needed, and records your trimmed clip to stay under that limit.</p>
+          </details>
+          <details>
+            <summary>Does the trimmed clip preserve original audio?</summary>
+            <p>Yes. Keep Original Audio is selected by default, and you can switch to Mute Audio anytime for silent clips.</p>
+          </details>
+          <details>
             <summary>Why does trimming take the length of the selected clip?</summary>
-            <p>To trim safely without forcing a 30 MB WebAssembly download or breaking site compatibility, MailFix uses native browser <code>MediaRecorder</code> synced to playback time so video and audio stay accurately aligned.</p>
+            <p>Browser <code>MediaRecorder</code> captures video and audio in real time at 1x speed so audio sync remains reliable without downloading 30 MB external binaries.</p>
           </details>
           <details>
             <summary>What file format does the trimmed video download as?</summary>
@@ -391,6 +503,11 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
   $('startNum').addEventListener('change', () => syncTrim('start', true));
   $('endNum').addEventListener('change', () => syncTrim('end', true));
 
+  const capParam = new URLSearchParams(location.search).get('cap');
+  if (capParam !== null && ['0','5','10','16'].includes(capParam)) {
+    capMB = Number(capParam);
+    $('capBar').querySelectorAll('button').forEach(x => x.classList.toggle('active', x.dataset.cap === capParam));
+  }
   $('capBar').addEventListener('click', e => {
     const b = e.target.closest('[data-cap]');
     if (!b) return;
