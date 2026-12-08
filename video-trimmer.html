@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MQCT27KW');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#6E1E33"/>
+<title>Free Video Trimmer &amp; Compressor (WhatsApp 16MB / Discord 10MB) | MailFix</title>
+<meta name="description" content="Trim MP4, WebM, and MOV videos online 100% in your browser. Cut exact start/end times and compress output to stay under WhatsApp 16MB or Discord 10MB limits with zero uploads."/>
+<link rel="canonical" href="https://mailfix.vercel.app/video-trimmer"/>
+<meta name="robots" content="index,follow,max-image-preview:large"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://mailfix.vercel.app/video-trimmer"/>
+<meta property="og:title" content="Browser Video Trimmer with Target MB Size Cap | MailFix"/>
+<meta property="og:description" content="Cut video clips locally on your device and auto-fit bitrate for WhatsApp Status (16MB), Discord (10MB), or Email (5MB)."/>
+<meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Free Browser Video Trimmer &amp; Size Limiter | MailFix"/>
+<meta name="twitter:description" content="100% client-side video cutter & compressor — zero server uploads, instant download."/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "Client-Side Video Trimmer with File Size Cap",
+  "description": "Free browser-based video trimmer and bitrate compressor for WhatsApp 16MB, Discord 10MB, and Email 5MB size limits.",
+  "url": "https://mailfix.vercel.app/video-trimmer",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any — runs in web browser",
+  "browserRequirements": "Requires HTML5 Video, Canvas, and MediaRecorder. 100% client-side.",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
+  "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"},
+  "inLanguage": "en-IN",
+  "isAccessibleForFree": true
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mailfix.vercel.app/"},
+    {"@type": "ListItem", "position": 2, "name": "All Tools", "item": "https://mailfix.vercel.app/sitemap"},
+    {"@type": "ListItem", "position": 3, "name": "Video Trimmer", "item": "https://mailfix.vercel.app/video-trimmer"}
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are my personal videos sent to any server when trimming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. MailFix uses your browser's native HTML5 Canvas and MediaRecorder engine so every frame stays strictly on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does target size mode (16MB WhatsApp, 10MB Discord, 5MB Email) work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The trimmer computes the optimal video bitrate from your clip duration and chosen MB target, scales resolution safely if needed, and records your trimmed clip to fit inside that limit."
+      }
+    }
+  ]
+}</script>
+<link rel="stylesheet" href="/mobile-menu.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3532554351654388" crossorigin="anonymous"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff2ec;color:#191718;font:15px/1.6 'Plus Jakarta Sans',sans-serif}
+a{color:#6e1e33}
+nav{position:sticky;top:0;z-index:100;background:#fcfdfb;border-bottom:2px solid #1e1317}
+.nav-inner{max-width:1120px;margin:auto;padding:10px 22px;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:23px;font-weight:900;color:#211519;text-decoration:none}
+.logo span{color:#6e1e33}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{text-decoration:none;font-size:13px;font-weight:800;color:#525d52}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:#6e1e33}
+.breadcrumb{max-width:1120px;margin:14px auto 0;padding:0 22px;font-size:12px;font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 22px 56px}
+.hero{padding:18px 0}
+.eyebrow-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.eyebrow{font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#86243e}
+.privacy-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;background:#ecfdf5;border:1.5px solid #065f46;color:#065f46;font-size:11px;font-weight:800}
+.hero h1{font-size:clamp(26px,4.5vw,42px);line-height:1.15;margin:10px 0 10px;letter-spacing:-1px}
+.hero p{max-width:760px;color:#525d52;margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:22px;align-items:start}
+.card,.side{background:#fcfdfb;border:2px solid #1e1317;border-radius:14px;box-shadow:4px 4px 0 #1e1317}
+.card{padding:22px;margin-bottom:22px}
+.side{padding:16px;position:sticky;top:86px}
+.side h2{font-size:16px;margin:0 0 8px}
+.side a{display:block;padding:8px 10px;border:1px solid #c3cec0;border-radius:8px;margin:6px 0;text-decoration:none;font-size:12px;font-weight:800;color:#3b3034}
+.side a:hover,.side a[aria-current="page"]{background:#e3e9df;border-color:#6e1e33;color:#6e1e33}
+.side p{font-size:12px;color:#525d52}
+.side details{border-top:1px solid #c3cec0;padding:8px 0}
+.side summary{font-size:12px;font-weight:900;cursor:pointer}
+
+.upload{border:2.5px dashed #86243e;border-radius:12px;background:#fff;padding:28px 20px;text-align:center;cursor:pointer;transition:background .15s,border-color .15s}
+.upload.dragover{background:#f9f2f4;border-color:#1e1317}
+.upload input[type=file]{max-width:100%;margin-top:10px;font:inherit}
+.work{display:none;margin-top:18px}
+.work.show{display:block}
+.video-stage{background:#111;border:2px solid #1e1317;border-radius:12px;overflow:hidden;margin-bottom:14px;text-align:center}
+.video-stage video{width:100%;max-height:360px;display:block;margin:auto}
+.trim-box{background:#f7f9f5;border:2px solid #1e1317;border-radius:12px;padding:14px 16px;margin-bottom:14px}
+.trim-grid,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+.field label{display:block;font-size:12px;font-weight:800;margin-bottom:5px}
+.field input[type=number],.field select{width:100%;min-height:40px;padding:7px 10px;border:2px solid #c3cec0;border-radius:8px;background:#fff;font:inherit}
+.field input[type=range]{width:100%;accent-color:#86243e}
+.cap-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cap-btn{border:2px solid #1e1317;border-radius:99px;background:#fff;color:#191718;padding:6px 12px;font:800 12px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.cap-btn.active{background:#86243e;color:#fff;box-shadow:2px 2px 0 #1e1317}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2px solid #1e1317;border-radius:9px;background:#86243e;color:#fff;padding:11px 16px;font:800 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;box-shadow:2px 2px 0 #1e1317;text-decoration:none}
+.btn:hover:not(:disabled){transform:translate(1px,1px);box-shadow:1px 1px 0 #1e1317}
+.btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.btn.secondary{background:#fff;color:#191718}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.progress-wrap{display:none;margin:12px 0;background:#fff;border:2px solid #1e1317;border-radius:10px;overflow:hidden;height:26px;position:relative}
+.progress-wrap.show{display:block}
+.progress-bar{height:100%;width:0%;background:#047857;transition:width .12s}
+.progress-txt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#191718}
+.status{padding:11px 14px;border-radius:10px;border:1.5px solid #c3cec0;background:#f7f9f5;font-size:13px;font-weight:700;margin-top:10px}
+.status.ok{background:#ecfdf5;border-color:#065f46;color:#065f46}
+.status.error{background:#fef2f2;border-color:#b91c1c;color:#b91c1c}
+.result-box{display:none;margin-top:16px;padding:16px;border:2px solid #1e1317;border-radius:12px;background:#fff;text-align:center}
+.result-box.show{display:block}
+.result-box video{width:100%;max-height:360px;border:2px solid #1e1317;border-radius:10px;background:#111}
+.faq details{border-top:1.5px solid #c3cec0;padding:11px 0}
+.faq summary{font-weight:800;cursor:pointer;font-size:14px}
+.faq p{margin:7px 0 0;font-size:13.5px;color:#525d52}
+footer{background:#1e1317;color:#fff;padding:28px 22px;text-align:center;font-size:12.5px;margin-top:36px}
+footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
+@media(max-width:920px){.layout{grid-template-columns:1fr}.side{position:static}}
+@media(max-width:640px){.trim-grid,.fields{grid-template-columns:1fr}.nav-links{display:none}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo">Mail<span>Fix</span></a>
+    <div class="nav-links">
+      <a href="/video-trimmer" aria-current="page">Video Trimmer</a>
+      <a href="/video-to-gif">Video to GIF</a>
+      <a href="/image-compressor">Image Compressor</a>
+      <a href="/remove-background">Remove BG</a>
+      <a href="/compress-pdf">Compress PDF</a>
+      <a href="/loan-prepayment-calculator">Loan Prepay</a>
+    </div>
+    <button aria-label="Open navigation menu" aria-expanded="false" class="mobile-toggle" id="mobileMenuBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+</nav>
+
+<div class="breadcrumb"><a href="/">🏠 Home</a> › <a href="/sitemap">Tools</a> › <span>Video Trimmer &amp; Size Limiter</span></div>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="eyebrow-row">
+      <span class="eyebrow">Client-Side Video Cutter</span>
+      <span class="privacy-pill">🔒 100% Local Processing · Zero Server Uploads</span>
+    </div>
+    <h1>Free Video Trimmer with Target Size Limit</h1>
+    <p>Cut exact start and end timestamps from MP4, WebM, or MOV videos directly in your browser. Target WhatsApp (16 MB), Discord (10 MB), or compact email limits automatically.</p>
+  </section>
+
+  <div class="layout">
+    <main>
+      <section class="card">
+        <div class="upload" id="dropZone">
+          <div style="font-size:32px">✂️</div>
+          <div style="font-weight:900;font-size:17px">Drop an MP4, WebM, or MOV video here</div>
+          <div style="font-size:13px;color:#525d52;margin-top:4px">Runs natively in your browser — files never leave your device</div>
+          <input id="vidFile" type="file" accept="video/*"/>
+        </div>
+
+        <div class="work" id="workArea">
+          <div class="video-stage">
+            <video id="vidPlayer" controls playsinline></video>
+          </div>
+
+          <div class="trim-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+              <strong style="font-size:13.5px">1. Trim Clip Range (<span id="clipLenLbl">0.0s</span> selected)</strong>
+              <button type="button" class="btn secondary" id="previewClipBtn" style="padding:6px 12px;font-size:12px">▶ Preview Clip</button>
+            </div>
+            <div class="trim-grid">
+              <div class="field">
+                <label for="startNum">Start Time (seconds)</label>
+                <input id="startRange" type="range" min="0" max="10" step="0.1" value="0"/>
+                <input id="startNum" type="number" min="0" step="0.1" value="0" style="margin-top:5px"/>
+              </div>
+              <div class="field">
+                <label for="endNum">End Time (seconds)</label>
+                <input id="endRange" type="range" min="0.5" max="10" step="0.1" value="5"/>
+                <input id="endNum" type="number" min="0.5" step="0.1" value="5" style="margin-top:5px"/>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-bottom:12px">
+            <label style="display:block;font-size:12px;font-weight:800;margin-bottom:4px">2. Output Size Target / Bitrate Preset</label>
+            <div class="cap-row" id="capBar">
+              <button type="button" class="cap-btn active" data-cap="16">16 MB (WhatsApp)</button>
+              <button type="button" class="cap-btn" data-cap="10">10 MB (Discord)</button>
+              <button type="button" class="cap-btn" data-cap="5">5 MB (Email)</button>
+              <button type="button" class="cap-btn" data-cap="0">High Quality (No Cap)</button>
+            </div>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label for="maxHeight">Max Resolution</label>
+              <select id="maxHeight">
+                <option value="0" selected>Keep Original Resolution</option>
+                <option value="1080">1080p HD</option>
+                <option value="720">720p Standard</option>
+                <option value="480">480p Compact</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="muteAudio">Audio Track</label>
+              <select id="muteAudio">
+                <option value="keep" selected>Keep Original Audio</option>
+                <option value="mute">Mute Audio (Silent Clip)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn" id="trimBtn">✂️ Trim &amp; Export Video</button>
+            <button type="button" class="btn secondary" id="stopBtn" disabled>⏹ Stop</button>
+            <a href="/video-to-gif" class="btn secondary">🎞️ Convert Clip to GIF →</a>
+            <button type="button" class="btn secondary" id="resetBtn">↺ Pick Another Video</button>
+          </div>
+
+          <div class="progress-wrap" id="progWrap">
+            <div class="progress-bar" id="progBar"></div>
+            <div class="progress-txt" id="progTxt">0%</div>
+          </div>
+
+          <div class="status" id="statusBox">Select start and end times, then click Trim &amp; Export Video. Note: browser trimming records in real time for frame-accurate audio sync.</div>
+
+          <div class="result-box" id="resultBox">
+            <div style="font-weight:900;font-size:15px;margin-bottom:10px" id="resultMeta">Trimmed Video Ready</div>
+            <video id="vidOut" controls playsinline></video>
+            <div style="margin-top:14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
+              <a id="dlVidBtn" class="btn" download="mailfix-trimmed.webm">⬇️ Download Trimmed Video</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <article class="card">
+        <h2 style="margin-top:0">Private Browser-Based Video Trimming Without Uploads</h2>
+        <p>Uploading private phone recordings or screen captures to random cloud trimmers wastes bandwidth and exposes sensitive footage. MailFix processes frames inside your browser tab, calculating the exact bitrate required to fit your trimmed clip under WhatsApp's 16 MB or Discord's 10 MB upload cap.</p>
+        <section class="faq">
+          <h2>Frequently Asked Questions</h2>
+          <details open>
+            <summary>Why does trimming take the length of the selected clip?</summary>
+            <p>To trim safely without forcing a 30 MB WebAssembly download or breaking site compatibility, MailFix uses native browser <code>MediaRecorder</code> synced to playback time so video and audio stay accurately aligned.</p>
+          </details>
+          <details>
+            <summary>What file format does the trimmed video download as?</summary>
+            <p>Your browser picks the highest-compatibility format it supports natively — MP4 (H.264) on Safari and newer Chromium browsers, or WebM (VP9/VP8) on desktop browsers.</p>
+          </details>
+        </section>
+      </article>
+    </main>
+
+    <aside class="side" aria-label="Related Client-Side Utilities">
+      <h2>Media &amp; PDF Tools</h2>
+      <p>Zero server uploads. Everything runs locally.</p>
+      <details open>
+        <summary>Video &amp; Image Studio</summary>
+        <a href="/video-trimmer" aria-current="page">✂️ Video Trimmer</a>
+        <a href="/video-to-gif">🎞️ Video to GIF (Size Cap)</a>
+        <a href="/remove-background">🪄 Background Remover</a>
+        <a href="/image-compressor">🖼️ Image Compressor</a>
+        <a href="/image-converter">🔄 Image Converter</a>
+        <a href="/image-resizer">📐 Image Resizer</a>
+      </details>
+      <details>
+        <summary>PDF &amp; Finance Tools</summary>
+        <a href="/merge-pdf">📑 Merge PDF</a>
+        <a href="/split-pdf">✂️ Split PDF</a>
+        <a href="/compress-pdf">🗜️ Compress PDF</a>
+        <a href="/loan-prepayment-calculator">📉 Loan Prepay Sliders</a>
+      </details>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <div>© 2026 MailFix · <a href="/">Home</a> · <a href="/video-to-gif">Video to GIF</a> · <a href="/image-compressor">Image Compressor</a> · <a href="/sitemap">All Tools</a> · <a href="/privacy">Privacy Policy</a></div>
+</footer>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  let srcUrl = null;
+  let outUrl = null;
+  let capMB = 16;
+  let recorder = null;
+  let rafId = 0;
+  let isTrimming = false;
+  let loopTimer = null;
+
+  function fmtBytes(b) {
+    return b < 1024 * 1024 ? (b / 1024).toFixed(1) + ' KB' : (b / (1024 * 1024)).toFixed(2) + ' MB';
+  }
+  function setStatus(msg, cls) {
+    const s = $('statusBox');
+    s.className = 'status' + (cls ? ' ' + cls : '');
+    s.textContent = msg;
+  }
+  function setProg(pct, text) {
+    $('progWrap').classList.add('show');
+    $('progBar').style.width = Math.min(100, Math.max(0, pct)) + '%';
+    $('progTxt').textContent = text || Math.round(pct) + '%';
+  }
+  function pickMime() {
+    const candidates = [
+      'video/mp4;codecs=avc1,mp4a.40.2',
+      'video/mp4',
+      'video/webm;codecs=vp9,opus',
+      'video/webm;codecs=vp8,opus',
+      'video/webm'
+    ];
+    for (const c of candidates) {
+      if (window.MediaRecorder && MediaRecorder.isTypeSupported(c)) return c;
+    }
+    return '';
+  }
+
+  function updateLen() {
+    const dur = Math.max(0.2, (Number($('endNum').value) || 0) - (Number($('startNum').value) || 0));
+    $('clipLenLbl').textContent = dur.toFixed(1) + 's';
+  }
+
+  function loadFile(file) {
+    if (!file || !file.type.startsWith('video/')) {
+      setStatus('Please pick a valid MP4, WebM, or MOV video file.', 'error');
+      return;
+    }
+    if (srcUrl) URL.revokeObjectURL(srcUrl);
+    if (outUrl) { URL.revokeObjectURL(outUrl); outUrl = null; }
+    $('resultBox').classList.remove('show');
+    $('progWrap').classList.remove('show');
+    srcUrl = URL.createObjectURL(file);
+    const vid = $('vidPlayer');
+    vid.src = srcUrl;
+    vid.onloadedmetadata = () => {
+      const dur = Math.max(0.5, vid.duration || 10);
+      const defEnd = Math.min(dur, 15);
+      $('startRange').max = $('endRange').max = $('startNum').max = $('endNum').max = dur.toFixed(1);
+      $('startRange').value = $('startNum').value = '0';
+      $('endRange').value = $('endNum').value = defEnd.toFixed(1);
+      $('workArea').classList.add('show');
+      updateLen();
+      setStatus('Loaded "' + file.name + '" (' + vid.videoWidth + '×' + vid.videoHeight + ', ' + dur.toFixed(1) + 's, ' + fmtBytes(file.size) + ').', '');
+    };
+  }
+
+  const dz = $('dropZone');
+  dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('dragover'); });
+  dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
+  dz.addEventListener('drop', e => { e.preventDefault(); dz.classList.remove('dragover'); if (e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]); });
+  $('vidFile').addEventListener('change', e => { if (e.target.files[0]) loadFile(e.target.files[0]); e.target.value = ''; });
+
+  function syncTrim(which, fromNum) {
+    const vid = $('vidPlayer');
+    const maxD = Math.max(0.5, vid.duration || 10);
+    let s = Number(fromNum && which === 'start' ? $('startNum').value : $('startRange').value);
+    let e = Number(fromNum && which === 'end' ? $('endNum').value : $('endRange').value);
+    s = Math.max(0, Math.min(maxD - 0.3, s));
+    e = Math.max(s + 0.3, Math.min(maxD, e));
+    $('startRange').value = $('startNum').value = s.toFixed(1);
+    $('endRange').value = $('endNum').value = e.toFixed(1);
+    vid.currentTime = which === 'start' ? s : e;
+    updateLen();
+  }
+  $('startRange').addEventListener('input', () => syncTrim('start', false));
+  $('endRange').addEventListener('input', () => syncTrim('end', false));
+  $('startNum').addEventListener('change', () => syncTrim('start', true));
+  $('endNum').addEventListener('change', () => syncTrim('end', true));
+
+  $('capBar').addEventListener('click', e => {
+    const b = e.target.closest('[data-cap]');
+    if (!b) return;
+    capMB = Number(b.dataset.cap);
+    $('capBar').querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
+  });
+
+  $('previewClipBtn').addEventListener('click', () => {
+    const vid = $('vidPlayer');
+    const s = Number($('startNum').value) || 0;
+    const e = Number($('endNum').value) || 5;
+    vid.currentTime = s;
+    vid.play();
+    if (loopTimer) clearInterval(loopTimer);
+    loopTimer = setInterval(() => {
+      if (vid.paused) { clearInterval(loopTimer); return; }
+      if (vid.currentTime >= e) vid.currentTime = s;
+    }, 80);
+  });
+
+  function stopTrim() {
+    isTrimming = false;
+    cancelAnimationFrame(rafId);
+    const vid = $('vidPlayer');
+    vid.pause();
+    if (recorder && recorder.state === 'recording') recorder.stop();
+  }
+  $('stopBtn').addEventListener('click', stopTrim);
+  $('resetBtn').addEventListener('click', () => {
+    stopTrim();
+    if (srcUrl) { URL.revokeObjectURL(srcUrl); srcUrl = null; }
+    if (outUrl) { URL.revokeObjectURL(outUrl); outUrl = null; }
+    $('workArea').classList.remove('show');
+    $('resultBox').classList.remove('show');
+  });
+
+  $('trimBtn').addEventListener('click', async () => {
+    const vid = $('vidPlayer');
+    if (!vid.src) return;
+    if (!window.MediaRecorder) {
+      setStatus('Your browser does not support MediaRecorder video export. Try Chrome, Edge, Firefox, or Safari 16+.', 'error');
+      return;
+    }
+    const start = Number($('startNum').value) || 0;
+    const end = Number($('endNum').value) || 5;
+    const dur = Math.max(0.3, end - start);
+    const maxH = Number($('maxHeight').value);
+    const keepAudio = $('muteAudio').value === 'keep';
+
+    let w = vid.videoWidth || 1280;
+    let h = vid.videoHeight || 720;
+    if (maxH > 0 && h > maxH) {
+      w = Math.round((w * maxH) / h / 2) * 2;
+      h = maxH;
+    } else if (capMB > 0 && capMB <= 10 && h > 720) {
+      w = Math.round((w * 720) / h / 2) * 2;
+      h = 720;
+    }
+
+    const canvas = document.createElement('canvas');
+    canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    const stream = canvas.captureStream(30);
+
+    if (keepAudio) {
+      try {
+        const capStream = vid.captureStream ? vid.captureStream() : (vid.mozCaptureStream ? vid.mozCaptureStream() : null);
+        if (capStream) {
+          capStream.getAudioTracks().forEach(t => stream.addTrack(t));
+        }
+      } catch {}
+    }
+
+    const mime = pickMime();
+    const targetBps = capMB > 0
+      ? Math.min(6000000, Math.max(250000, Math.floor(((capMB * 8 * 1024 * 1024 * 0.85) / dur) - 96000)))
+      : 4500000;
+
+    const opts = mime ? { mimeType: mime, videoBitsPerSecond: targetBps } : { videoBitsPerSecond: targetBps };
+    const chunks = [];
+    try {
+      recorder = new MediaRecorder(stream, opts);
+    } catch {
+      recorder = new MediaRecorder(stream);
+    }
+
+    $('trimBtn').disabled = true;
+    $('stopBtn').disabled = false;
+    $('resultBox').classList.remove('show');
+    if (outUrl) { URL.revokeObjectURL(outUrl); outUrl = null; }
+    isTrimming = true;
+
+    recorder.ondataavailable = ev => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+    recorder.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      $('trimBtn').disabled = false;
+      $('stopBtn').disabled = true;
+      if (!chunks.length) {
+        setStatus('No video frames captured.', 'error');
+        return;
+      }
+      const finalMime = recorder.mimeType || mime || 'video/webm';
+      const ext = finalMime.includes('mp4') ? 'mp4' : 'webm';
+      const blob = new Blob(chunks, { type: finalMime });
+      outUrl = URL.createObjectURL(blob);
+      $('vidOut').src = outUrl;
+      $('dlVidBtn').href = outUrl;
+      $('dlVidBtn').download = 'mailfix-trimmed-' + dur.toFixed(0) + 's.' + ext;
+      $('resultMeta').textContent = fmtBytes(blob.size) + ' · ' + w + '×' + h + ' · ' + dur.toFixed(1) + 's (' + ext.toUpperCase() + ')';
+      $('resultBox').classList.add('show');
+      setProg(100, 'Done · ' + fmtBytes(blob.size));
+      setStatus('Trimmed video ready (' + fmtBytes(blob.size) + ')!', 'ok');
+    };
+
+    vid.pause();
+    vid.muted = !keepAudio;
+    await new Promise(res => {
+      const onSeek = () => { vid.removeEventListener('seeked', onSeek); res(); };
+      vid.addEventListener('seeked', onSeek);
+      vid.currentTime = start;
+      setTimeout(res, 1000);
+    });
+
+    setStatus('Trimming clip in real time (' + dur.toFixed(1) + 's)… Please keep this tab active.', '');
+    recorder.start(250);
+    await vid.play();
+
+    function pump() {
+      if (!isTrimming) return;
+      ctx.drawImage(vid, 0, 0, w, h);
+      const pct = Math.min(100, Math.max(0, ((vid.currentTime - start) / dur) * 100));
+      setProg(pct, 'Trimming ' + Math.round(pct) + '%');
+      if (vid.currentTime >= end || vid.ended) {
+        stopTrim();
+        return;
+      }
+      rafId = requestAnimationFrame(pump);
+    }
+    rafId = requestAnimationFrame(pump);
+  });
+})();
+</script>
+<script src="/mobile-menu.js" defer></script>
+</body>
+</html>

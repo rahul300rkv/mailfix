@@ -1,6 +1,8 @@
 /* MailFix shared mobile drawer + Ctrl+K Quick Tool Search */
 (function(){
   var TOOLS=[
+    {t:'🎞️ Video to GIF Converter (2MB / 5MB / 8MB Cap)',u:'/video-to-gif',c:'Client Video',k:'mp4 webm mov to gif discord slack size limit'},
+    {t:'✂️ Video Trimmer & Size Limiter',u:'/video-trimmer',c:'Client Video',k:'cut trim clip whatsapp 16mb discord 10mb browser'},
     {t:'🪄 AI Background Remover (Transparent PNG)',u:'/remove-background',c:'Client AI',k:'bg remover cutout transparent png white passport'},
     {t:'✨ Image to Prompt Generator',u:'/image-to-prompt',c:'AI Studio',k:'image to prompt midjourney flux describe photo'},
     {t:'🔄 Image Converter (JPG, PNG & WebP)',u:'/image-converter',c:'Client Image',k:'convert jpg png webp format'},
@@ -42,6 +44,7 @@
     {t:'🎯 Retirement Corpus Calculator',u:'/retirement-calculator',c:'Finance',k:'inflation pension retirement'},
     {t:'📈 SIP & Step-Up Wealth Calculator',u:'/sip-calculator',c:'Finance',k:'mutual fund post office rd sip'},
     {t:'💳 Loan EMI Calculator',u:'/emi-calculator',c:'Finance',k:'home car personal reducing emi'},
+    {t:'📉 Loan Prepayment & Prepay vs SIP Sliders',u:'/loan-prepayment-calculator',c:'Finance',k:'extra emi prepayment savings sip chart usd inr'},
     {t:'🏠 Rent vs Buy House Calculator',u:'/rent-vs-buy-calculator',c:'Finance',k:'buy house vs rent'},
     {t:'📘 8th Pay Commission Tools & Guides',u:'/8th-pay-commission-tools',c:'8th CPC',k:'fitment factor arrears da pension pay matrix'},
     {t:'🚗 Vehicle Scrap Value Calculator',u:'/vehicle-scrappage',c:'Utility',k:'car bike scrap value india'},
@@ -161,6 +164,8 @@
       '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All 80+ Tools</button>'+
       '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
       '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Generator</a>'+
+      '<a href="/video-to-gif" class="mobile-menu-link">🎞️ Video to GIF (Size Cap)</a>'+
+      '<a href="/video-trimmer" class="mobile-menu-link">✂️ Video Trimmer</a>'+
       '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
       '<a href="/image-to-prompt" class="mobile-menu-link">✨ Image to Prompt</a>'+
       '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
@@ -187,6 +192,7 @@
       '<a href="/hra-calculator" class="mobile-menu-link">🏠 HRA Exemption</a>'+
       '<a href="/sip-calculator" class="mobile-menu-link">📈 SIP &amp; Step-Up Calculator</a>'+
       '<a href="/emi-calculator" class="mobile-menu-link">💳 EMI Calculator</a>'+
+      '<a href="/loan-prepayment-calculator" class="mobile-menu-link">📉 Loan Prepayment Sliders</a>'+
       '<a href="/8th-pay-commission-tools" class="mobile-menu-link">📘 8th CPC Tools &amp; Guides</a>'+
       '<a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a>'+
       '<a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a>'+

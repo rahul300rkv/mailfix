@@ -7,6 +7,27 @@
     <language>en-in</language>
     <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://mailfix.vercel.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Loan Prepayment &amp; Prepay vs SIP Interactive Sliders</title>
+      <link>https://mailfix.vercel.app/loan-prepayment-calculator</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/loan-prepayment-calculator</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Drag extra EMI, annual step-up, and lumpsum prepayment sliders to see real-time interest &amp; years saved in INR or USD plus Prepay vs SIP wealth comparison.</description>
+    </item>
+    <item>
+      <title>Client-Side Video to GIF Converter (2MB / 5MB / 8MB Cap)</title>
+      <link>https://mailfix.vercel.app/video-to-gif</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/video-to-gif</guid>
+      <pubDate>Tue, 08 Dec 2026 11:45:00 +0000</pubDate>
+      <description>Convert MP4, WebM, and MOV clips into GIFs 100% locally with automatic sizing under target MB limits.</description>
+    </item>
+    <item>
+      <title>Free Browser Video Trimmer with Size Limit</title>
+      <link>https://mailfix.vercel.app/video-trimmer</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/video-trimmer</guid>
+      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
+      <description>Trim video timestamps locally in your browser and fit under WhatsApp 16MB or Discord 10MB limits without uploading.</description>
+    </item>
 
     <item>
       <title>Notice Period Buyout Calculator India 2025-26</title>
