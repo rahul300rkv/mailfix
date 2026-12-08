@@ -1,8 +1,8 @@
-/* Shared MailFix mobile navigation — source of truth: homepage drawer */
-.mobile-menu-toggle{display:none;align-items:center;justify-content:center;flex:0 0 auto;width:48px;height:48px;padding:9px;background:#87243f;color:#fff;border:3px solid #211519;border-radius:13px;box-shadow:3px 3px 0 #211519;cursor:pointer}
-.mobile-menu-toggle svg{display:block;width:25px;height:25px}
-.mobile-menu-toggle:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #211519}
-.mobile-menu-panel{display:block;position:fixed;inset:0;z-index:9999;background:#fcfdfb;overflow-y:auto;overscroll-behavior:contain;transform:translateX(105%);visibility:hidden;transition:transform .28s ease,visibility .28s ease;border-left:3px solid #211519}
+/* Shared mobile menu styles across MailFix */
+.mobile-menu-toggle{display:none;align-items:center!important;justify-content:center!important;width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;padding:0!important;margin:0!important;background:#fff!important;color:#211519!important;border:2px solid #211519!important;border-radius:10px!important;box-shadow:2px 2px 0 #211519!important;cursor:pointer;flex:0 0 auto!important;flex-shrink:0!important;transition:transform .12s,box-shadow .12s}
+.mobile-menu-toggle:active{transform:translate(2px,2px);box-shadow:none!important}
+.mobile-menu-toggle svg{width:20px!important;height:20px!important;display:block!important}
+.mobile-menu-panel{display:none;position:fixed;inset:0;z-index:2000;background:#fcfdfb;overflow-y:auto;transform:translateX(105%);visibility:hidden;transition:transform .28s ease,visibility .28s ease;border-left:3px solid #211519}
 .mobile-menu-panel.is-open{transform:translateX(0);visibility:visible}
 .mobile-menu-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;background:#e3e9df;border-bottom:3px solid #211519}
 .mobile-menu-brand{font-size:23px;font-weight:900;color:#211519;text-decoration:none;letter-spacing:-.7px}
@@ -10,24 +10,20 @@
 .mobile-menu-close svg{width:22px;height:22px}
 .mobile-menu-body{display:flex;flex-direction:column;gap:11px;padding:22px 20px 40px}
 .mobile-menu-cta{display:block;padding:14px 16px;text-align:center;background:#87243f;color:#fff!important;border:2px solid #211519;border-radius:12px;box-shadow:3px 3px 0 #211519;font-weight:850;text-decoration:none}
+.mobile-menu-search{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;background:#e3e9df;color:#1e1317;border:2px solid #211519;border-radius:12px;box-shadow:2px 2px 0 #211519;font:800 14px 'Plus Jakarta Sans',sans-serif;cursor:pointer;width:100%}
 .mobile-menu-section{margin:12px 0 0;padding:0 4px;color:#6b756b;font-size:11px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
 .mobile-menu-link{display:flex;align-items:center;gap:11px;padding:13px 15px;background:#fff;color:#211519!important;border:2px solid #c4cec1;border-radius:11px;font-size:15px;font-weight:750;text-decoration:none}
-.mobile-menu-link:focus-visible,.mobile-menu-cta:focus-visible,.mobile-menu-toggle:focus-visible,.mobile-menu-close:focus-visible{outline:3px solid #e66b38;outline-offset:3px}
+.mobile-menu-link:focus-visible,.mobile-menu-cta:focus-visible,.mobile-menu-toggle:focus-visible,.mobile-menu-close:focus-visible,.mobile-menu-search:focus-visible{outline:3px solid #e66b38;outline-offset:3px}
 body.mobile-menu-open{overflow:hidden}
 @media(max-width:768px){
- .nav-inner{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}
- .nav-inner>.nav-links{display:none!important}
- .mobile-menu-toggle{display:inline-flex!important}
- .mobile-menu-panel{display:block}
+  .nav-inner{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}
+  .nav-inner>.nav-links{display:none!important}
+  .mobile-menu-toggle{display:inline-flex!important}
+  .mobile-menu-panel{display:block}
 }
-@media(min-width:769px){.mobile-menu-toggle,.mobile-menu-panel{display:none!important}}
+@media(min-width:769px){.mobile-menu-toggle,.mobile-toggle,.hamburger,.mobile-menu-panel,.mobile-panel{display:none!important}}
 @media(prefers-reduced-motion:reduce){.mobile-menu-panel,.mobile-menu-toggle{transition:none!important}}
-
 /* MailFix Ctrl+K Command Palette */
-.mf-search-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;background:#fff;color:#1e1317;border:2px solid #1e1317;border-radius:9px;box-shadow:2px 2px 0 #1e1317;font:700 12px/1 'Plus Jakarta Sans',sans-serif;cursor:pointer;white-space:nowrap}
-.mf-search-btn:hover{background:#e3e9df}
-.mf-search-kbd{font-size:10px;font-weight:800;padding:2px 5px;border:1px solid #9aa796;border-radius:4px;background:#eff2ec;color:#525d52}
-@media(max-width:768px){.mf-search-kbd{display:none}.mf-search-btn{padding:6px 9px;font-size:11px}}
 .mf-cmd-backdrop{position:fixed;inset:0;z-index:9999;background:rgba(30,19,23,.56);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;padding:8vh 16px 24px}
 .mf-cmd-backdrop.is-open{display:flex}
 .mf-cmd-modal{width:100%;max-width:600px;background:#fcfdfb;border:3px solid #1e1317;border-radius:16px;box-shadow:6px 6px 0 #1e1317;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif}

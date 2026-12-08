@@ -136,26 +136,20 @@
     setupCommandPalette();
     var nav=document.querySelector('nav[aria-label="Primary"], nav');
     if(!nav)return;
-    var navInner=nav.querySelector('.nav-inner')||nav;
-    var toggle=document.getElementById('mobileMenuBtn')||document.querySelector('.mobile-toggle');
-
-    // Inject compact quick-search trigger into nav bar once
-    if(!navInner.querySelector('.mf-search-btn')){
-      var sBtn=document.createElement('button');
-      sBtn.type='button';sBtn.className='mf-search-btn';
-      sBtn.setAttribute('data-open-search','1');
-      sBtn.setAttribute('aria-label','Search all MailFix tools');
-      sBtn.innerHTML='🔍 <span>Search Tools</span> <span class="mf-search-kbd">Ctrl+K</span>';
-      if(toggle&&toggle.parentNode){toggle.parentNode.insertBefore(sBtn,toggle);}
-      else{navInner.appendChild(sBtn);}
-    }
-
+    var navInner=nav.querySelector('.nav-inner')||nav.querySelector('.nav-container')||nav;
+    var toggle=document.getElementById('mobileMenuBtn')||document.querySelector('.mobile-toggle, .hamburger, .mobile-menu-toggle');
+    var svgIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
     if(!toggle){
       toggle=document.createElement('button');toggle.type='button';toggle.id='mobileMenuBtn';toggle.className='mobile-menu-toggle';
       toggle.setAttribute('aria-label','Open menu');toggle.setAttribute('aria-controls','mobilePanel');toggle.setAttribute('aria-expanded','false');
-      toggle.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
+      toggle.innerHTML=svgIcon;
       navInner.appendChild(toggle);
-    }else{toggle.classList.add('mobile-menu-toggle');toggle.setAttribute('aria-label','Open menu');toggle.setAttribute('aria-controls','mobilePanel');}
+    }else{
+      toggle.classList.add('mobile-menu-toggle');
+      toggle.setAttribute('aria-label','Open menu');
+      toggle.setAttribute('aria-controls','mobilePanel');
+      toggle.innerHTML=svgIcon;
+    }
     var old=document.getElementById('mobilePanel');if(old)old.remove();
     var panel=document.createElement('aside');panel.id='mobilePanel';panel.className='mobile-menu-panel';panel.setAttribute('aria-label','Site navigation');panel.setAttribute('aria-hidden','true');panel.inert=true;
     panel.innerHTML=
@@ -164,19 +158,20 @@
       '</div>'+
       '<div class="mobile-menu-body">'+
       '<a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>'+
+      '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All 80+ Tools</button>'+
       '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
       '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Generator</a>'+
-      '<a href="/merge-pdf" class="mobile-menu-link">📑 Merge PDF</a>'+
-      '<a href="/split-pdf" class="mobile-menu-link">✂️ Split PDF</a>'+
-      '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
       '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
       '<a href="/image-to-prompt" class="mobile-menu-link">✨ Image to Prompt</a>'+
       '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
       '<a href="/image-converter" class="mobile-menu-link">🔄 Image Converter</a>'+
       '<a href="/image-resizer" class="mobile-menu-link">📐 Image Resizer</a>'+
+      '<a href="/merge-pdf" class="mobile-menu-link">📑 Merge PDF</a>'+
+      '<a href="/split-pdf" class="mobile-menu-link">✂️ Split PDF</a>'+
+      '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
       '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
       '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
-      '<a href="/photo-resizer" class="mobile-menu-link">📐 Exam Photo Resizer</a>'+
+      '<a href="/photo-resizer" class="mobile-menu-link">🎓 Exam Photo Resizer</a>'+
       '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
       '<p class="mobile-menu-section">AI Tools</p>'+
       '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+
@@ -203,7 +198,7 @@
     function open(){panel.classList.add('is-open');panel.setAttribute('aria-hidden','false');panel.inert=false;toggle.setAttribute('aria-expanded','true');document.body.classList.add('mobile-menu-open');document.body.style.overflow='hidden';close.focus();}
     function shut(){panel.classList.remove('is-open');panel.setAttribute('aria-hidden','true');panel.inert=true;toggle.setAttribute('aria-expanded','false');document.body.classList.remove('mobile-menu-open');document.body.style.overflow='';}
     toggle.addEventListener('click',open);close.addEventListener('click',shut);
-    panel.addEventListener('click',function(e){if(e.target.closest('a'))shut();});
+    panel.addEventListener('click',function(e){if(e.target.closest('a')||e.target.closest('[data-open-search]'))shut();});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('is-open')){shut();toggle.focus();}});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
