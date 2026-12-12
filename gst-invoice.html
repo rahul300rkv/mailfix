@@ -447,8 +447,8 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
 <nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="logo">
-      <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
-      <span>Mail<span style="color:var(--green-dk)">Fix</span></span>
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      Mail<span>Fix</span>
     </a>
     <div class="nav-links">
       <div class="nav-item">
@@ -486,34 +486,28 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
           <a href="/compress-pdf">Compress PDF</a>
           <a href="/video-trimmer">Video Trimmer</a>
           <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
           <a href="/image-compressor">Image Compressor</a>
           <a href="/image-to-pdf">Images to PDF</a>
           <a href="/pdf-to-image">PDF to Images</a>
-          <a href="/photo-resizer">Photo Resizer</a>
-          <a href="/rent-receipt">Rent Receipt</a>
           <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
         </div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;gap:8px">
-      <button type="button" class="theme-toggle" id="themeToggleBtn" aria-label="Toggle dark or light mode">🌙 Dark</button>
+    <div style="display:flex;align-items:center;gap:10px">
       <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
-      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle" id="mobileMenuBtn" aria-label="Open menu">
-        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
 </nav>
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <div class="breadcrumb-inner"><a href="/">🏠 Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">GST Invoice Generator</span></div>
-</nav>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">GST Invoice Generator</span></div></nav>
 
 <main id="main-content">
-  <div class="page-hero">
-    <div class="hero-badges">
-      <span class="page-badge">🧾 GST Bill Maker India</span>
-      <span class="page-badge privacy">🔒 100% Client-Side · No Signup</span>
-    </div>
+  <div class="page-hero mf-hero">
+    <div class="mf-pill-badge">🧾 GST Bill Maker India · 100% Client-Side</div>
     <h1>Free GST Invoice <span class="accent">Generator</span></h1>
     <p class="page-sub">Create GST Tax Invoices, Bills of Supply, Credit Notes &amp; Quotations in your browser. Direct A4 PDF download, Excel formulas, Mod-36 GSTIN check, HSN/SAC search, UPI QR, and Freelancer TDS/LUT mode.</p>
   </div>
@@ -527,12 +521,10 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
             <div class="profile-actions">
               <button type="button" class="mini-btn accent" id="saveProfileBtn">💾 Save Profile</button>
               <button type="button" class="mini-btn" id="duplicateInvBtn" title="Duplicate current invoice with next number">📄 Duplicate</button>
-              <button type="button" class="mini-btn" id="exportDataBtn" title="Download saved profile, clients, and draft as JSON">⬇️ Export my data</button>
-              <button type="button" class="mini-btn" id="clearAllDataBtn" title="Delete all saved browser data">🗑️ Clear all saved data</button>
             </div>
           </div>
           <div class="storage-note-bar">
-            <span>Saved only in this browser. Clearing browser data deletes it.</span>
+            <span>Saved only in this browser. Clearing browser data deletes it. <button type="button" class="mini-btn" id="exportDataBtn" style="min-height:28px;padding:2px 8px;font-size:11px;margin-left:6px">Export my data</button> <button type="button" class="mini-btn" id="clearAllDataBtn" style="min-height:28px;padding:2px 8px;font-size:11px">Clear all saved data</button></span>
             <span id="profileSavedStatus" class="toast-inline" aria-live="polite"></span>
           </div>
 
@@ -568,6 +560,7 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
                 <div class="pill-row">
                   <button type="button" class="pill freelance-pill" id="freelancerModeBtn" aria-pressed="false">🧑‍💻 Freelancer Mode: OFF</button>
                   <button type="button" class="pill" id="taxInclusiveBtn" aria-pressed="false">₹ Pricing: Excludes GST</button>
+                  <button type="button" class="pill" id="themeToggleBtn" aria-label="Toggle dark or light mode">🌙 Dark</button>
                 </div>
               </div>
             </div>
@@ -965,15 +958,25 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
   </div>
 </main>
 
-<footer>
+<footer class="mf-footer">
   <div class="footer-inner">
     <div class="footer-top">
-      <div class="footer-logo">MailFix</div>
+      <div class="footer-logo">Mail<span>Fix</span></div>
       <div class="footer-links">
-        <a href="/">Email Tool</a><a href="/gst-invoice">GST Invoice</a><a href="/merge-pdf">Merge PDF</a><a href="/compress-pdf">Compress PDF</a><a href="/image-compressor">Image Compressor</a><a href="/ctc-calculator">Salary Calc</a><a href="/whatsapp-dhanda">WA Dhanda</a><a href="/sitemap">Sitemap</a><a href="/privacy">Privacy Policy</a>
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
       </div>
     </div>
-    <div class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
   </div>
 </footer>
 

@@ -19,13 +19,75 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mailfix.vercel.app/"},{"@type":"ListItem","position":2,"name":"About MailFix","item":"https://mailfix.vercel.app/about"}]}
 </script>
-<link rel="stylesheet" href="/mobile-menu.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#EFF2EC;color:#1E1317;font:16px/1.7 Arial,sans-serif}a{color:#6E1E33}nav{background:#FCFDFB;border-bottom:2px solid #1E1317}.nav-inner{max-width:1050px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}.logo{font-weight:800;font-size:21px;color:#1E1317;text-decoration:none}.logo span{color:#86243E}.nav-links{display:flex;gap:18px}.nav-links a{font-size:13px;font-weight:700;text-decoration:none}.wrap{max-width:900px;margin:34px auto;padding:0 18px 55px}.hero,.section{background:#FCFDFB;border:1.5px solid #1E1317;border-radius:14px;padding:24px;margin:16px 0}.eyebrow{font-size:12px;font-weight:800;color:#6E1E33;text-transform:uppercase;letter-spacing:.08em}h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}h2{font-size:21px;margin:0 0 10px}h3{font-size:16px;margin:18px 0 6px}p,li{font-size:14px}ul{padding-left:22px}.muted{color:#525D52}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{border:1px solid #C3CEC0;border-radius:10px;padding:14px}.item strong{display:block;margin-bottom:4px}footer{background:#1E1317;color:#fff;text-align:center;padding:22px;font-size:12px}footer a{color:#fff;margin:0 8px}@media(max-width:650px){.nav-links{gap:9px}.nav-links a{font-size:11px}.grid{grid-template-columns:1fr}.hero,.section{padding:18px}.wrap{margin-top:18px}}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/mobile-menu.css"/>
 </head>
 <body>
-<nav><div class="nav-inner"><a class="logo" href="/">Mail<span>Fix</span></a><div class="nav-links"><a href="/">Home</a><a href="/ctc-calculator">Salary tools</a><a href="/privacy">Privacy</a></div></div></nav>
+<nav aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      Mail<span>Fix</span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">AI Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/job-application">Job Application</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/itr-calculator">ITR / Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/loan-prepayment-calculator">Loan Prepayment</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Business <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Generator</a>
+          <a href="/gst-invoice-guide">GST Invoice Guide</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">About MailFix</span></div></nav>
 <main class="wrap" id="main-content">
 <section class="hero"><div class="eyebrow">About · Methodology · Editorial standards</div><h1>Practical tools for Indian professionals</h1><p>MailFix brings together browser-based calculators, document utilities and AI-assisted writing tools for everyday work, salary and personal-administration tasks in India.</p><p class="muted">This page explains what the tools do, how estimates should be interpreted, where information comes from and how corrections are handled.</p></section>
 <section class="section"><h2>What MailFix provides</h2><div class="grid"><div class="item"><strong>Salary, tax and employment tools</strong><p>Calculators and guides covering CTC, take-home pay, HRA, income tax, PF, gratuity, leave encashment, retirement planning, job offers and workplace documents.</p></div><div class="item"><strong>Everyday document utilities</strong><p>PDF and image conversion, photo resizing, date calculations, QR generation and other practical browser-based utilities.</p></div><div class="item"><strong>AI-assisted writing</strong><p>Writing tools help turn rough or Hinglish drafts into more polished workplace messages. Generated text should be reviewed before sending.</p></div><div class="item"><strong>India-focused context</strong><p>Where relevant, tools explain Indian salary conventions, tax rules, employment terminology and government processes.</p></div></div></section>
@@ -35,7 +97,27 @@
 <section class="section"><h2>Corrections and feedback</h2><p>If you find a calculation issue, outdated rule, broken link or unclear explanation, please use the <a href="https://github.com/rahul300rkv/mailfix/issues" target="_blank" rel="noopener noreferrer">public MailFix issue tracker</a> or the contact route made available on the website. Include the page URL, the relevant section and an official source where possible. Do not include personal salary records, identity documents or other sensitive information in a public issue.</p><p class="muted">MailFix does not publish an individual author credential or claim professional certification for its tools. The pages should be evaluated by their disclosed formulas, assumptions, source references and limitations.</p></section>
 <section class="section"><h2>Explore MailFix</h2><p><a href="/ctc-calculator">CTC calculator</a> · <a href="/salary-breakup-calculator">Salary breakup</a> · <a href="/job-offer-comparison">Job offer comparison</a> · <a href="/emi-calculator">EMI calculator</a> · <a href="/image-to-pdf">Images to PDF</a> · <a href="/pdf-to-image">PDF to images</a> · <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Sitemap</a></p></section>
 </main>
-<footer>© 2026 MailFix · <a href="/">Home</a><a href="/privacy">Privacy</a><a href="/sitemap">Sitemap</a></footer>
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
+  </div>
+</footer>
 <script src="/mobile-menu.js" defer></script>
 </body>
 </html>

@@ -132,7 +132,6 @@
     }
   ]
 }</script>
-<link rel="stylesheet" href="/mobile-menu.css"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
@@ -209,6 +208,7 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
 @media(max-width:920px){.layout{grid-template-columns:1fr}.side{position:static}}
 @media(max-width:640px){.trim-grid,.fields{grid-template-columns:1fr}.nav-links{display:none}}
 </style>
+<link rel="stylesheet" href="/mobile-menu.css"/>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -217,28 +217,70 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
 
 <nav aria-label="Primary">
   <div class="nav-inner">
-    <a href="/" class="logo">Mail<span>Fix</span></a>
+    <a href="/" class="logo">
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      Mail<span>Fix</span>
+    </a>
     <div class="nav-links">
-      <a href="/video-trimmer" aria-current="page">Video Trimmer</a>
-      <a href="/video-to-gif">Video to GIF</a>
-      <a href="/image-compressor">Image Compressor</a>
-      <a href="/remove-background">Remove BG</a>
-      <a href="/compress-pdf">Compress PDF</a>
-      <a href="/loan-prepayment-calculator">Loan Prepay</a>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">AI Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/job-application">Job Application</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/itr-calculator">ITR / Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/loan-prepayment-calculator">Loan Prepayment</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Business <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Generator</a>
+          <a href="/gst-invoice-guide">GST Invoice Guide</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+        </div>
+      </div>
     </div>
-    <button aria-label="Open navigation menu" aria-expanded="false" class="mobile-toggle" id="mobileMenuBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
   </div>
 </nav>
 
-<div class="breadcrumb"><a href="/">🏠 Home</a> › <a href="/sitemap">Tools</a> › <span>Video Trimmer &amp; Size Limiter</span></div>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/sitemap">Tools</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">Video Trimmer &amp; Size Limiter</span></div></nav>
 
 <div class="wrap">
-  <section class="hero">
-    <div class="eyebrow-row">
-      <span class="eyebrow">Client-Side Video Cutter</span>
-      <span class="privacy-pill">🔒 100% Local Processing · Zero Server Uploads</span>
-    </div>
-    <h1>Free Video Trimmer with Target Size Limit</h1>
+  <section class="hero mf-hero">
+    <div class="mf-pill-badge">Client-Side Video Cutter</div>
+    <h1>Free Video Trimmer with Target Size <span class="accent">Limit</span></h1>
     <p>Cut exact start and end timestamps from MP4, WebM, or MOV videos directly in your browser. Target WhatsApp (16 MB), Discord (10 MB), or compact email limits automatically.</p>
   </section>
 
@@ -409,8 +451,26 @@ footer a{color:#ffd6c2;text-decoration:none;font-weight:700}
   </div>
 </div>
 
-<footer>
-  <div>© 2026 MailFix · <a href="/">Home</a> · <a href="/video-to-gif">Video to GIF</a> · <a href="/image-compressor">Image Compressor</a> · <a href="/sitemap">All Tools</a> · <a href="/privacy">Privacy Policy</a></div>
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
+  </div>
 </footer>
 
 <script>

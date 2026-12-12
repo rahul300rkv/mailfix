@@ -35,15 +35,73 @@ footer{border-top:2px solid var(--black);background:var(--white);padding:22px;te
 @media(max-width:760px){.calc-grid{grid-template-columns:1fr}.loan-types{grid-template-columns:repeat(4,minmax(0,1fr))}.nav-links a:not(.nav-cta){display:none}.tool-shell{padding-left:13px;padding-right:13px}.card{box-shadow:var(--shadow-sm)}}
 @media(max-width:480px){.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.card-body{padding:14px}.tools-sidebar{grid-template-columns:1fr}.tools-sidebar h2,.tools-sidebar .sidebar-intro,.tools-sidebar .sidebar-note{grid-column:auto}.loan-types{grid-template-columns:repeat(3,minmax(0,1fr))}.result-stats{gap:7px}.stat strong{font-size:13px}}
 </style>
-<link rel="stylesheet" href="/mobile-menu.css">
+<link rel="stylesheet" href="/mobile-menu.css"/>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<nav aria-label="Primary"><div class="nav-inner"><a class="logo" href="/">Mail<span>Fix</span></a><div class="nav-links"><a href="/ctc-calculator">CTC Calculator</a><a href="/salary-breakup-calculator">Salary Breakup</a><a href="/pf-calculator">PF Calculator</a><a class="nav-cta" href="/#main-tool">Free Tools</a></div></div></nav>
-<div class="breadcrumb"><a href="/">Home</a> &nbsp;›&nbsp; <span aria-current="page">EMI Calculator</span></div>
-<header class="hero"><div class="badge">₹ Loan &amp; Finance Calculator</div><h1>EMI <span>Calculator</span></h1><p>Estimate your monthly instalment for a home, car, personal or other loan. Compare interest, total repayment and the impact of extra monthly payments.</p></header>
+<nav aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      Mail<span>Fix</span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">AI Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/job-application">Job Application</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/itr-calculator">ITR / Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/loan-prepayment-calculator">Loan Prepayment</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Business <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Generator</a>
+          <a href="/gst-invoice-guide">GST Invoice Guide</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">EMI Calculator</span></div></nav>
+<header class="hero mf-hero"><div class="mf-pill-badge">₹ Loan &amp; Finance Calculator</div><h1>EMI <span>Calculator</span></h1><p>Estimate your monthly instalment for a home, car, personal or other loan. Compare interest, total repayment and the impact of extra monthly payments.</p></header>
 <main class="tool-shell"><div class="page-layout"><div class="primary-column">
 <p class="intro">Choose a loan category to load an illustrative starting rate and tenure, then enter the figures from your lender. Results use the standard monthly reducing-balance method and are estimates, not loan offers.</p>
 <section class="card"><div class="card-head"><span>1. Choose your loan type</span><span>India · INR</span></div><div class="card-body">
@@ -94,7 +152,27 @@ footer{border-top:2px solid var(--black);background:var(--white);padding:22px;te
 <details open><summary>Everyday tools</summary><a href="/gst-invoice">GST Invoice Generator</a><a href="/photo-resizer">Photo Resizer</a><a href="/qr-generator">QR Generator</a><a href="/date-calculator">Date &amp; Age Calculator</a><a href="/emi-calculator" aria-current="page">EMI Calculator</a><a href="/rent-vs-buy-calculator">Rent vs Buy Calculator</a><a href="/crs-calculator">Canada CRS Calculator</a><a href="/edd-calculator">EDD Calculator</a></details>
 <p class="sidebar-note">Figures are estimates. Review generated content and verify applicable rules before making financial, employment or compliance decisions.</p></aside>
 </div></main>
-<footer><p>© MailFix · Free tools for India</p><p style="margin-top:7px"><a href="/">Home</a><a href="/privacy">Privacy</a><a href="/sitemap">All tools</a></p></footer>
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
+  </div>
+</footer>
 <script>
 (function(){
 'use strict';

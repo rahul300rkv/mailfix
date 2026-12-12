@@ -408,7 +408,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 :focus-visible{outline:3px solid #6E1E33;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
-<style>.tool-shell{max-width:1400px;margin:0 auto;padding:0 22px 58px}.page-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}.primary-column{min-width:0}.tools-sidebar{position:sticky;top:82px;background:var(--card);border:2px solid var(--black);border-radius:15px;box-shadow:var(--shadow);padding:16px}.tools-sidebar h2{font-size:16px;margin-bottom:4px}.tools-sidebar .sidebar-intro{font-size:11px;color:var(--muted);margin-bottom:12px}.tools-sidebar details{border-top:1px solid var(--border);padding:10px 0}.tools-sidebar summary{font-size:12px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}.tools-sidebar summary::-webkit-details-marker{display:none}.tools-sidebar summary::after{content:"+";font-size:16px;line-height:1}.tools-sidebar details[open] summary::after{content:"−"}.tools-sidebar details a{display:block;padding:7px 8px;margin-top:5px;border-radius:7px;background:var(--green-xs);font-size:11px;font-weight:700;text-decoration:none}.tools-sidebar details a:hover{text-decoration:underline;background:#d8e3d2}.tools-sidebar .sidebar-note{font-size:10px;color:var(--muted);line-height:1.5;margin-top:12px}@media(max-width:1100px){.page-layout{grid-template-columns:1fr}.tools-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.tools-sidebar h2,.tools-sidebar .sidebar-intro,.tools-sidebar .sidebar-note{grid-column:1/-1}}.form-wrap{max-width:none;margin:0 auto}</style><link rel="stylesheet" href="/mobile-menu.css">
+<style>.tool-shell{max-width:1400px;margin:0 auto;padding:0 22px 58px}.page-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}.primary-column{min-width:0}.tools-sidebar{position:sticky;top:82px;background:var(--card);border:2px solid var(--black);border-radius:15px;box-shadow:var(--shadow);padding:16px}.tools-sidebar h2{font-size:16px;margin-bottom:4px}.tools-sidebar .sidebar-intro{font-size:11px;color:var(--muted);margin-bottom:12px}.tools-sidebar details{border-top:1px solid var(--border);padding:10px 0}.tools-sidebar summary{font-size:12px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}.tools-sidebar summary::-webkit-details-marker{display:none}.tools-sidebar summary::after{content:"+";font-size:16px;line-height:1}.tools-sidebar details[open] summary::after{content:"−"}.tools-sidebar details a{display:block;padding:7px 8px;margin-top:5px;border-radius:7px;background:var(--green-xs);font-size:11px;font-weight:700;text-decoration:none}.tools-sidebar details a:hover{text-decoration:underline;background:#d8e3d2}.tools-sidebar .sidebar-note{font-size:10px;color:var(--muted);line-height:1.5;margin-top:12px}@media(max-width:1100px){.page-layout{grid-template-columns:1fr}.tools-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.tools-sidebar h2,.tools-sidebar .sidebar-intro,.tools-sidebar .sidebar-note{grid-column:1/-1}}.form-wrap{max-width:none;margin:0 auto}</style><link rel="stylesheet" href="/mobile-menu.css"/>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -419,34 +419,58 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 <nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="logo">
-      <div class="logo-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-      </div>
-      MailFix
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      Mail<span>Fix</span>
     </a>
     <div class="nav-links">
       <div class="nav-item">
-        <button class="nav-trigger">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <button class="nav-trigger" type="button">AI Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
         <div class="dropdown-panel">
-          <a href="/notice-period-calculator">Notice Period Buyout</a>
-          <a href="/sip-calculator">SIP &amp; Step-Up Calc</a>
-          <a href="/nps-calculator">NPS Pension Calc</a>
-          <a href="/ctc-calculator">CTC to In-Hand</a>
-          <a href="/city-compare">City Salary Compare</a>
-          <a href="/hra-calculator">HRA Exemption</a>
-          <a href="/itr-calculator">ITR / Tax</a>
-          <a href="/increment-calculator">Govt Increment</a>
-          <a href="/leave-encashment">Leave Encashment</a>
-          <a href="/retirement-calculator">Retirement</a>
+          <a href="/">Email Fixer</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/job-application">Job Application</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
         </div>
       </div>
-      
-      
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/itr-calculator">ITR / Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/loan-prepayment-calculator">Loan Prepayment</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Business <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Generator</a>
+          <a href="/gst-invoice-guide">GST Invoice Guide</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+        </div>
+      </div>
     </div>
-    <div style="display:flex;align-items:center;gap:12px">
+    <div style="display:flex;align-items:center;gap:10px">
       <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
-      <button aria-controls="mobilePanel" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileMenuBtn">
-        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
@@ -488,10 +512,10 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 </div>
 <!-- ═══════════════ END NAV SNIPPET ═══════════════ -->
 
-<nav class="breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">🏠 Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">Sarkari Letter</span></div></nav>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">Sarkari Letter</span></div></nav>
 <main id="main-content"><div class="tool-shell"><div class="page-layout"><div class="primary-column">
-<div class="page-hero">
-  <div class="page-badge">🏛️ AI Letter Generator</div>
+<div class="page-hero mf-hero">
+  <div class="mf-pill-badge">🏛️ AI Letter Generator</div>
   <h1>Sarkari Letter <span class="accent">Generator</span></h1>
   <p class="page-sub">Bank, bijli, paani, ration — generate formal application letters for any government or official work. English, Hindi or Hinglish.</p>
 </div>
@@ -579,7 +603,27 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   <div class="faq-list"><details class="faq-item"><summary>What types of government letters can I generate?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">The tool generates applications for: water/electricity/municipal complaints (Bijli-Paani shikayat), police complaints (FIR request, lost property), bank applications (account opening, loan NOC, name change), RTI (Right to Information) applications, and general applications to government departments.</div></details><details class="faq-item"><summary>Should I write government letters in Hindi or English?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">State government offices (especially in Hindi-belt states like UP, MP, Rajasthan, Bihar) generally prefer Hindi. Central government offices and urban municipal corporations accept English. Banks accept both. When in doubt, submit one copy in each language — this tool supports both.</div></details><details class="faq-item"><summary>What is the correct format for a government application letter?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">A standard government letter format includes: your name and address (top left), date, the designation and address of the recipient, a clear subject line starting with 'Vishay:' or 'Subject:', the body of the letter (formal, factual, numbered points), and closing with 'Bhavdeey' (Hindi) or 'Yours faithfully' (English) followed by your signature.</div></details><details class="faq-item"><summary>How do I file an RTI application?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">An RTI (Right to Information Act 2005) application is filed to the Public Information Officer (PIO) of the concerned department with a ₹10 fee (or online on the RTI portal for Central Government). The authority must respond within 30 days. Use the RTI template in this tool to draft a correctly formatted request.</div></details><details class="faq-item"><summary>Can I use this for bank-related official letters?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. The tool generates bank letters for: savings account opening, change of address/name/nominee, account closure, loan NOC requests, fixed deposit premature closure, and NEFT/RTGS dispute letters — all in the formal language banks expect.</div></details></div>
 </div></div>
 </div><aside class="tools-sidebar" aria-label="Other MailFix tools"><h2>Explore MailFix tools</h2><p class="sidebar-intro">Quick access to related calculators and useful tools.</p><details open><summary>Salary &amp; payroll</summary><a href="/ctc-calculator">CTC to In-Hand Calculator</a><a href="/salary-breakup-calculator">Salary Breakup Calculator</a><a href="/salary-slip-calculator">Salary Slip Calculator</a><a href="/new-labour-code-salary-guide">New Labour Code Salary Guide</a></details><details><summary>Provident fund</summary><a href="/pf-calculator">EPF Calculator</a><a href="/pf-transfer-guide">PF Transfer Guide</a><a href="/epf-withdrawal-guide">EPF Withdrawal Guide</a></details><details><summary>Exit &amp; benefits</summary><a href="/full-and-final-settlement">Full &amp; Final Settlement Calculator</a><a href="/notice-period-calculator">Notice Period Buyout</a><a href="/leave-encashment">Leave Encashment Calculator</a><a href="/gratuity-rules-india">Gratuity Rules and Eligibility</a></details><details><summary>Tax calculators &amp; guides</summary><a href="/itr-calculator">Income Tax Calculator</a><a href="/income-tax-slabs">Income Tax Slabs</a><a href="/new-vs-old-tax-regime">Old vs New Tax Regime</a><a href="/home-loan-tax-benefit-calculator">Home Loan Tax Benefit Calculator</a></details><details><summary>Everyday tools</summary><a href="/gst-invoice">GST Invoice Generator</a><a href="/photo-resizer">Photo Resizer</a><a href="/whatsapp-dhanda">WhatsApp Dhanda</a><a href="/sarkari-letter" aria-current="page">Sarkari Letter</a></details><p class="sidebar-note">Tools open in the same tab. Figures are estimates; check the relevant official rules and portal before making financial or compliance decisions.</p></aside></div></div></main>
-<footer><div class="footer-inner"><div class="footer-top"><div class="footer-logo">MailFix</div><div class="footer-links"><a href="/">Email Tool</a><a href="/ctc-calculator">Salary Calc</a><a href="/income-tax-slabs">Tax Slabs</a><a href="/how-ctc-is-calculated">CTC Guide</a><a href="/new-vs-old-tax-regime">Tax Regime</a><a href="/salary-glossary">Glossary</a><a href="/city-compare">City Compare</a><a href="/whatsapp-dhanda">WA Dhanda</a><a href="/sarkari-letter">Sarkari Letter</a><a href="/sitemap">Sitemap</a> <a href="/privacy">Privacy Policy</a></div></div><div class="footer-copy">© 2026 MailFix. Free Tools for Indian Professionals.</div></div></footer>
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
+  </div>
+</footer>
 <script>
   let selectedCat = 'bank';
   let lastLetter = '';
