@@ -877,21 +877,22 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
     const rows = sim.yearRows;
     const pts = rows.length;
 
-    let seriesA = [], seriesB = [], lblA = '', lblB = '', colA = '#64748B', colB = '#86243E';
+    const isDarkTheme = document.documentElement.getAttribute('data-theme') === 'dark';
+    let seriesA = [], seriesB = [], lblA = '', lblB = '', colA = '#64748B', colB = isDarkTheme ? '#F28BA3' : '#86243E';
     if (chartMode === 'balance') {
       seriesA = [sim.P].concat(rows.map(r => r.origBal));
       seriesB = [sim.P].concat(rows.map(r => r.prepBal));
       lblA = 'Without Prepay';
       lblB = 'With Prepayment';
       colA = '#94A3B8';
-      colB = '#86243E';
+      colB = isDarkTheme ? '#F28BA3' : '#86243E';
     } else {
       seriesA = [0].concat(rows.map(r => r.sipWealth));
       seriesB = [0].concat(rows.map(r => r.prepWealth));
       lblA = 'Extra in SIP';
       lblB = 'Prepay + Reinvest EMI';
       colA = '#FF6B2B';
-      colB = '#047857';
+      colB = isDarkTheme ? '#34D399' : '#047857';
     }
 
     $('chartLegend').innerHTML =
@@ -904,8 +905,8 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
 
     // Grid & Y labels
     ctx.font = '700 11px "Plus Jakarta Sans",sans-serif';
-    ctx.fillStyle = '#525D52';
-    ctx.strokeStyle = '#E2E8DF';
+    ctx.fillStyle = isDarkTheme ? '#C2B6BA' : '#525D52';
+    ctx.strokeStyle = isDarkTheme ? '#3B2D32' : '#E2E8DF';
     ctx.lineWidth = 1;
     for (let g = 0; g <= 4; g++) {
       const val = (maxVal * g) / 4;
@@ -950,13 +951,13 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
     if (typeof hoverIdx === 'number' && hoverIdx >= 0 && hoverIdx <= pts) {
       const hx = xAt(hoverIdx);
       ctx.beginPath(); ctx.moveTo(hx, pad.t); ctx.lineTo(hx, pad.t + ch);
-      ctx.strokeStyle = '#1E1317'; ctx.lineWidth = 1.2; ctx.stroke();
+      ctx.strokeStyle = isDarkTheme ? '#F4EFEF' : '#1E1317'; ctx.lineWidth = 1.2; ctx.stroke();
 
       [seriesA[hoverIdx], seriesB[hoverIdx]].forEach((val, idx) => {
         ctx.beginPath(); ctx.arc(hx, yAt(val), 5, 0, Math.PI * 2);
         ctx.fillStyle = idx === 0 ? colA : colB;
         ctx.fill();
-        ctx.lineWidth = 2; ctx.strokeStyle = '#1E1317'; ctx.stroke();
+        ctx.lineWidth = 2; ctx.strokeStyle = isDarkTheme ? '#120D0F' : '#1E1317'; ctx.stroke();
       });
 
       const savedAtY = hoverIdx === 0 ? 0 : rows[hoverIdx - 1].cumIntSaved;
@@ -1089,6 +1090,7 @@ footer a{color:#FFD6C2;text-decoration:none;font-weight:700}
   if (sp.get('sip')) $('sipRateNum').value = $('sipRateRange').value = sp.get('sip');
 
   window.addEventListener('resize', () => { if (lastSim) drawChart(lastSim); });
+  window.addEventListener('mf-theme-change', () => { if (lastSim) drawChart(lastSim); });
   simulate();
 })();
 </script>

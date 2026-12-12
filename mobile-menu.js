@@ -23,6 +23,7 @@
       btn.setAttribute('title',dark?'Switch to light mode':'Switch to dark mode');
       btn.setAttribute('aria-pressed',dark?'true':'false');
     }
+    try{window.dispatchEvent(new CustomEvent('mf-theme-change',{detail:{theme:dark?'dark':'light'}}));}catch(e){}
   }
   (function(){
     var saved=getStoredTheme();
