@@ -68,6 +68,7 @@
     {t:'📈 Increment & Hike Calculator',u:'/increment-calculator',c:'Salary',k:'hike percentage salary increment'},
     {t:'⚖️ Job Offer Comparison Calculator',u:'/job-offer-comparison',c:'Salary',k:'compare two offers ctc'},
     {t:'🏙️ City Salary & Cost Comparison',u:'/city-compare',c:'Salary',k:'bangalore mumbai delhi indore pune'},
+    {t:'🎁 Gratuity Calculator (CTC 4.81% & Limit)',u:'/gratuity-calculator',c:'Salary',k:'gratuity 15/26 ctc 20 lakh 25 lakh eligibility'},
     {t:'🧾 Full & Final Settlement Calculator',u:'/full-and-final-settlement',c:'Salary',k:'fnf exit gratuity leave notice'},
     {t:'💼 Notice Period Buyout Calculator',u:'/notice-period-calculator',c:'Salary',k:'shortfall buyout gst notice'},
     {t:'🏖️ Leave Encashment Calculator',u:'/leave-encashment',c:'Salary',k:'earned leave exemption'},
