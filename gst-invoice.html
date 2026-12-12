@@ -560,7 +560,6 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
                 <div class="pill-row">
                   <button type="button" class="pill freelance-pill" id="freelancerModeBtn" aria-pressed="false">🧑‍💻 Freelancer Mode: OFF</button>
                   <button type="button" class="pill" id="taxInclusiveBtn" aria-pressed="false">₹ Pricing: Excludes GST</button>
-                  <button type="button" class="pill" id="themeToggleBtn" aria-label="Toggle dark or light mode">🌙 Dark</button>
                 </div>
               </div>
             </div>
@@ -1207,23 +1206,6 @@ footer{background:#1E1317;color:white;padding:38px 20px;border-top:4px solid var
     return [t.getFullYear(),String(t.getMonth()+1).padStart(2,'0'),String(t.getDate()).padStart(2,'0')].join('-');
   }
   $('invDate').value=todayIso();
-
-  // Theme setup
-  function applyTheme(theme){
-    var dark=(theme==='dark');
-    document.documentElement.setAttribute('data-theme',dark?'dark':'light');
-    $('themeToggleBtn').textContent=dark?'☀️ Light':'🌙 Dark';
-    safeStorage.set(KEYS.THEME,dark?'dark':'light');
-  }
-  var initialTheme=safeStorage.get(KEYS.THEME,'');
-  if(!initialTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){
-    initialTheme='dark';
-  }
-  applyTheme(initialTheme==='dark'?'dark':'light');
-  $('themeToggleBtn').addEventListener('click',function(){
-    var isDark=document.documentElement.getAttribute('data-theme')==='dark';
-    applyTheme(isDark?'light':'dark');
-  });
 
   // Mobile Tab Switcher (Form / Preview)
   function setMobileTab(tab){

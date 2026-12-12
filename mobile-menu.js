@@ -1,5 +1,40 @@
 /* MailFix shared mobile drawer + Ctrl+K Quick Tool Search */
 (function(){
+
+  /* Sitewide Dark / Light Theme Persistence */
+  var THEME_KEY='mailfix_theme';
+  var MOON_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  var SUN_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>';
+  function getStoredTheme(){
+    try{return (window.localStorage.getItem(THEME_KEY)||'').replace(/"/g,'');}catch(e){return '';}
+  }
+  function saveStoredTheme(t){
+    try{window.localStorage.setItem(THEME_KEY,t);}catch(e){}
+  }
+  function applySiteTheme(t){
+    var dark=(t==='dark');
+    document.documentElement.setAttribute('data-theme',dark?'dark':'light');
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta)meta.setAttribute('content',dark?'#120D0F':'#6E1E33');
+    var btn=document.getElementById('mfThemeBtn');
+    if(btn){
+      btn.innerHTML=dark?SUN_SVG:MOON_SVG;
+      btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+      btn.setAttribute('title',dark?'Switch to light mode':'Switch to dark mode');
+      btn.setAttribute('aria-pressed',dark?'true':'false');
+    }
+  }
+  (function(){
+    var saved=getStoredTheme();
+    if(saved==='dark'||saved==='light'){
+      applySiteTheme(saved);
+    }else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){
+      applySiteTheme('dark');
+    }else{
+      applySiteTheme('light');
+    }
+  })();
+
   var TOOLS=[
     {t:'🎞️ Video to GIF Converter (2MB / 5MB / 8MB Cap)',u:'/video-to-gif',c:'Client Video',k:'mp4 webm mov to gif discord slack size limit'},
     {t:'✂️ Video Trimmer & Size Limiter',u:'/video-trimmer',c:'Client Video',k:'cut trim clip whatsapp 16mb discord 10mb browser'},
@@ -141,6 +176,25 @@
     if(!nav)return;
     var navInner=nav.querySelector('.nav-inner')||nav.querySelector('.nav-container')||nav;
     var toggle=document.getElementById('mobileMenuBtn')||document.querySelector('.mobile-toggle, .hamburger, .mobile-menu-toggle');
+    var themeBtn=document.getElementById('mfThemeBtn');
+    if(!themeBtn){
+      themeBtn=document.createElement('button');
+      themeBtn.type='button';
+      themeBtn.id='mfThemeBtn';
+      themeBtn.className='mf-theme-btn';
+      themeBtn.addEventListener('click',function(){
+        var isDark=document.documentElement.getAttribute('data-theme')==='dark';
+        var next=isDark?'light':'dark';
+        saveStoredTheme(next);
+        applySiteTheme(next);
+      });
+      if(toggle && toggle.parentNode){
+        toggle.parentNode.insertBefore(themeBtn,toggle);
+      }else{
+        navInner.appendChild(themeBtn);
+      }
+      applySiteTheme(document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light');
+    }
     var svgIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
     if(!toggle){
       toggle=document.createElement('button');toggle.type='button';toggle.id='mobileMenuBtn';toggle.className='mobile-menu-toggle';

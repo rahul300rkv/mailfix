@@ -221,3 +221,142 @@ body.mobile-menu-open{overflow:hidden}
 .mf-cmd-item:hover,.mf-cmd-item.is-active{background:#e3e9df;border-color:#1e1317}
 .mf-cmd-cat{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#6e1e33;background:#fff;border:1px solid #c3cec0;border-radius:99px;padding:2px 8px;white-space:nowrap}
 .mf-cmd-foot{padding:8px 16px;border-top:1.5px solid #c3cec0;background:#f7f9f5;font-size:11px;font-weight:700;color:#525d52;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+
+
+/* Unified Navbar Dark Mode Toggle Button */
+.mf-theme-btn{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;
+  padding:0!important;margin:0!important;background:#FCFDFB!important;color:#1E1317!important;
+  border:2px solid #1E1317!important;border-radius:10px!important;box-shadow:2px 2px 0 #1E1317!important;
+  cursor:pointer;flex:0 0 auto!important;flex-shrink:0!important;
+  transition:transform .12s,box-shadow .12s,background .12s;
+}
+.mf-theme-btn:hover{background:#E3E9DF!important}
+.mf-theme-btn:active{transform:translate(2px,2px);box-shadow:none!important}
+.mf-theme-btn svg{width:19px!important;height:19px!important;display:block!important}
+.mf-theme-btn:focus-visible{outline:3px solid #FF6B2B;outline-offset:3px}
+html[data-theme="dark"] .mf-theme-btn{
+  background:#221A1D!important;color:#FFCE67!important;border-color:#000!important;box-shadow:2px 2px 0 #000!important;
+}
+html[data-theme="dark"] .mf-theme-btn:hover{background:#2B1F24!important}
+
+/* Sitewide Dark Mode Theme (All 89 Pages) */
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --green:#9E2C4A;--green-dk:#F28BA3;--green-lt:#2E2126;--green-xs:#2B1F24;
+  --black:#0E090B;--white:#1B1517;--ink:#F4EFEF;--muted:#C2B6BA;
+  --border:#46353B;--paper:#120D0F;--surface:#221A1D;--surface-alt:#291F23;
+  --card:#1B1517;--red-lt:#3B1518;--red:#FCA5A5;
+  --ok-lt:#0E3325;--ok:#6EE7B7;--warn-lt:#3A270B;--warn:#FCD34D;
+  --shadow:4px 4px 0px 0px #000000;--shadow-sm:2px 2px 0px 0px #000000;--shadow-lg:6px 6px 0px 0px #000000;
+}
+html[data-theme="dark"] body{background:#120D0F!important;color:#F4EFEF!important}
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4{color:#F4EFEF}
+html[data-theme="dark"] p,
+html[data-theme="dark"] li,
+html[data-theme="dark"] label,
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] .page-sub,
+html[data-theme="dark"] .hero-sub,
+html[data-theme="dark"] .section-sub,
+html[data-theme="dark"] .sidebar-intro,
+html[data-theme="dark"] .sidebar-note{color:#C2B6BA}
+html[data-theme="dark"] a:not(.nav-cta):not(.btn):not(.mobile-menu-cta){color:#F28BA3}
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .form-card,
+html[data-theme="dark"] .tool-card,
+html[data-theme="dark"] .output-card,
+html[data-theme="dark"] .side,
+html[data-theme="dark"] .tools-sidebar,
+html[data-theme="dark"] .result-panel,
+html[data-theme="dark"] .result,
+html[data-theme="dark"] .article-card,
+html[data-theme="dark"] .section,
+html[data-theme="dark"] .explainer-card,
+html[data-theme="dark"] .how-step,
+html[data-theme="dark"] .faq details,
+html[data-theme="dark"] details.faq-item,
+html[data-theme="dark"] .slab-table,
+html[data-theme="dark"] .geo-box,
+html[data-theme="dark"] .hero-badge,
+html[data-theme="dark"] .example,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .loan-type,
+html[data-theme="dark"] .metric,
+html[data-theme="dark"] .stat,
+html[data-theme="dark"] .tool-tile,
+html[data-theme="dark"] .template-pre,
+html[data-theme="dark"] .template-item,
+html[data-theme="dark"] .related-guide-link,
+html[data-theme="dark"] .related-grid a,
+html[data-theme="dark"] .links a,
+html[data-theme="dark"] .bg-pane{
+  background:#1B1517!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] .card-head,
+html[data-theme="dark"] .form-card-header,
+html[data-theme="dark"] .tool-header,
+html[data-theme="dark"] .slab-table th,
+html[data-theme="dark"] th,
+html[data-theme="dark"] details.faq-item summary,
+html[data-theme="dark"] .section-how,
+html[data-theme="dark"] .section-tools,
+html[data-theme="dark"] .section-faq,
+html[data-theme="dark"] .related-guides,
+html[data-theme="dark"] .toolbar-strip,
+html[data-theme="dark"] .storage-note-bar,
+html[data-theme="dark"] .output-section,
+html[data-theme="dark"] .tool-context,
+html[data-theme="dark"] .notice,
+html[data-theme="dark"] .status,
+html[data-theme="dark"] .mobile-menu-panel,
+html[data-theme="dark"] .mf-cmd-modal{
+  background:#221A1D!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] .mobile-menu-head,
+html[data-theme="dark"] .mf-cmd-head,
+html[data-theme="dark"] .tools-sidebar details a,
+html[data-theme="dark"] .side a{
+  background:#2B1F24!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] .mobile-menu-link,
+html[data-theme="dark"] .mobile-menu-close,
+html[data-theme="dark"] .mobile-menu-search,
+html[data-theme="dark"] .mobile-menu-toggle,
+html[data-theme="dark"] .mf-cmd-input,
+html[data-theme="dark"] .mf-cmd-close{
+  background:#1B1517!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] .mobile-menu-brand{color:#F4EFEF!important}
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea{
+  background:#120D0F!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] .btn.secondary,
+html[data-theme="dark"] .btn-white,
+html[data-theme="dark"] .mini-btn,
+html[data-theme="dark"] .pill:not(.active),
+html[data-theme="dark"] .swatch-btn:not(.active),
+html[data-theme="dark"] .upload{
+  background:#221A1D!important;color:#F4EFEF!important;border-color:#46353B!important;
+}
+html[data-theme="dark"] tbody tr:nth-child(even){background:#221A1D!important}
+html[data-theme="dark"] .faq-arrow{background:#120D0F!important;border-color:#46353B!important}
+/* Keep real printable/visual canvases & previews crisp white */
+html[data-theme="dark"] .invoice-preview-box,
+html[data-theme="dark"] .invoice-preview-box *,
+html[data-theme="dark"] .sig-canvas,
+html[data-theme="dark"] .receipt-preview,
+html[data-theme="dark"] .receipt-preview *{color:#111111}
+html[data-theme="dark"] .invoice-preview-box,
+html[data-theme="dark"] .sig-canvas,
+html[data-theme="dark"] .receipt-preview{background:#ffffff!important}
+html[data-theme="dark"] .invoice-preview-box .inv-tot-row.grand,
+html[data-theme="dark"] .invoice-preview-box .inv-tot-row.grand *,
+html[data-theme="dark"] .invoice-preview-box .inv-tot-row.netpay,
+html[data-theme="dark"] .invoice-preview-box .inv-tot-row.netpay *{color:#ffffff!important}
