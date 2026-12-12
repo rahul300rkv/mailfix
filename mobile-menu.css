@@ -32,8 +32,9 @@ nav[aria-label="Primary"] .logo-icon{
   transform:rotate(-3deg);box-shadow:2px 2px 0 #1E1317;flex-shrink:0;
 }
 nav[aria-label="Primary"] .logo-icon svg{width:18px;height:18px;stroke:#ffffff;stroke-width:3;fill:none;display:block}
-nav[aria-label="Primary"] .logo span{color:#6E1E33}
-html[data-theme="dark"] nav[aria-label="Primary"] .logo span{color:#F28BA3}
+nav[aria-label="Primary"] .logo-word{color:inherit!important;display:inline!important;letter-spacing:-.5px}
+nav[aria-label="Primary"] .logo-accent{color:#6E1E33!important}
+html[data-theme="dark"] nav[aria-label="Primary"] .logo-accent{color:#F28BA3!important}
 nav[aria-label="Primary"] .nav-links{display:flex;align-items:center;gap:4px;flex-wrap:nowrap}
 nav[aria-label="Primary"] .nav-item{position:relative}
 nav[aria-label="Primary"] .nav-trigger{
