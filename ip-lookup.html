@@ -36,13 +36,13 @@
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
   "isFamilyFriendly": true,
   "countryOfOrigin": "IN",
-  "description": "Free client-side What Is My IP detector and IP address geolocation lookup showing city, region, country, postal code, ISP/company, ASN, coordinates, timezone, and raw JSON.",
+  "description": "Free client-side What Is My IP detector and IP address geolocation lookup with an interactive OpenStreetMap location preview showing city, region, country, postal code, ISP/company, ASN, coordinates, and timezone.",
   "featureList": [
     "Instant public IPv4 and IPv6 detection via IPify",
     "IP geolocation lookup (City, Region, Country, Postal Code, Coordinates)",
     "ISP, Company & Autonomous System Number (ASN) parsing via IPinfo",
-    "Live local timezone clock and Google Maps / OpenStreetMap coordinate links",
-    "Formatted JSON copy/download and browser-local lookup history"
+    "Live OpenStreetMap embedded location map with pin marker",
+    "Live local timezone clock, coordinate copy, and browser-local lookup history"
   ],
   "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"}
 }</script>
@@ -63,7 +63,7 @@
       "name": "How do I find my current public IP address?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Simply open this page — MailFix automatically queries IPify directly from your browser to display your live public IPv4 address (and lets you check dual-stack IPv6) with one-click copy."
+        "text": "Open this page and your live public IPv4 address appears immediately at the top with a one-click Copy button, plus an option to check dual-stack IPv6."
       }
     },
     {
@@ -71,7 +71,7 @@
       "name": "How do I look up location, ISP, and ASN for another IP address?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Type or paste any IPv4 or IPv6 address (such as 161.185.160.93 or 8.8.8.8) into the lookup box and press Lookup IP. The tool queries IPinfo directly from your browser to display city, region, country, postal code, ISP/company, ASN, coordinates, and timezone."
+        "text": "Type or paste any IPv4 or IPv6 address (such as 161.185.160.93 or 8.8.8.8) into the lookup box and press Lookup IP to view city, region, country, postal code, ISP/company, ASN, timezone, and an interactive OpenStreetMap pin."
       }
     },
     {
@@ -103,22 +103,12 @@
       "name": "Does MailFix log my IP address or search history on a server?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. MailFix has no backend database for this tool. Requests go directly from your browser to IPify and IPinfo, and recent lookups are kept only in your browser's localStorage."
+        "text": "No. MailFix has no backend database for this tool, and recent lookups stay strictly in your own browser storage."
       }
     }
   ]
 }</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "How to check your public IP address and inspect IP geolocation",
-  "totalTime": "PT1M",
-  "step": [
-    {"@type": "HowToStep", "position": 1, "name": "View your live public IP", "text": "Load the page to automatically detect your active public IP address via IPify."},
-    {"@type": "HowToStep", "position": 2, "name": "Trace any IPv4 or IPv6 address", "text": "Enter any target IP address (or use your own detected IP) and click Lookup IP."},
-    {"@type": "HowToStep", "position": 3, "name": "Inspect geo, ISP, ASN & export JSON", "text": "Review city, region, country, ASN/organization, timezone, map coordinates, or copy the formatted JSON payload."}
-  ]
-}</script>
+
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3532554351654388" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -182,7 +172,7 @@ html[data-theme="dark"] .my-ip-banner{background:#221A1D;border-color:#46353B}ht
 .output-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px}
 .output-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);display:flex;align-items:center;gap:8px}
 .live-dot{width:9px;height:9px;border-radius:50%;background:#10B981;display:inline-block}
-.json-output{background:var(--card);border:2px solid var(--black);border-radius:12px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.55;color:var(--ink);overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+.osm-map-wrap{position:relative;width:100%;height:340px;background:var(--card);border:2px solid var(--black);border-radius:12px;overflow:hidden;box-shadow:var(--shadow-sm)}.osm-map-wrap iframe{width:100%;height:100%;border:0;display:block}.osm-empty{display:none;height:100%;padding:28px 20px;align-items:center;justify-content:center;text-align:center;font-size:13.5px;font-weight:700;color:var(--muted)}html[data-theme="dark"] .osm-map-wrap{background:#120D0F;border-color:#46353B}html[data-theme="dark"] #osmMapFrame{filter:brightness(0.88) contrast(1.06)}
 .history-bar{margin-top:16px;padding-top:14px;border-top:1.5px dashed var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .history-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 /* SIDEBAR */
@@ -213,15 +203,7 @@ html[data-theme="dark"] .my-ip-banner{background:#221A1D;border-color:#46353B}ht
 .slab-table{width:100%;border-collapse:collapse;background:var(--card);border:2px solid var(--black);border-radius:12px;overflow:hidden;margin:14px 0 16px;font-size:13px}
 .slab-table th,.slab-table td{border-bottom:1px solid var(--border);padding:10px 12px;text-align:left}
 .slab-table th{background:var(--green-xs);font-weight:800;color:var(--ink)}
-.section-how{padding:44px 20px;background:var(--green-xs);border-top:4px solid var(--black)}
-.section-how-inner{max-width:940px;margin:0 auto}
-.section-how h2{font-size:clamp(20px,4vw,30px);font-weight:800;margin-bottom:8px}
-.section-how .how-sub{font-size:14px;color:var(--muted);font-weight:500;margin-bottom:24px}
-.how-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
-.how-step{background:var(--card);border:2px solid var(--black);border-radius:14px;padding:18px;box-shadow:var(--shadow-sm)}
-.how-step-num{width:30px;height:30px;background:#6E1E33;color:#fff;border:2px solid var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-bottom:10px}
-.how-step h3{font-size:14px;font-weight:800;margin-bottom:6px}
-.how-step p{font-size:13px;color:var(--muted);font-weight:500;line-height:1.6}
+
 .section-faq{border-top:4px solid var(--black);background:var(--card);padding:48px 20px}
 .section-faq-inner{max-width:780px;margin:0 auto}
 .section-faq h2{font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--ink);margin-bottom:22px}
@@ -321,7 +303,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 
 <div class="page-hero mf-hero">
   <div class="hero-badges">
-    <div class="mf-pill-badge">🌐 What Is My IP · IPify + IPinfo</div>
+    <div class="mf-pill-badge">🌐 What Is My IP · Live OSM Map</div>
     <div class="page-badge privacy">🔒 100% Client-Side · Zero Server Logs</div>
   </div>
   <h1>What Is My IP &amp; <span class="accent">IP Geo Lookup</span></h1>
@@ -340,7 +322,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
           </div>
         </div>
         <div class="storage-note-bar">
-          <span>Queries run directly from your browser via <strong>api.ipify.org</strong> &amp; <strong>ipinfo.io</strong>. Recent lookups stay only in this browser.</span>
+          <span>100% browser-side IP &amp; location lookup. Recent searches stay only on your device.</span>
           <span id="statusBadge" style="font-weight:800;color:var(--green-dk)">Ready</span>
         </div>
 
@@ -348,9 +330,9 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
           <!-- MY CURRENT IP BANNER -->
           <div class="my-ip-banner">
             <div>
-              <div class="my-ip-label">Your Current Public IP Address (via IPify)</div>
+              <div class="my-ip-label">Your Current Public IP Address</div>
               <div class="my-ip-val" id="myIpVal">Detecting...</div>
-              <div class="my-ip-sub" id="myIpMeta">Fetching public IPv4 from api.ipify.org...</div>
+              <div class="my-ip-sub" id="myIpMeta">Detecting your public IPv4 address...</div>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <button type="button" class="mini-btn accent" id="copyMyIpBtn">📋 Copy My IP</button>
@@ -359,7 +341,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
           </div>
 
           <!-- TARGET IP SEARCH BAR -->
-          <label for="ipInput" style="display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px">Look Up Any IPv4 or IPv6 Address (via IPinfo)</label>
+          <label for="ipInput" style="display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px">Look Up Any IPv4 or IPv6 Address</label>
           <div class="lookup-bar">
             <input id="ipInput" type="text" inputmode="text" autocomplete="off" placeholder="Enter IP address (e.g. 161.185.160.93 or 8.8.8.8)" value="161.185.160.93"/>
             <button type="button" class="btn btn-primary" id="lookupBtn">🔍 Lookup IP</button>
@@ -419,29 +401,31 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
           </div>
         </div>
 
-        <!-- RAW JSON OUTPUT -->
+        <!-- INTERACTIVE OPENSTREETMAP LOCATION -->
         <div class="output-section">
           <div class="output-head">
-            <div class="output-label"><span class="live-dot"></span> Raw IPinfo &amp; IPify JSON Response</div>
+            <div class="output-label"><span class="live-dot"></span> OpenStreetMap Location (<span id="mapCoordLabel">—</span>)</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button type="button" class="mini-btn" id="copyJsonBtn">📋 Copy JSON</button>
-              <button type="button" class="mini-btn" id="downloadJsonBtn">⬇ Download .json</button>
+              <button type="button" class="mini-btn" id="copyCoordsBtn">📍 Copy Coordinates</button>
+              <a class="mini-btn accent" id="openOsmFullBtn" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">🗺️ Open Larger Map →</a>
             </div>
           </div>
-          <pre class="json-output" id="jsonPreview">{}</pre>
+          <div class="osm-map-wrap">
+            <iframe id="osmMapFrame" title="OpenStreetMap IP location preview" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="osm-empty" id="osmEmptyState">No public map coordinates are available for this IP range.</div>
+          </div>
         </div>
       </div>
-
       <!-- GEO QUICK ANSWER BOX (GST-INVOICE PARITY) -->
       <section class="geo-box" aria-label="Quick summary">
-        <strong>Quick Answer — Public IP Detection &amp; IP Geolocation Lookup:</strong> Your public IP address is the external internet identifier assigned by your ISP or mobile network. This browser tool fetches your live IP from <code>https://api.ipify.org?format=json</code> and resolves city, region, country, postal code, ASN, organization/carrier, coordinates, and timezone via <code>https://ipinfo.io/{ip}/geo</code>—without routing any data through MailFix servers.
+        <strong>Quick Answer — Public IP Address &amp; OpenStreetMap Geolocation:</strong> Your public IP address is the external internet identifier assigned by your broadband ISP or mobile network. This page shows your live public IPv4/IPv6 address and pins any public IP's city, region, country, postal code, ASN, ISP/company, and timezone directly on an OpenStreetMap view.
         <table class="geo-tbl">
-          <thead><tr><th>Data Field</th><th>Source API</th><th>What It Tells You</th></tr></thead>
+          <thead><tr><th>Lookup Field</th><th>What It Shows</th></tr></thead>
           <tbody>
-            <tr><td><strong>Public IPv4 / IPv6</strong></td><td>IPify (<code>api.ipify.org</code>)</td><td>The external IP address websites and APIs see when your device connects.</td></tr>
-            <tr><td><strong>City, Region, Country &amp; Postal</strong></td><td>IPinfo (<code>ipinfo.io/.../geo</code>)</td><td>Approximate city-level geolocation based on regional ISP routing &amp; RIR registries.</td></tr>
-            <tr><td><strong>ASN &amp; Company / Carrier</strong></td><td>IPinfo <code>org</code> field</td><td>Autonomous System Number (e.g. <code>AS22252</code>) and network owner or telecom ISP name.</td></tr>
-            <tr><td><strong>Coordinates &amp; Timezone</strong></td><td>IPinfo <code>loc</code> &amp; <code>timezone</code></td><td>Latitude/longitude center point plus IANA timezone (e.g. <code>Asia/Kolkata</code>).</td></tr>
+            <tr><td><strong>Public IPv4 / IPv6</strong></td><td>The external IP address websites and servers see when your device connects.</td></tr>
+            <tr><td><strong>City, Region, Country &amp; Postal</strong></td><td>Approximate city-level geolocation based on regional ISP routing &amp; RIR registries.</td></tr>
+            <tr><td><strong>ASN &amp; Company / Carrier</strong></td><td>Autonomous System Number (e.g. <code>AS22252</code>) and registered network owner or telecom ISP name.</td></tr>
+            <tr><td><strong>OpenStreetMap &amp; Timezone</strong></td><td>Pinned street map centered on the IP's coordinates plus its local IANA timezone (e.g. <code>Asia/Kolkata</code>).</td></tr>
           </tbody>
         </table>
       </section>
@@ -451,14 +435,14 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
         <h2>Understanding Public IP Addresses, ASN &amp; IP Geolocation</h2>
         <div class="explainer-grid">
           <div class="explainer-card">
-            <span class="tag">01 · IPify</span>
+            <span class="tag">01 · Public IP</span>
             <h4>Instant Public IP Check</h4>
             <p>Separates your router's public WAN IP from local Wi-Fi addresses like <code>192.168.1.x</code>, useful for VPN verification, firewall whitelisting, and remote SSH access.</p>
           </div>
           <div class="explainer-card">
-            <span class="tag">02 · IPinfo Geo</span>
-            <h4>City, Region &amp; Coordinates</h4>
-            <p>Resolves any IPv4 or IPv6 address into country, state/region, city, postal code, latitude/longitude, and IANA timezone with direct map links.</p>
+            <span class="tag">02 · OSM Map</span>
+            <h4>City, Region &amp; Map Pin</h4>
+            <p>Pins any public IPv4 or IPv6 address directly on an interactive OpenStreetMap view along with country, state/region, city, postal code, and local time.</p>
           </div>
           <div class="explainer-card">
             <span class="tag">03 · Network &amp; ASN</span>
@@ -468,7 +452,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
           <div class="explainer-card">
             <span class="tag">04 · Privacy</span>
             <h4>Zero Backend Logging</h4>
-            <p>All API fetches happen directly between your browser and IPify/IPinfo. Lookup history is saved strictly inside local browser storage and can be cleared anytime.</p>
+            <p>All IP checks run straight from your browser with no user login or server history. Recent searches stay strictly inside your local browser storage.</p>
           </div>
         </div>
 
@@ -521,31 +505,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   </div>
 </main>
 
-<!-- HOW IT WORKS SECTION -->
-<section class="section-how">
-  <div class="section-how-inner">
-    <h2>How to Check Your Public IP &amp; Look Up Any IP Address</h2>
-    <p class="how-sub">Verify your VPN exit IP, whitelist an office IP, or inspect carrier/ISP ownership in seconds.</p>
-    <div class="how-steps">
-      <div class="how-step">
-        <div class="how-step-num">1</div>
-        <h3>Auto-Detect Your IP via IPify</h3>
-        <p>On page load, your browser calls <code>api.ipify.org?format=json</code> to reveal your live public IPv4 address (and optionally tests dual-stack IPv6).</p>
-      </div>
-      <div class="how-step">
-        <div class="how-step-num">2</div>
-        <h3>Inspect Location, ISP &amp; ASN</h3>
-        <p>Enter any IP address (or inspect your own) to fetch city, region, country, postal code, ASN, organization, coordinates, and timezone from IPinfo.</p>
-      </div>
-      <div class="how-step">
-        <div class="how-step-num">3</div>
-        <h3>Copy or Export Clean JSON</h3>
-        <p>Copy your IP address in one click, open coordinates on Maps, or copy/download the formatted JSON payload for debugging or allow-listing.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ SECTION -->
 <section class="section-faq">
   <div class="section-faq-inner">
@@ -553,11 +512,11 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     <div class="faq-list">
       <details class="faq-item" open>
         <summary>How do I find my current public IP address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
-        <div class="faq-body">Just open this page — MailFix automatically fetches your current public IPv4 address via <code>api.ipify.org?format=json</code> inside your browser and displays a one-click <strong>Copy My IP</strong> button. You can also test dual-stack IPv6 availability anytime.</div>
+        <div class="faq-body">Open this page and your current public IPv4 address appears immediately at the top with a one-click <strong>Copy My IP</strong> button. You can also test dual-stack IPv6 availability anytime.</div>
       </details>
       <details class="faq-item">
         <summary>How do I look up location, ISP, and ASN for another IP address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
-        <div class="faq-body">Paste any public IPv4 or IPv6 address (like <code>161.185.160.93</code> or <code>8.8.8.8</code>) into the lookup field and click <strong>Lookup IP</strong>. MailFix fetches geolocation, ASN, organization/ISP, postal code, coordinates, and timezone directly from IPinfo.</div>
+        <div class="faq-body">Paste any public IPv4 or IPv6 address (like <code>161.185.160.93</code> or <code>8.8.8.8</code>) into the lookup field and click <strong>Lookup IP</strong> to see its city, region, country, ASN, ISP, timezone, and pinned OpenStreetMap location.</div>
       </details>
       <details class="faq-item">
         <summary>Does an IP geolocation lookup reveal someone's exact home street address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
@@ -573,7 +532,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       </details>
       <details class="faq-item">
         <summary>Does MailFix log my IP address or search history on any server?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
-        <div class="faq-body">No. MailFix does not send your IP lookups to any MailFix backend server. All API calls run client-side to IPify and IPinfo, and recent lookups remain strictly in your device browser's <code>localStorage</code>.</div>
+        <div class="faq-body">No. MailFix does not log or store your IP lookups on any server—everything stays in your browser and recent lookups remain strictly in your device's local storage.</div>
       </details>
     </div>
   </div>
@@ -616,20 +575,20 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   </div>
 </footer>
 
-<script>
-(function(){
+<script>(function(){
   const HISTORY_KEY = 'mailfix_ip_lookup_history_v1';
   const myIpValEl = document.getElementById('myIpVal');
   const myIpMetaEl = document.getElementById('myIpMeta');
   const ipInputEl = document.getElementById('ipInput');
   const statusBadgeEl = document.getElementById('statusBadge');
   const errorMsgEl = document.getElementById('errorMsg');
-  const jsonPreviewEl = document.getElementById('jsonPreview');
+  const osmMapFrameEl = document.getElementById('osmMapFrame');
+  const osmEmptyEl = document.getElementById('osmEmptyState');
+  const mapCoordLabelEl = document.getElementById('mapCoordLabel');
+  const openOsmFullEl = document.getElementById('openOsmFullBtn');
   const historyChipsEl = document.getElementById('historyChips');
-
   let myDetectedIp = '';
-  let lastPayload = null;
-  let lastIpifyInfo = null;
+  let currentCoords = '';
   let lookupSeq = 0;
 
   function showErr(msg){
@@ -637,22 +596,18 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     errorMsgEl.textContent = msg;
     errorMsgEl.style.display = 'block';
   }
-
   function isValidIp(ip){
     const ipv4 = /^(25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)(\.(25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)){3}$/;
     const ipv6 = /^(([0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:))$/;
     return ipv4.test(ip) || ipv6.test(ip);
   }
-
   function isPrivateIp(ip){
     return /^(10\.|127\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[0-1])\.|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.)/.test(ip) || ip === '::1';
   }
-
   function countryFlag(code){
     if(!code || code.length !== 2) return '';
     return String.fromCodePoint(...[...code.toUpperCase()].map(c => 127397 + c.charCodeAt(0))) + ' ';
   }
-
   function countryName(code){
     if(!code) return '—';
     try{
@@ -660,7 +615,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       return dn.of(code.toUpperCase()) || code;
     }catch(e){ return code; }
   }
-
   function parseOrg(orgStr, data){
     if(data && data.company && data.company.name){
       return { asn: (data.asn && data.asn.asn) || '—', org: data.company.name };
@@ -670,7 +624,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     if(m) return { asn: m[1], org: m[2] };
     return { asn: '—', org: orgStr };
   }
-
   function loadHistory(){
     try{
       const raw = localStorage.getItem(HISTORY_KEY);
@@ -678,7 +631,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       return Array.isArray(arr) ? arr : [];
     }catch(e){ return []; }
   }
-
   function saveHistory(ip, label){
     try{
       let arr = loadHistory().filter(x => x.ip !== ip);
@@ -688,7 +640,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       renderHistory();
     }catch(e){}
   }
-
   function renderHistory(){
     const arr = loadHistory();
     if(!arr.length){
@@ -702,43 +653,71 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       b.className = 'quick-chip';
       b.textContent = item.ip + (item.label && item.label !== item.ip ? ' (' + item.label + ')' : '');
       b.addEventListener('click', () => {
+        ipInputEl.dataset.userEdited = '1';
         ipInputEl.value = item.ip;
         lookupIp(item.ip);
       });
       historyChipsEl.appendChild(b);
     });
   }
-
+  function updateOsmMap(latStr, lngStr, cityLabel){
+    const lat = parseFloat(latStr);
+    const lng = parseFloat(lngStr);
+    if(!Number.isFinite(lat) || !Number.isFinite(lng)){
+      currentCoords = '';
+      mapCoordLabelEl.textContent = 'Unavailable';
+      osmMapFrameEl.style.display = 'none';
+      osmMapFrameEl.removeAttribute('src');
+      osmEmptyEl.style.display = 'flex';
+      openOsmFullEl.href = 'https://www.openstreetmap.org/';
+      return;
+    }
+    currentCoords = lat.toFixed(4) + ', ' + lng.toFixed(4);
+    mapCoordLabelEl.textContent = (cityLabel ? cityLabel + ' · ' : '') + currentCoords;
+    const dLat = 0.045;
+    const dLng = 0.065;
+    const minLon = Math.max(-180, lng - dLng).toFixed(5);
+    const minLat = Math.max(-85, lat - dLat).toFixed(5);
+    const maxLon = Math.min(180, lng + dLng).toFixed(5);
+    const maxLat = Math.min(85, lat + dLat).toFixed(5);
+    const embedUrl = 'https://www.openstreetmap.org/export/embed.html?bbox=' +
+      encodeURIComponent(minLon + ',' + minLat + ',' + maxLon + ',' + maxLat) +
+      '&layer=mapnik&marker=' + encodeURIComponent(lat + ',' + lng);
+    const fullUrl = 'https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) +
+      '&mlon=' + encodeURIComponent(lng) + '#map=13/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng);
+    osmEmptyEl.style.display = 'none';
+    osmMapFrameEl.style.display = 'block';
+    if(osmMapFrameEl.src !== embedUrl) osmMapFrameEl.src = embedUrl;
+    openOsmFullEl.href = fullUrl;
+  }
   function renderGeo(data){
     const ip = data.ip || '—';
     const isV6 = ip.includes(':');
     document.getElementById('resIp').textContent = ip;
     document.getElementById('resVersion').textContent = (isV6 ? 'IPv6' : 'IPv4') + (data.bogon ? ' · Reserved / Private Bogon' : ' · Public Routable');
-
     const city = data.city || '';
     const region = data.region || '';
-    document.getElementById('resCityRegion').textContent = [city, region].filter(Boolean).join(', ') || (data.bogon ? 'Private / Local Range' : 'Not listed');
+    const cityRegionStr = [city, region].filter(Boolean).join(', ');
+    document.getElementById('resCityRegion').textContent = cityRegionStr || (data.bogon ? 'Private / Local Range' : 'Not listed');
     document.getElementById('resPostal').textContent = 'Postal / ZIP: ' + (data.postal || '—');
-
     const cCode = data.country || '';
     document.getElementById('resCountry').textContent = cCode ? (countryFlag(cCode) + countryName(cCode) + ' (' + cCode + ')') : '—';
     document.getElementById('resTimezone').textContent = 'Timezone: ' + (data.timezone || '—');
-
     const parsed = parseOrg(data.org, data);
     document.getElementById('resCompany').textContent = parsed.org;
     document.getElementById('resAsn').textContent = 'ASN: ' + parsed.asn + (data.anycast ? ' · Anycast' : '');
-
     if(data.loc && data.loc.includes(',')){
       const [lat, lng] = data.loc.split(',').map(s => s.trim());
       document.getElementById('resCoords').textContent = lat + ', ' + lng;
       document.getElementById('resMapLinks').innerHTML =
         '<a href="https://www.google.com/maps?q=' + encodeURIComponent(lat + ',' + lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">Google Maps →</a> · ' +
-        '<a href="https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) + '&mlon=' + encodeURIComponent(lng) + '#map=11/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">OpenStreetMap →</a>';
+        '<a href="https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) + '&mlon=' + encodeURIComponent(lng) + '#map=13/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">OpenStreetMap →</a>';
+      updateOsmMap(lat, lng, city || cCode);
     } else {
       document.getElementById('resCoords').textContent = '—';
       document.getElementById('resMapLinks').textContent = 'No coordinates returned';
+      updateOsmMap('', '', '');
     }
-
     if(data.timezone){
       try{
         const nowStr = new Intl.DateTimeFormat('en-IN', {
@@ -751,29 +730,21 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     } else {
       document.getElementById('resLocalTime').textContent = '—';
     }
-
     const carrierTxt = (data.carrier && data.carrier.name) ? ('Carrier: ' + data.carrier.name) :
       (data.hostname ? ('Host: ' + data.hostname) : (data.org || 'Standard ISP Routing'));
     document.getElementById('resCarrier').textContent = carrierTxt;
-
-    const cleanOut = Object.assign({}, data);
-    delete cleanOut.readme;
-    lastPayload = { ipify: lastIpifyInfo, ipinfo: cleanOut, asn: parsed.asn, organization: parsed.org };
-    jsonPreviewEl.textContent = JSON.stringify(lastPayload, null, 2);
   }
-
   async function detectMyIp(useDualStack){
     const endpoint = useDualStack ? 'https://api64.ipify.org?format=json' : 'https://api.ipify.org?format=json';
-    myIpMetaEl.textContent = 'Contacting ' + endpoint + ' ...';
+    myIpMetaEl.textContent = useDualStack ? 'Checking IPv6 / dual-stack IP...' : 'Detecting your public IPv4 address...';
     statusBadgeEl.textContent = 'Detecting IP...';
     try{
       const res = await fetch(endpoint, { cache: 'no-store' });
       if(!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       myDetectedIp = data.ip || '';
-      lastIpifyInfo = { endpoint, ip: myDetectedIp, version: myDetectedIp.includes(':') ? 'IPv6' : 'IPv4' };
       myIpValEl.textContent = myDetectedIp || 'Unavailable';
-      myIpMetaEl.textContent = (myDetectedIp.includes(':') ? 'Public IPv6 detected' : 'Public IPv4 detected') + ' via ' + endpoint;
+      myIpMetaEl.textContent = myDetectedIp.includes(':') ? 'Public IPv6 address active' : 'Public IPv4 address active';
       statusBadgeEl.textContent = 'IP Detected';
       if(myDetectedIp && ipInputEl.dataset.userEdited !== '1'){
         ipInputEl.value = myDetectedIp;
@@ -781,11 +752,10 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       }
     }catch(err){
       myIpValEl.textContent = 'Blocked or Offline';
-      myIpMetaEl.textContent = 'Could not reach api.ipify.org (check ad-blocker or connection). Sample lookup still works below.';
-      statusBadgeEl.textContent = 'IPify Unavailable';
+      myIpMetaEl.textContent = 'Could not detect public IP automatically. You can still look up any IP below.';
+      statusBadgeEl.textContent = 'Auto-Detect Unavailable';
     }
   }
-
   async function lookupIp(rawIp, skipHistory){
     const ip = (rawIp || ipInputEl.value || '').trim();
     showErr('');
@@ -803,21 +773,20 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       return;
     }
     const reqId = ++lookupSeq;
-    statusBadgeEl.textContent = 'Querying IPinfo...';
+    statusBadgeEl.textContent = 'Locating IP...';
     try{
       const res = await fetch('https://ipinfo.io/' + encodeURIComponent(ip) + '/geo', { cache: 'no-store' });
-      if(!res.ok) throw new Error('IPinfo returned HTTP ' + res.status);
+      if(!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       if(reqId !== lookupSeq) return;
       renderGeo(data);
       if(!skipHistory) saveHistory(data.ip || ip, data.city || data.country || '');
-      statusBadgeEl.textContent = 'Updated · ' + (data.ip || ip);
+      statusBadgeEl.textContent = 'Located · ' + (data.ip || ip);
     }catch(err){
-      showErr('Could not fetch details from ipinfo.io (' + (err.message || 'network error') + '). Disable strict tracker blockers or retry in a moment.');
+      showErr('Could not fetch location details (' + (err.message || 'network error') + '). Disable strict tracker blockers or retry.');
       statusBadgeEl.textContent = 'Lookup Failed';
     }
   }
-
   function copyText(txt, btn, resetLabel){
     if(!txt) return;
     navigator.clipboard?.writeText(txt).then(() => {
@@ -826,7 +795,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       setTimeout(() => { btn.textContent = resetLabel || old; }, 1800);
     }).catch(() => {});
   }
-
   ipInputEl.addEventListener('input', () => { ipInputEl.dataset.userEdited = '1'; });
   ipInputEl.addEventListener('keydown', (e) => { if(e.key === 'Enter'){ e.preventDefault(); lookupIp(); } });
   document.getElementById('lookupBtn').addEventListener('click', () => lookupIp());
@@ -857,17 +825,8 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   document.getElementById('copyMyIpBtn').addEventListener('click', function(){
     copyText(myDetectedIp || myIpValEl.textContent, this, '📋 Copy My IP');
   });
-  document.getElementById('copyJsonBtn').addEventListener('click', function(){
-    copyText(jsonPreviewEl.textContent, this, '📋 Copy JSON');
-  });
-  document.getElementById('downloadJsonBtn').addEventListener('click', () => {
-    const blob = new Blob([jsonPreviewEl.textContent], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'ip-lookup-' + ((lastPayload && lastPayload.ipinfo && lastPayload.ipinfo.ip) || 'result') + '.json';
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  document.getElementById('copyCoordsBtn').addEventListener('click', function(){
+    copyText(currentCoords, this, '📍 Copy Coordinates');
   });
   document.getElementById('clearHistoryBtn').addEventListener('click', () => {
     try{ localStorage.removeItem(HISTORY_KEY); }catch(e){}
@@ -880,7 +839,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       lookupIp(btn.dataset.sampleIp);
     });
   });
-
   renderHistory();
   const urlIp = new URLSearchParams(window.location.search).get('ip');
   if(urlIp && isValidIp(urlIp.trim())){
@@ -891,8 +849,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     lookupIp('161.185.160.93', true);
   }
   detectMyIp(false);
-})();
-</script>
-<script src="/mobile-menu.js"></script>
+})();</script><script src="/mobile-menu.js"></script>
 </body>
 </html>
