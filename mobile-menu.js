@@ -51,6 +51,7 @@
     {t:'🗂️ Images to PDF Converter',u:'/image-to-pdf',c:'Client PDF',k:'jpg png to pdf'},
     {t:'📄 PDF to JPG / PNG Images',u:'/pdf-to-image',c:'Client PDF',k:'pdf to image png jpg zip'},
     {t:'📐 Exam Photo & Signature Resizer',u:'/photo-resizer',c:'Client Image',k:'upsc ssc passport photo signature kb pixel'},
+    {t:'🌐 What Is My IP & IP Geo Lookup',u:'/ip-lookup',c:'Network Tool',k:'my ip ipify ipinfo geolocation asn isp carrier ipv4 ipv6'},
     {t:'📷 QR Code & PhonePe / UPI QR Generator',u:'/qr-generator',c:'Client Tool',k:'qr code upi phonepe gpay wifi vcard'},
     {t:'🔧 JSON Formatter, Validator & CSV/YAML',u:'/json-tools',c:'Developer',k:'json format validate minify csv yaml'},
     {t:'📧 Hinglish AI Email Fixer',u:'/',c:'AI Writing',k:'email fixer rewrite polite formal'},
@@ -233,6 +234,7 @@
       '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
       '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
       '<a href="/photo-resizer" class="mobile-menu-link">🎓 Exam Photo Resizer</a>'+
+      '<a href="/ip-lookup" class="mobile-menu-link">🌐 IP &amp; Geo Lookup</a>'+
       '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
       '<p class="mobile-menu-section">AI Tools</p>'+
       '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+

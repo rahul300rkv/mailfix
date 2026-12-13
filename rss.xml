@@ -143,5 +143,12 @@
       <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
       <description>Convert JPG, PNG & WebP in bulk and resize images to Instagram, YouTube, LinkedIn, or custom pixel dimensions locally.</description>
     </item>
+      <item>
+      <title>What Is My IP &amp; IP Geolocation Lookup (IPify + IPinfo)</title>
+      <link>https://mailfix.vercel.app/ip-lookup</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/ip-lookup#2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 08:55:00 +0000</pubDate>
+      <description>Detect your public IPv4/IPv6 address via IPify and trace city, region, country, ASN, ISP, timezone and coordinates via IPinfo directly in your browser.</description>
+    </item>
   </channel>
 </rss>

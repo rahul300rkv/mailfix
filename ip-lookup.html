@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-theme="light">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MQCT27KW');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>What Is My IP Address &amp; IP Geolocation Lookup (ISP, ASN &amp; Geo) | MailFix</title>
+<meta name="description" content="Free What Is My IP &amp; IP Address Lookup tool powered by IPify and IPinfo. Instantly view your public IPv4/IPv6 address and trace city, region, country, postal code, ISP/company, ASN, coordinates &amp; timezone in your browser."/>
+<link rel="canonical" href="https://mailfix.vercel.app/ip-lookup"/>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"/>
+<meta name="theme-color" content="#6E1E33"/>
+<meta property="og:title" content="What Is My IP Address &amp; IP Geolocation Lookup | MailFix"/>
+<meta property="og:description" content="Detect your current public IP instantly and look up city, region, country, ASN, company/ISP, coordinates &amp; timezone for any IPv4 or IPv6 address."/>
+<meta property="og:url" content="https://mailfix.vercel.app/ip-lookup"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="MailFix"/>
+<meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="What Is My IP &amp; IP Geolocation Lookup (ISP, ASN &amp; Geo) | MailFix"/>
+<meta name="twitter:description" content="Find your public IP address and trace any IP geolocation, ASN, ISP, timezone and coordinates locally in your browser."/><meta name="twitter:image" content="https://mailfix.vercel.app/og-image.png"/><link rel="sitemap" type="application/xml" title="Sitemap" href="https://mailfix.vercel.app/sitemap.xml"/>
+<link rel="icon" href="/favicon.ico"/>
+<link rel="alternate" type="application/rss+xml" title="MailFix Updates &amp; Tools" href="https://mailfix.vercel.app/rss.xml"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "MailFix IP Address & Geolocation Lookup",
+  "url": "https://mailfix.vercel.app/ip-lookup",
+  "applicationCategory": "UtilitiesApplication",
+  "dateModified": "2026-12-13",
+  "operatingSystem": "Any (Web Browser)",
+  "browserRequirements": "JavaScript enabled; all IP queries go directly from your browser.",
+  "inLanguage": "en-IN",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"},
+  "isFamilyFriendly": true,
+  "countryOfOrigin": "IN",
+  "description": "Free client-side What Is My IP detector and IP address geolocation lookup showing city, region, country, postal code, ISP/company, ASN, coordinates, timezone, and raw JSON.",
+  "featureList": [
+    "Instant public IPv4 and IPv6 detection via IPify",
+    "IP geolocation lookup (City, Region, Country, Postal Code, Coordinates)",
+    "ISP, Company & Autonomous System Number (ASN) parsing via IPinfo",
+    "Live local timezone clock and Google Maps / OpenStreetMap coordinate links",
+    "Formatted JSON copy/download and browser-local lookup history"
+  ],
+  "publisher": {"@type": "Organization", "name": "MailFix", "url": "https://mailfix.vercel.app/"}
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mailfix.vercel.app/"},
+    {"@type": "ListItem", "position": 2, "name": "IP Address & Geo Lookup", "item": "https://mailfix.vercel.app/ip-lookup"}
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find my current public IP address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Simply open this page — MailFix automatically queries IPify directly from your browser to display your live public IPv4 address (and lets you check dual-stack IPv6) with one-click copy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I look up location, ISP, and ASN for another IP address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Type or paste any IPv4 or IPv6 address (such as 161.185.160.93 or 8.8.8.8) into the lookup box and press Lookup IP. The tool queries IPinfo directly from your browser to display city, region, country, postal code, ISP/company, ASN, coordinates, and timezone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an IP geolocation lookup reveal someone's exact home street address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Public IP geolocation resolves to your Internet Service Provider's routing hub, regional exchange, or city-level PoP—not a person's name, phone number, or exact residential apartment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do ASN and Org mean in IPinfo lookup results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ASN stands for Autonomous System Number (for example AS22252 or AS15169), a globally unique identifier assigned to a network operator, telecom carrier, cloud provider, or organization. The Org field combines the ASN and registered network owner name."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between IPv4 and IPv6 addresses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IPv4 addresses use four dot-separated numbers (e.g., 161.185.160.93) supporting ~4.3 billion addresses. IPv6 addresses use eight colon-separated hexadecimal groups (e.g., 2001:4860:4860::8888) designed for near-unlimited internet devices."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does MailFix log my IP address or search history on a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. MailFix has no backend database for this tool. Requests go directly from your browser to IPify and IPinfo, and recent lookups are kept only in your browser's localStorage."
+      }
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to check your public IP address and inspect IP geolocation",
+  "totalTime": "PT1M",
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "View your live public IP", "text": "Load the page to automatically detect your active public IP address via IPify."},
+    {"@type": "HowToStep", "position": 2, "name": "Trace any IPv4 or IPv6 address", "text": "Enter any target IP address (or use your own detected IP) and click Lookup IP."},
+    {"@type": "HowToStep", "position": 3, "name": "Inspect geo, ISP, ASN & export JSON", "text": "Review city, region, country, ASN/organization, timezone, map coordinates, or copy the formatted JSON payload."}
+  ]
+}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3532554351654388" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#86243E;--green-dk:#6E1E33;--green-lt:#D2DCD0;--green-xs:#E3E9DF;
+  --black:#1E1317;--white:#FCFDFB;--ink:#191718;--muted:#525D52;
+  --border:#C3CEC0;--paper:#EFF2EC;--surface:#FAFBF9;--surface-alt:#F1F5EE;
+  --tangerine:#FF6B2B;--tangerine-dk:#D94D14;--tangerine-lt:#FFF0E8;--card:#FCFDFB;
+  --red-lt:#FEF2F2;--red:#B91C1C;--ok-lt:#ECFDF5;--ok:#065F46;--warn-lt:#FFFBEB;--warn:#92400E;
+  --shadow:4px 4px 0px 0px #1E1317;--shadow-sm:2px 2px 0px 0px #1E1317;--shadow-lg:6px 6px 0px 0px #1E1317;
+  --radius:12px;--font:'Plus Jakarta Sans',sans-serif;
+}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:clip}
+/* PAGE HERO */
+.page-hero{max-width:980px;margin:0 auto;padding:28px 16px 18px;text-align:center}
+.hero-badges{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.page-badge{display:inline-flex;align-items:center;gap:7px;padding:5px 14px;border:2px solid var(--black);border-radius:99px;background:var(--card);box-shadow:var(--shadow-sm);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.page-badge.privacy{background:var(--ok-lt);color:var(--ok);border-color:#065F46}
+h1{font-size:clamp(24px,4.5vw,44px);font-weight:800;line-height:1.12;letter-spacing:-1px;color:var(--ink);margin-bottom:10px}
+h1 .accent{color:#6E1E33}
+.page-sub{font-size:15.5px;color:var(--muted);font-weight:500;max-width:690px;margin:0 auto;line-height:1.6}
+/* WORKSPACE */
+.tool-shell{max-width:1360px;margin:0 auto;padding:12px 20px 64px}
+.page-layout{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:24px;align-items:start}
+.primary-column{min-width:0}
+.form-card{background:var(--card);border:3px solid var(--black);border-radius:20px;box-shadow:var(--shadow-lg);overflow:hidden}
+.form-card-header{padding:14px 18px;border-bottom:2px solid var(--black);background:var(--green-xs);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.form-card-title{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--green-dk)}
+.storage-note-bar{padding:8px 18px;background:var(--surface-alt);border-bottom:1.5px solid var(--border);font-size:12px;font-weight:600;color:var(--muted);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.form-body{padding:20px}
+html[data-theme="dark"] .my-ip-banner{background:#221A1D;border-color:#46353B}html[data-theme="dark"] .mini-btn.accent:hover,html[data-theme="dark"] .btn-primary:hover{background:var(--tangerine)!important;color:#1E1317!important}.my-ip-banner{background:var(--green-xs);border:2px solid var(--black);border-radius:14px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:18px;box-shadow:var(--shadow-sm)}
+.my-ip-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.my-ip-val{font-size:clamp(22px,3.2vw,32px);font-weight:800;letter-spacing:-.5px;color:var(--ink);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
+.my-ip-sub{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px}
+.mini-btn{min-height:38px;padding:6px 12px;border-radius:8px;border:2px solid var(--black);background:var(--card);font-family:var(--font);font-size:12px;font-weight:800;color:var(--ink);cursor:pointer;box-shadow:var(--shadow-sm);display:inline-flex;align-items:center;gap:6px;transition:transform .12s,background .12s;text-decoration:none}
+.mini-btn:hover{transform:translate(1px,1px);background:var(--green-xs)}
+.mini-btn.accent{background:#6E1E33;color:#fff}
+.mini-btn.accent:hover{background:var(--tangerine);color:#1E1317}
+.lookup-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch;margin-bottom:10px}
+.lookup-bar input{flex:1;min-width:210px;min-height:46px;padding:10px 14px;border:2px solid var(--black);border-radius:11px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;font-weight:700;background:var(--card);color:var(--ink);outline:none}
+.lookup-bar input:focus{border-color:#6E1E33;box-shadow:2px 2px 0 var(--tangerine)}
+.btn{min-height:46px;padding:10px 18px;border-radius:11px;border:2px solid var(--black);font-family:var(--font);font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:var(--shadow-sm);display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:transform .12s,box-shadow .12s;text-decoration:none}
+.btn:hover{transform:translate(1px,1px);box-shadow:1px 1px 0 #1E1317}
+.btn-primary{background:#6E1E33;color:#fff}
+.btn-primary:hover{background:var(--tangerine);color:#1E1317}
+.btn-secondary{background:var(--card);color:var(--ink)}
+.quick-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.quick-chip{min-height:34px;padding:5px 11px;border-radius:99px;border:1.5px solid var(--black);background:var(--surface);font-family:var(--font);font-size:12px;font-weight:700;color:var(--ink);cursor:pointer}
+.quick-chip:hover{background:var(--green-xs);border-color:#6E1E33}
+.error-msg{display:none;width:100%;background:var(--red-lt);border:2px solid var(--black);color:var(--red);font-size:13px;font-weight:700;padding:10px 14px;border-radius:10px;margin-bottom:14px}
+.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:6px}
+.res-card{background:var(--surface);border:2px solid var(--black);border-radius:12px;padding:14px;box-shadow:var(--shadow-sm)}
+.res-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:4px}
+.res-val{font-size:16px;font-weight:800;color:var(--ink);word-break:break-word}
+.res-sub{font-size:12px;color:var(--muted);font-weight:600;margin-top:4px;word-break:break-word}
+.output-section{border-top:3px solid var(--black);background:var(--surface-alt);padding:18px 20px}
+.output-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.output-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);display:flex;align-items:center;gap:8px}
+.live-dot{width:9px;height:9px;border-radius:50%;background:#10B981;display:inline-block}
+.json-output{background:var(--card);border:2px solid var(--black);border-radius:12px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.55;color:var(--ink);overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+.history-bar{margin-top:16px;padding-top:14px;border-top:1.5px dashed var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.history-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+/* SIDEBAR */
+.tools-sidebar{position:sticky;top:82px;background:var(--card);border:2px solid var(--black);border-radius:15px;box-shadow:var(--shadow);padding:16px}
+.tools-sidebar h2{font-size:15px;font-weight:800;margin-bottom:4px;color:var(--ink)}
+.tools-sidebar .sidebar-intro{font-size:11px;color:var(--muted);margin-bottom:12px}
+.tools-sidebar details{border-top:1px solid var(--border);padding:10px 0}
+.tools-sidebar summary{font-size:12px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}
+.tools-sidebar summary::-webkit-details-marker{display:none}
+.tools-sidebar summary::after{content:"+";font-size:15px}
+.tools-sidebar details[open] summary::after{content:"−"}
+.tools-sidebar details a{display:block;padding:7px 8px;margin-top:5px;border-radius:7px;background:var(--green-xs);font-size:11.5px;font-weight:700;text-decoration:none;color:var(--ink)}
+.tools-sidebar details a:hover,.tools-sidebar details a[aria-current="page"]{text-decoration:underline;background:var(--green-lt)}
+.tools-sidebar .sidebar-note{font-size:10.5px;color:var(--muted);line-height:1.5;margin-top:12px}
+/* SEO SECTIONS (GST INVOICE PARITY) */
+.geo-box{background:var(--ok-lt);border:2px solid #065F46;border-radius:14px;padding:16px 18px;margin:22px 0 0;font-size:14px;line-height:1.65;color:var(--ink)}
+.geo-box strong{color:var(--ok)}
+.geo-tbl{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 6px;border:2px solid var(--black);background:var(--card)}
+.geo-tbl th,.geo-tbl td{padding:9px 11px;border:1px solid var(--border);text-align:left;vertical-align:top}
+.geo-tbl thead th{background:var(--green-xs);color:var(--ink);font-weight:900}
+.section-explainer{max-width:960px;margin:0 auto;padding:38px 0 18px}
+.section-explainer h2{font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--ink);margin-bottom:14px}
+.explainer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:24px}
+.explainer-card{background:var(--card);border:2px solid var(--black);border-radius:14px;padding:18px;box-shadow:var(--shadow-sm)}
+.explainer-card .tag{display:inline-block;background:var(--green-xs);border:1.5px solid #6E1E33;border-radius:6px;padding:2px 10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green-dk);margin-bottom:8px}
+.explainer-card h4{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:6px}
+.explainer-card p{font-size:13px;color:var(--muted);font-weight:500;line-height:1.6}
+.slab-table{width:100%;border-collapse:collapse;background:var(--card);border:2px solid var(--black);border-radius:12px;overflow:hidden;margin:14px 0 16px;font-size:13px}
+.slab-table th,.slab-table td{border-bottom:1px solid var(--border);padding:10px 12px;text-align:left}
+.slab-table th{background:var(--green-xs);font-weight:800;color:var(--ink)}
+.section-how{padding:44px 20px;background:var(--green-xs);border-top:4px solid var(--black)}
+.section-how-inner{max-width:940px;margin:0 auto}
+.section-how h2{font-size:clamp(20px,4vw,30px);font-weight:800;margin-bottom:8px}
+.section-how .how-sub{font-size:14px;color:var(--muted);font-weight:500;margin-bottom:24px}
+.how-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.how-step{background:var(--card);border:2px solid var(--black);border-radius:14px;padding:18px;box-shadow:var(--shadow-sm)}
+.how-step-num{width:30px;height:30px;background:#6E1E33;color:#fff;border:2px solid var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-bottom:10px}
+.how-step h3{font-size:14px;font-weight:800;margin-bottom:6px}
+.how-step p{font-size:13px;color:var(--muted);font-weight:500;line-height:1.6}
+.section-faq{border-top:4px solid var(--black);background:var(--card);padding:48px 20px}
+.section-faq-inner{max-width:780px;margin:0 auto}
+.section-faq h2{font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--ink);margin-bottom:22px}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details.faq-item{background:var(--card);border:2px solid var(--black);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+details.faq-item summary{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;cursor:pointer;list-style:none;font-size:14px;font-weight:800;color:var(--ink);background:var(--surface-alt)}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary:hover{background:var(--green-xs)}
+.faq-arrow{width:26px;height:26px;background:var(--card);border:2px solid var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .2s}
+.faq-arrow svg{width:12px;height:12px}
+details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
+.faq-body{padding:14px 18px 16px;font-size:13.5px;font-weight:500;color:var(--muted);line-height:1.7;border-top:2px solid var(--black)}
+.related-guides{background:var(--surface-alt);border-top:3px solid var(--black);padding:32px 20px}
+.related-guides-inner{max-width:940px;margin:0 auto}
+.related-guides h3{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:14px}
+.related-guides-grid{display:flex;flex-wrap:wrap;gap:10px}
+.related-guide-link{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--black);border-radius:10px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;box-shadow:2px 2px 0 #1E1317}
+.related-guide-link:hover{background:var(--green-xs)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#1E1317;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}.skip-link:focus{top:12px}
+@media(max-width:1050px){.page-layout{grid-template-columns:1fr}.tools-sidebar{position:static}}
+@media(max-width:768px){.tool-shell{padding:10px 12px 44px}.form-body{padding:14px}.lookup-bar .btn{width:100%}}
+</style>
+<link rel="stylesheet" href="/mobile-menu.css"/>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<nav aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+      <span class="logo-word">Mail<span class="logo-accent">Fix</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">AI Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/job-application">Job Application</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/itr-calculator">ITR / Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/loan-prepayment-calculator">Loan Prepayment</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Business <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Generator</a>
+          <a href="/gst-invoice-guide">GST Invoice Guide</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/ip-lookup">IP &amp; Geo Lookup</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb">
+  <div class="breadcrumb-inner">
+    <a href="/">🏠 Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <a href="/sitemap">Tools</a>
+    <span class="breadcrumb-sep">›</span>
+    <span aria-current="page">IP Address &amp; Geo Lookup</span>
+  </div>
+</nav>
+
+<div class="page-hero mf-hero">
+  <div class="hero-badges">
+    <div class="mf-pill-badge">🌐 What Is My IP · IPify + IPinfo</div>
+    <div class="page-badge privacy">🔒 100% Client-Side · Zero Server Logs</div>
+  </div>
+  <h1>What Is My IP &amp; <span class="accent">IP Geo Lookup</span></h1>
+  <p class="page-sub">Instantly detect your live public IP address and trace city, region, country, postal code, ISP/company, ASN, coordinates &amp; local timezone for any IPv4 or IPv6 address.</p>
+</div>
+
+<main id="main-content" class="tool-shell">
+  <div class="page-layout">
+    <div class="primary-column">
+      <div class="form-card">
+        <div class="form-card-header">
+          <span class="form-card-title">🌐 Live IP Detector &amp; Geolocation Inspector</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="mini-btn" id="refreshMyIpBtn">↻ Refresh My IP</button>
+            <button type="button" class="mini-btn" id="checkV6Btn">⚡ Check IPv6 / Dual-Stack</button>
+          </div>
+        </div>
+        <div class="storage-note-bar">
+          <span>Queries run directly from your browser via <strong>api.ipify.org</strong> &amp; <strong>ipinfo.io</strong>. Recent lookups stay only in this browser.</span>
+          <span id="statusBadge" style="font-weight:800;color:var(--green-dk)">Ready</span>
+        </div>
+
+        <div class="form-body">
+          <!-- MY CURRENT IP BANNER -->
+          <div class="my-ip-banner">
+            <div>
+              <div class="my-ip-label">Your Current Public IP Address (via IPify)</div>
+              <div class="my-ip-val" id="myIpVal">Detecting...</div>
+              <div class="my-ip-sub" id="myIpMeta">Fetching public IPv4 from api.ipify.org...</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button type="button" class="mini-btn accent" id="copyMyIpBtn">📋 Copy My IP</button>
+              <button type="button" class="mini-btn" id="lookupMyIpBtn">🔍 Inspect My IP Geo</button>
+            </div>
+          </div>
+
+          <!-- TARGET IP SEARCH BAR -->
+          <label for="ipInput" style="display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px">Look Up Any IPv4 or IPv6 Address (via IPinfo)</label>
+          <div class="lookup-bar">
+            <input id="ipInput" type="text" inputmode="text" autocomplete="off" placeholder="Enter IP address (e.g. 161.185.160.93 or 8.8.8.8)" value="161.185.160.93"/>
+            <button type="button" class="btn btn-primary" id="lookupBtn">🔍 Lookup IP</button>
+            <button type="button" class="btn btn-secondary" id="useMineBtn">📍 Use My IP</button>
+          </div>
+
+          <div class="quick-chips" aria-label="Sample IP addresses">
+            <span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)">Try sample:</span>
+            <button type="button" class="quick-chip" data-sample-ip="161.185.160.93">161.185.160.93 (NYC)</button>
+            <button type="button" class="quick-chip" data-sample-ip="8.8.8.8">8.8.8.8 (Google DNS)</button>
+            <button type="button" class="quick-chip" data-sample-ip="1.1.1.1">1.1.1.1 (Cloudflare)</button>
+            <button type="button" class="quick-chip" data-sample-ip="208.67.222.222">208.67.222.222 (OpenDNS)</button>
+          </div>
+
+          <div class="error-msg" id="errorMsg" role="alert"></div>
+
+          <!-- STRUCTURED RESULTS CARDS -->
+          <div class="results-grid" id="resultsGrid">
+            <div class="res-card">
+              <div class="res-label">Inspected IP Address</div>
+              <div class="res-val" id="resIp">—</div>
+              <div class="res-sub" id="resVersion">IPv4 / IPv6 status</div>
+            </div>
+            <div class="res-card">
+              <div class="res-label">City &amp; Region</div>
+              <div class="res-val" id="resCityRegion">—</div>
+              <div class="res-sub" id="resPostal">Postal / ZIP: —</div>
+            </div>
+            <div class="res-card">
+              <div class="res-label">Country</div>
+              <div class="res-val" id="resCountry">—</div>
+              <div class="res-sub" id="resTimezone">Timezone: —</div>
+            </div>
+            <div class="res-card">
+              <div class="res-label">ISP / Company &amp; ASN</div>
+              <div class="res-val" id="resCompany">—</div>
+              <div class="res-sub" id="resAsn">ASN: —</div>
+            </div>
+            <div class="res-card">
+              <div class="res-label">Coordinates (Lat, Long)</div>
+              <div class="res-val" id="resCoords">—</div>
+              <div class="res-sub" id="resMapLinks">Map links appear after lookup</div>
+            </div>
+            <div class="res-card">
+              <div class="res-label">Local Time &amp; Host / Carrier</div>
+              <div class="res-val" id="resLocalTime">—</div>
+              <div class="res-sub" id="resCarrier">Carrier / Hostname: —</div>
+            </div>
+          </div>
+
+          <!-- LOCAL HISTORY -->
+          <div class="history-bar">
+            <div class="history-chips" id="historyChips">
+              <span style="font-size:11.5px;font-weight:700;color:var(--muted)">Recent lookups: none yet</span>
+            </div>
+            <button type="button" class="mini-btn" id="clearHistoryBtn">🗑 Clear History</button>
+          </div>
+        </div>
+
+        <!-- RAW JSON OUTPUT -->
+        <div class="output-section">
+          <div class="output-head">
+            <div class="output-label"><span class="live-dot"></span> Raw IPinfo &amp; IPify JSON Response</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button type="button" class="mini-btn" id="copyJsonBtn">📋 Copy JSON</button>
+              <button type="button" class="mini-btn" id="downloadJsonBtn">⬇ Download .json</button>
+            </div>
+          </div>
+          <pre class="json-output" id="jsonPreview">{}</pre>
+        </div>
+      </div>
+
+      <!-- GEO QUICK ANSWER BOX (GST-INVOICE PARITY) -->
+      <section class="geo-box" aria-label="Quick summary">
+        <strong>Quick Answer — Public IP Detection &amp; IP Geolocation Lookup:</strong> Your public IP address is the external internet identifier assigned by your ISP or mobile network. This browser tool fetches your live IP from <code>https://api.ipify.org?format=json</code> and resolves city, region, country, postal code, ASN, organization/carrier, coordinates, and timezone via <code>https://ipinfo.io/{ip}/geo</code>—without routing any data through MailFix servers.
+        <table class="geo-tbl">
+          <thead><tr><th>Data Field</th><th>Source API</th><th>What It Tells You</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Public IPv4 / IPv6</strong></td><td>IPify (<code>api.ipify.org</code>)</td><td>The external IP address websites and APIs see when your device connects.</td></tr>
+            <tr><td><strong>City, Region, Country &amp; Postal</strong></td><td>IPinfo (<code>ipinfo.io/.../geo</code>)</td><td>Approximate city-level geolocation based on regional ISP routing &amp; RIR registries.</td></tr>
+            <tr><td><strong>ASN &amp; Company / Carrier</strong></td><td>IPinfo <code>org</code> field</td><td>Autonomous System Number (e.g. <code>AS22252</code>) and network owner or telecom ISP name.</td></tr>
+            <tr><td><strong>Coordinates &amp; Timezone</strong></td><td>IPinfo <code>loc</code> &amp; <code>timezone</code></td><td>Latitude/longitude center point plus IANA timezone (e.g. <code>Asia/Kolkata</code>).</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- EXPLAINER CARDS + COMPARISON TABLE -->
+      <section class="section-explainer">
+        <h2>Understanding Public IP Addresses, ASN &amp; IP Geolocation</h2>
+        <div class="explainer-grid">
+          <div class="explainer-card">
+            <span class="tag">01 · IPify</span>
+            <h4>Instant Public IP Check</h4>
+            <p>Separates your router's public WAN IP from local Wi-Fi addresses like <code>192.168.1.x</code>, useful for VPN verification, firewall whitelisting, and remote SSH access.</p>
+          </div>
+          <div class="explainer-card">
+            <span class="tag">02 · IPinfo Geo</span>
+            <h4>City, Region &amp; Coordinates</h4>
+            <p>Resolves any IPv4 or IPv6 address into country, state/region, city, postal code, latitude/longitude, and IANA timezone with direct map links.</p>
+          </div>
+          <div class="explainer-card">
+            <span class="tag">03 · Network &amp; ASN</span>
+            <h4>ISP, Company &amp; Carrier Info</h4>
+            <p>Identifies the Autonomous System Number (ASN) and registered organization so you can tell residential broadband apart from mobile carriers or cloud datacenters.</p>
+          </div>
+          <div class="explainer-card">
+            <span class="tag">04 · Privacy</span>
+            <h4>Zero Backend Logging</h4>
+            <p>All API fetches happen directly between your browser and IPify/IPinfo. Lookup history is saved strictly inside local browser storage and can be cleared anytime.</p>
+          </div>
+        </div>
+
+        <table class="slab-table">
+          <thead><tr><th>IP Address Type</th><th>Example Format</th><th>Routable on Internet?</th><th>Can IPinfo Geolocate It?</th></tr></thead>
+          <tbody>
+            <tr><td>Public IPv4</td><td><code>161.185.160.93</code></td><td>Yes (Global WAN)</td><td>Yes — City, Region, Country, ASN &amp; Timezone</td></tr>
+            <tr><td>Public IPv6</td><td><code>2001:4860:4860::8888</code></td><td>Yes (Global Dual-Stack)</td><td>Yes — ISP, ASN &amp; Region/Country</td></tr>
+            <tr><td>Private LAN IPv4 (RFC 1918)</td><td><code>192.168.1.1</code> / <code>10.0.0.5</code></td><td>No (Local Wi-Fi / Office LAN only)</td><td>Bogon / Private range (no public geo)</td></tr>
+            <tr><td>CG-NAT Mobile IP (RFC 6598)</td><td><code>100.64.x.x</code> (internal) → Public exit IP</td><td>Shared telecom exit IP</td><td>Geolocates to ISP regional gateway hub</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <!-- STICKY SIDEBAR (GST-INVOICE PARITY) -->
+    <aside class="tools-sidebar" aria-label="Other MailFix tools">
+      <h2>Explore MailFix tools</h2>
+      <p class="sidebar-intro">100% client-side tools &amp; Indian calculators.</p>
+      <details open>
+        <summary>Developer, PDF &amp; Business Utilities</summary>
+        <a href="/ip-lookup" aria-current="page">🌐 IP Address &amp; Geo Lookup</a>
+        <a href="/json-tools">🔧 JSON Formatter &amp; Validator</a>
+        <a href="/qr-generator">📷 QR &amp; UPI QR Generator</a>
+        <a href="/gst-invoice">🧾 GST Invoice Generator</a>
+        <a href="/gst-invoice-guide">📖 GST Invoice Guide</a>
+        <a href="/remove-background">🪄 Background Remover</a>
+        <a href="/merge-pdf">📑 Merge PDF</a>
+        <a href="/split-pdf">✂️ Split PDF</a>
+        <a href="/compress-pdf">🗜️ Compress PDF</a>
+        <a href="/image-compressor">🖼️ Image Compressor</a>
+      </details>
+      <details>
+        <summary>Salary &amp; Tax Calculators</summary>
+        <a href="/ctc-calculator">CTC to In-Hand Calculator</a>
+        <a href="/salary-slip-calculator">Salary Slip Generator</a>
+        <a href="/itr-calculator">Income Tax Calculator</a>
+        <a href="/gratuity-calculator">Gratuity Calculator</a>
+        <a href="/pf-calculator">EPF Calculator</a>
+      </details>
+      <details>
+        <summary>AI Writing Tools</summary>
+        <a href="/">📧 Email Fixer</a>
+        <a href="/hr-email-generator">✉️ HR Email Generator</a>
+        <a href="/whatsapp-dhanda">📱 WhatsApp Dhanda</a>
+        <a href="/sarkari-letter">🏛️ Sarkari Letter</a>
+      </details>
+      <p class="sidebar-note">All utilities run in your browser with no user accounts or server-side tracking.</p>
+    </aside>
+  </div>
+</main>
+
+<!-- HOW IT WORKS SECTION -->
+<section class="section-how">
+  <div class="section-how-inner">
+    <h2>How to Check Your Public IP &amp; Look Up Any IP Address</h2>
+    <p class="how-sub">Verify your VPN exit IP, whitelist an office IP, or inspect carrier/ISP ownership in seconds.</p>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-step-num">1</div>
+        <h3>Auto-Detect Your IP via IPify</h3>
+        <p>On page load, your browser calls <code>api.ipify.org?format=json</code> to reveal your live public IPv4 address (and optionally tests dual-stack IPv6).</p>
+      </div>
+      <div class="how-step">
+        <div class="how-step-num">2</div>
+        <h3>Inspect Location, ISP &amp; ASN</h3>
+        <p>Enter any IP address (or inspect your own) to fetch city, region, country, postal code, ASN, organization, coordinates, and timezone from IPinfo.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-step-num">3</div>
+        <h3>Copy or Export Clean JSON</h3>
+        <p>Copy your IP address in one click, open coordinates on Maps, or copy/download the formatted JSON payload for debugging or allow-listing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="section-faq">
+  <div class="section-faq-inner">
+    <h2>IP Lookup &amp; Geolocation FAQs</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>How do I find my current public IP address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body">Just open this page — MailFix automatically fetches your current public IPv4 address via <code>api.ipify.org?format=json</code> inside your browser and displays a one-click <strong>Copy My IP</strong> button. You can also test dual-stack IPv6 availability anytime.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I look up location, ISP, and ASN for another IP address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body">Paste any public IPv4 or IPv6 address (like <code>161.185.160.93</code> or <code>8.8.8.8</code>) into the lookup field and click <strong>Lookup IP</strong>. MailFix fetches geolocation, ASN, organization/ISP, postal code, coordinates, and timezone directly from IPinfo.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Does an IP geolocation lookup reveal someone's exact home street address?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body">No. Public IP geolocation resolves to your telecom or broadband ISP's regional routing gateway or city center—never a personal name, phone number, or home street address.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What do ASN and Org mean in IPinfo lookup results?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body"><strong>ASN</strong> stands for <em>Autonomous System Number</em> (e.g., <code>AS22252</code> or <code>AS15169</code>), which uniquely identifies a network operator or cloud provider on BGP internet routing tables. The <code>org</code> value pairs the ASN with the company or carrier name.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What is the difference between IPv4 and IPv6 addresses?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body">IPv4 uses four decimal octets separated by dots (e.g., <code>161.185.160.93</code>), while IPv6 uses hexadecimal groups separated by colons (e.g., <code>2001:4860:4860::8888</code>) to support massively more devices without carrier-grade NAT.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Does MailFix log my IP address or search history on any server?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary>
+        <div class="faq-body">No. MailFix does not send your IP lookups to any MailFix backend server. All API calls run client-side to IPify and IPinfo, and recent lookups remain strictly in your device browser's <code>localStorage</code>.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED TOOLS -->
+<section class="related-guides">
+  <div class="related-guides-inner">
+    <h3>Related Browser-Side Developer &amp; Business Tools</h3>
+    <div class="related-guides-grid">
+      <a class="related-guide-link" href="/json-tools">🔧 JSON Formatter &amp; Validator</a>
+      <a class="related-guide-link" href="/qr-generator">📷 PhonePe &amp; UPI QR Generator</a>
+      <a class="related-guide-link" href="/gst-invoice">🧾 GST Invoice Generator</a>
+      <a class="related-guide-link" href="/remove-background">🪄 AI Background Remover</a>
+      <a class="related-guide-link" href="/compress-pdf">🗜️ Compress PDF Online</a>
+      <a class="related-guide-link" href="/sitemap">🗺️ View All Tools</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const HISTORY_KEY = 'mailfix_ip_lookup_history_v1';
+  const myIpValEl = document.getElementById('myIpVal');
+  const myIpMetaEl = document.getElementById('myIpMeta');
+  const ipInputEl = document.getElementById('ipInput');
+  const statusBadgeEl = document.getElementById('statusBadge');
+  const errorMsgEl = document.getElementById('errorMsg');
+  const jsonPreviewEl = document.getElementById('jsonPreview');
+  const historyChipsEl = document.getElementById('historyChips');
+
+  let myDetectedIp = '';
+  let lastPayload = null;
+  let lastIpifyInfo = null;
+  let lookupSeq = 0;
+
+  function showErr(msg){
+    if(!msg){ errorMsgEl.style.display='none'; errorMsgEl.textContent=''; return; }
+    errorMsgEl.textContent = msg;
+    errorMsgEl.style.display = 'block';
+  }
+
+  function isValidIp(ip){
+    const ipv4 = /^(25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)(\.(25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)){3}$/;
+    const ipv6 = /^(([0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:))$/;
+    return ipv4.test(ip) || ipv6.test(ip);
+  }
+
+  function isPrivateIp(ip){
+    return /^(10\.|127\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[0-1])\.|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.)/.test(ip) || ip === '::1';
+  }
+
+  function countryFlag(code){
+    if(!code || code.length !== 2) return '';
+    return String.fromCodePoint(...[...code.toUpperCase()].map(c => 127397 + c.charCodeAt(0))) + ' ';
+  }
+
+  function countryName(code){
+    if(!code) return '—';
+    try{
+      const dn = new Intl.DisplayNames(['en'], { type: 'region' });
+      return dn.of(code.toUpperCase()) || code;
+    }catch(e){ return code; }
+  }
+
+  function parseOrg(orgStr, data){
+    if(data && data.company && data.company.name){
+      return { asn: (data.asn && data.asn.asn) || '—', org: data.company.name };
+    }
+    if(!orgStr) return { asn: '—', org: 'Not disclosed' };
+    const m = orgStr.match(/^(AS\d+)\s+(.+)$/i);
+    if(m) return { asn: m[1], org: m[2] };
+    return { asn: '—', org: orgStr };
+  }
+
+  function loadHistory(){
+    try{
+      const raw = localStorage.getItem(HISTORY_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    }catch(e){ return []; }
+  }
+
+  function saveHistory(ip, label){
+    try{
+      let arr = loadHistory().filter(x => x.ip !== ip);
+      arr.unshift({ ip, label: label || ip });
+      arr = arr.slice(0, 6);
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(arr));
+      renderHistory();
+    }catch(e){}
+  }
+
+  function renderHistory(){
+    const arr = loadHistory();
+    if(!arr.length){
+      historyChipsEl.innerHTML = '<span style="font-size:11.5px;font-weight:700;color:var(--muted)">Recent lookups: none yet</span>';
+      return;
+    }
+    historyChipsEl.innerHTML = '<span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)">Recent:</span>';
+    arr.forEach(item => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'quick-chip';
+      b.textContent = item.ip + (item.label && item.label !== item.ip ? ' (' + item.label + ')' : '');
+      b.addEventListener('click', () => {
+        ipInputEl.value = item.ip;
+        lookupIp(item.ip);
+      });
+      historyChipsEl.appendChild(b);
+    });
+  }
+
+  function renderGeo(data){
+    const ip = data.ip || '—';
+    const isV6 = ip.includes(':');
+    document.getElementById('resIp').textContent = ip;
+    document.getElementById('resVersion').textContent = (isV6 ? 'IPv6' : 'IPv4') + (data.bogon ? ' · Reserved / Private Bogon' : ' · Public Routable');
+
+    const city = data.city || '';
+    const region = data.region || '';
+    document.getElementById('resCityRegion').textContent = [city, region].filter(Boolean).join(', ') || (data.bogon ? 'Private / Local Range' : 'Not listed');
+    document.getElementById('resPostal').textContent = 'Postal / ZIP: ' + (data.postal || '—');
+
+    const cCode = data.country || '';
+    document.getElementById('resCountry').textContent = cCode ? (countryFlag(cCode) + countryName(cCode) + ' (' + cCode + ')') : '—';
+    document.getElementById('resTimezone').textContent = 'Timezone: ' + (data.timezone || '—');
+
+    const parsed = parseOrg(data.org, data);
+    document.getElementById('resCompany').textContent = parsed.org;
+    document.getElementById('resAsn').textContent = 'ASN: ' + parsed.asn + (data.anycast ? ' · Anycast' : '');
+
+    if(data.loc && data.loc.includes(',')){
+      const [lat, lng] = data.loc.split(',').map(s => s.trim());
+      document.getElementById('resCoords').textContent = lat + ', ' + lng;
+      document.getElementById('resMapLinks').innerHTML =
+        '<a href="https://www.google.com/maps?q=' + encodeURIComponent(lat + ',' + lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">Google Maps →</a> · ' +
+        '<a href="https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) + '&mlon=' + encodeURIComponent(lng) + '#map=11/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">OpenStreetMap →</a>';
+    } else {
+      document.getElementById('resCoords').textContent = '—';
+      document.getElementById('resMapLinks').textContent = 'No coordinates returned';
+    }
+
+    if(data.timezone){
+      try{
+        const nowStr = new Intl.DateTimeFormat('en-IN', {
+          timeZone: data.timezone, dateStyle: 'medium', timeStyle: 'short'
+        }).format(new Date());
+        document.getElementById('resLocalTime').textContent = nowStr;
+      }catch(e){
+        document.getElementById('resLocalTime').textContent = data.timezone;
+      }
+    } else {
+      document.getElementById('resLocalTime').textContent = '—';
+    }
+
+    const carrierTxt = (data.carrier && data.carrier.name) ? ('Carrier: ' + data.carrier.name) :
+      (data.hostname ? ('Host: ' + data.hostname) : (data.org || 'Standard ISP Routing'));
+    document.getElementById('resCarrier').textContent = carrierTxt;
+
+    const cleanOut = Object.assign({}, data);
+    delete cleanOut.readme;
+    lastPayload = { ipify: lastIpifyInfo, ipinfo: cleanOut, asn: parsed.asn, organization: parsed.org };
+    jsonPreviewEl.textContent = JSON.stringify(lastPayload, null, 2);
+  }
+
+  async function detectMyIp(useDualStack){
+    const endpoint = useDualStack ? 'https://api64.ipify.org?format=json' : 'https://api.ipify.org?format=json';
+    myIpMetaEl.textContent = 'Contacting ' + endpoint + ' ...';
+    statusBadgeEl.textContent = 'Detecting IP...';
+    try{
+      const res = await fetch(endpoint, { cache: 'no-store' });
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      myDetectedIp = data.ip || '';
+      lastIpifyInfo = { endpoint, ip: myDetectedIp, version: myDetectedIp.includes(':') ? 'IPv6' : 'IPv4' };
+      myIpValEl.textContent = myDetectedIp || 'Unavailable';
+      myIpMetaEl.textContent = (myDetectedIp.includes(':') ? 'Public IPv6 detected' : 'Public IPv4 detected') + ' via ' + endpoint;
+      statusBadgeEl.textContent = 'IP Detected';
+      if(myDetectedIp && ipInputEl.dataset.userEdited !== '1'){
+        ipInputEl.value = myDetectedIp;
+        lookupIp(myDetectedIp);
+      }
+    }catch(err){
+      myIpValEl.textContent = 'Blocked or Offline';
+      myIpMetaEl.textContent = 'Could not reach api.ipify.org (check ad-blocker or connection). Sample lookup still works below.';
+      statusBadgeEl.textContent = 'IPify Unavailable';
+    }
+  }
+
+  async function lookupIp(rawIp, skipHistory){
+    const ip = (rawIp || ipInputEl.value || '').trim();
+    showErr('');
+    if(!ip){
+      showErr('Please enter an IPv4 or IPv6 address to inspect.');
+      return;
+    }
+    if(!isValidIp(ip)){
+      showErr('"' + ip + '" is not a valid IPv4 (e.g. 161.185.160.93) or IPv6 address.');
+      return;
+    }
+    if(isPrivateIp(ip)){
+      showErr('Notice: ' + ip + ' is a private local network / CG-NAT IP address, which cannot be geolocated publicly.');
+      renderGeo({ ip, bogon: true });
+      return;
+    }
+    const reqId = ++lookupSeq;
+    statusBadgeEl.textContent = 'Querying IPinfo...';
+    try{
+      const res = await fetch('https://ipinfo.io/' + encodeURIComponent(ip) + '/geo', { cache: 'no-store' });
+      if(!res.ok) throw new Error('IPinfo returned HTTP ' + res.status);
+      const data = await res.json();
+      if(reqId !== lookupSeq) return;
+      renderGeo(data);
+      if(!skipHistory) saveHistory(data.ip || ip, data.city || data.country || '');
+      statusBadgeEl.textContent = 'Updated · ' + (data.ip || ip);
+    }catch(err){
+      showErr('Could not fetch details from ipinfo.io (' + (err.message || 'network error') + '). Disable strict tracker blockers or retry in a moment.');
+      statusBadgeEl.textContent = 'Lookup Failed';
+    }
+  }
+
+  function copyText(txt, btn, resetLabel){
+    if(!txt) return;
+    navigator.clipboard?.writeText(txt).then(() => {
+      const old = btn.textContent;
+      btn.textContent = '✅ Copied!';
+      setTimeout(() => { btn.textContent = resetLabel || old; }, 1800);
+    }).catch(() => {});
+  }
+
+  ipInputEl.addEventListener('input', () => { ipInputEl.dataset.userEdited = '1'; });
+  ipInputEl.addEventListener('keydown', (e) => { if(e.key === 'Enter'){ e.preventDefault(); lookupIp(); } });
+  document.getElementById('lookupBtn').addEventListener('click', () => lookupIp());
+  document.getElementById('useMineBtn').addEventListener('click', () => {
+    if(myDetectedIp){
+      ipInputEl.value = myDetectedIp;
+      lookupIp(myDetectedIp);
+    } else {
+      detectMyIp(false);
+    }
+  });
+  document.getElementById('lookupMyIpBtn').addEventListener('click', () => {
+    if(myDetectedIp){
+      ipInputEl.value = myDetectedIp;
+      lookupIp(myDetectedIp);
+    } else {
+      detectMyIp(false);
+    }
+  });
+  document.getElementById('refreshMyIpBtn').addEventListener('click', () => {
+    ipInputEl.dataset.userEdited = '';
+    detectMyIp(false);
+  });
+  document.getElementById('checkV6Btn').addEventListener('click', () => {
+    ipInputEl.dataset.userEdited = '';
+    detectMyIp(true);
+  });
+  document.getElementById('copyMyIpBtn').addEventListener('click', function(){
+    copyText(myDetectedIp || myIpValEl.textContent, this, '📋 Copy My IP');
+  });
+  document.getElementById('copyJsonBtn').addEventListener('click', function(){
+    copyText(jsonPreviewEl.textContent, this, '📋 Copy JSON');
+  });
+  document.getElementById('downloadJsonBtn').addEventListener('click', () => {
+    const blob = new Blob([jsonPreviewEl.textContent], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'ip-lookup-' + ((lastPayload && lastPayload.ipinfo && lastPayload.ipinfo.ip) || 'result') + '.json';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  document.getElementById('clearHistoryBtn').addEventListener('click', () => {
+    try{ localStorage.removeItem(HISTORY_KEY); }catch(e){}
+    renderHistory();
+  });
+  document.querySelectorAll('[data-sample-ip]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      ipInputEl.dataset.userEdited = '1';
+      ipInputEl.value = btn.dataset.sampleIp;
+      lookupIp(btn.dataset.sampleIp);
+    });
+  });
+
+  renderHistory();
+  const urlIp = new URLSearchParams(window.location.search).get('ip');
+  if(urlIp && isValidIp(urlIp.trim())){
+    ipInputEl.dataset.userEdited = '1';
+    ipInputEl.value = urlIp.trim();
+    lookupIp(urlIp.trim(), false);
+  } else {
+    lookupIp('161.185.160.93', true);
+  }
+  detectMyIp(false);
+})();
+</script>
+<script src="/mobile-menu.js"></script>
+</body>
+</html>
