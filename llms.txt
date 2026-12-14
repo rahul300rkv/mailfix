@@ -137,6 +137,6 @@ All 8th CPC calculations are scenario estimates. Do not treat future factors, pa
 
 ## Publisher, Author & Editorial Accountability (E-E-A-T)
 
-- **Founder & Maintainer**: Rahul Verma (Software Engineer) — https://mailfix.vercel.app/about#author | https://github.com/rahul300rkv
+- **Founder & Maintainer**: Renjit Kumar (Software Engineer) — https://mailfix.vercel.app/about#author | https://github.com/rahul300rkv
 - **Source Repository & Public Corrections**: https://github.com/rahul300rkv/mailfix (public issue tracker for formula audits and rule updates)
 - **Editorial Methodology**: Calculators and reference guides cite primary Indian statutory sources (incometax.gov.in, epfindia.gov.in, gst.gov.in, 8cpc.gov.in, morth.nic.in, rbi.org.in) and separate official notifications from illustrative user-input scenarios. Policy: https://mailfix.vercel.app/about#methodology
