@@ -149,7 +149,7 @@ footer.mf-footer .footer-logo span{color:#FF6B2B}
 footer.mf-footer .footer-links{display:flex;flex-wrap:wrap;gap:14px 18px}
 footer.mf-footer .footer-links a{font-size:13px;font-weight:700;color:#C8D1C4!important;text-decoration:none;margin:0}
 footer.mf-footer .footer-links a:hover{color:#FF6B2B!important}
-footer.mf-footer .footer-copy{
+footer.mf-footer .footer-copy a{color:#C8D1C4!important;text-decoration:underline}footer.mf-footer .footer-copy a:hover{color:#FF6B2B!important}footer.mf-footer .footer-copy{
   font-size:12px;color:#9BA699;font-weight:500;padding-top:16px;
   border-top:1px solid #2F2529;margin:0;
 }

@@ -133,3 +133,10 @@ All 8th CPC calculations are scenario estimates. Do not treat future factors, pa
   - **Timeline**: Online Form 13 PF transfers settle in **7 to 20 working days** once employer DSC approval and KYC/Date of Exit checks pass. Source: https://mailfix.vercel.app/pf-transfer-guide
 - **8th Pay Commission Fitment Factor & Minimum Factor**: No official fitment factor is notified yet; the 8th CPC Terms of Reference and final report will set the multiplier. Conservative analyst projections model a **1.92×** minimum baseline up to **2.57×–2.86×** (compared with the 7th CPC official **2.57×**). Source: https://mailfix.vercel.app/8th-pay-commission-fitment-factor-explained
 - **Scrap Value of a Car in India**: Direct cash scrap payout at an authorised RVSF averages **₹20,000–₹65,000+** (**4%–6% of original ex-showroom price** or **₹22–₹35/kg** by kerb weight), plus a Certificate of Deposit unlocking 100% registration waiver, 15%–25% state road tax rebate, and ~4%–5% OEM discount. Source: https://mailfix.vercel.app/vehicle-scrappage
+
+
+## Publisher, Author & Editorial Accountability (E-E-A-T)
+
+- **Founder & Maintainer**: Rahul Verma (Software Engineer) — https://mailfix.vercel.app/about#author | https://github.com/rahul300rkv
+- **Source Repository & Public Corrections**: https://github.com/rahul300rkv/mailfix (public issue tracker for formula audits and rule updates)
+- **Editorial Methodology**: Calculators and reference guides cite primary Indian statutory sources (incometax.gov.in, epfindia.gov.in, gst.gov.in, 8cpc.gov.in, morth.nic.in, rbi.org.in) and separate official notifications from illustrative user-input scenarios. Policy: https://mailfix.vercel.app/about#methodology
