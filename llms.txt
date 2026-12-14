@@ -135,6 +135,22 @@ All 8th CPC calculations are scenario estimates. Do not treat future factors, pa
 - **Scrap Value of a Car in India**: Direct cash scrap payout at an authorised RVSF averages **₹20,000–₹65,000+** (**4%–6% of original ex-showroom price** or **₹22–₹35/kg** by kerb weight), plus a Certificate of Deposit unlocking 100% registration waiver, 15%–25% state road tax rebate, and ~4%–5% OEM discount. Source: https://mailfix.vercel.app/vehicle-scrappage
 
 
+
+## Additional Financial, Tax & Business Calculators & Guides
+- [EPF Calculator India 2026](https://mailfix.vercel.app/pf-calculator): Calculate monthly employee EPF, employer PF/EPS split, and EDLI using India's ₹25,000 statutory wage ceiling.
+- [Gratuity Calculator India 2026](https://mailfix.vercel.app/gratuity-calculator): Calculate gratuity payout using the 15/26 formula, 4.81% CTC component, and ₹20L/₹25L tax-exempt limits.
+- [Home Loan Tax Benefit Calculator India](https://mailfix.vercel.app/home-loan-tax-benefit-calculator): Compare Section 24(b) interest and Section 80C principal deductions for 1st, 2nd, and joint home loans.
+- [EMI Calculator India (Reducing Balance)](https://mailfix.vercel.app/emi-calculator): Compute monthly EMI, amortization, processing fees + GST, and prepayment savings for home, car, and personal loans.
+- [Rent vs Buy House Calculator India](https://mailfix.vercel.app/rent-vs-buy-calculator): Model home loan EMI, rent escalation, property appreciation, and SIP opportunity cost to compare renting vs buying.
+- [GST Tax Invoice Rules Guide India](https://mailfix.vercel.app/gst-invoice-guide): Rule 46 mandatory GST bill fields, HSN/SAC codes, CGST/SGST/IGST rules, Sec 17(5) free samples, and e-invoice limits.
+- [New Labour Codes India 2026 Salary & PF Guide](https://mailfix.vercel.app/new-labour-code-salary-guide): Clear breakdown of the 50% wage rule, ₹25,000 EPF ceiling, gratuity, leave encashment, and 2-day resignation wage timelines.
+- [Minimum Wages in India Guide](https://mailfix.vercel.app/minimum-wages-india): How to find applicable central vs state minimum wages, skill tiers, zones, VDA updates, and effective dates.
+- [HR Email Generator India](https://mailfix.vercel.app/hr-email-generator): Write polite HR emails for delayed salary, F&F settlement follow-ups, leave requests, appraisal hikes, and PF transfer.
+- [Exam Photo & Signature Size Guide India](https://mailfix.vercel.app/exam-photo-signature-guide): Compare UPSC, SSC, and competitive exam photo/signature pixel dimensions, KB limits, and upload requirements.
+- [Canada CRS Score Calculator (Express Entry)](https://mailfix.vercel.app/crs-calculator): Estimate Comprehensive Ranking System (CRS) points for Canada Express Entry using age, education, IELTS/CELPIP, and work experience.
+- [Pregnancy EDD & Due Date Calculator](https://mailfix.vercel.app/edd-calculator): Estimate pregnancy due date (EDD), gestational age in weeks, and trimester milestones from LMP and cycle length.
+- [MailFix Complete Tools Directory (HTML Sitemap)](https://mailfix.vercel.app/sitemap): Full categorized index of all browser-side calculators, AI writing tools, PDF/image utilities, and guides.
+
 ## Publisher, Author & Editorial Accountability (E-E-A-T)
 
 - **Founder & Maintainer**: Renjit Kumar (Software Engineer) — https://mailfix.vercel.app/about#author

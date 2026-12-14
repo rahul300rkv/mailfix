@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#6E1E33"/>
 <title>AI Image to Prompt Generator Online Free | MailFix</title>
-<meta name="description" content="Turn any JPG, PNG, or WebP image into a detailed AI prompt for Midjourney, Flux, or Stable Diffusion. Instant browser color/lighting analysis plus AI Vision describe mode."/>
+<meta name="description" content="Turn any JPG, PNG, or WebP image into a detailed AI prompt for Midjourney, Flux, or Stable Diffusion via local color/lighting analysis or AI Vision."/>
 <link rel="canonical" href="https://mailfix.vercel.app/image-to-prompt"/>
 <meta name="author" content="Renjit Kumar, MailFix"/><meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
@@ -87,11 +87,13 @@ footer a:hover{color:#ff6b2b}
 @media(max-width:768px){.nav-links{display:none}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px solid #1e1317;border-radius:8px;background:#fff}}
 </style>
 <link rel="stylesheet" href="/mobile-menu.css"/>
+<link rel="alternate" type="text/plain" href="https://mailfix.vercel.app/llms.txt" title="LLMs.txt — MailFix AI index"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"AI Image to Prompt Generator Online Free","url":"https://mailfix.vercel.app/image-to-prompt","inLanguage":"en-IN","dateModified":"2026-12-14","speakable":{"@type":"SpeakableSpecification","cssSelector":[".geo-box",".geo-summary","h1",".faq",".section-faq"]},"author":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author","jobTitle":"Founder & Software Engineer"},"publisher":{"@type":"Organization","@id":"https://mailfix.vercel.app/#organization","name":"MailFix","url":"https://mailfix.vercel.app/"}}</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip-link" href="#main-content">Skip to main content</a>
 <nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="logo">
@@ -159,7 +161,7 @@ footer a:hover{color:#ff6b2b}
     <p>Convert any reference photo or artwork into an editable Midjourney, Flux, or natural-language image prompt. Includes instant offline palette/lighting analysis plus AI Vision analysis.</p>
   </section>
   <div class="layout">
-    <main>
+    <main id="main-content">
       <div class="card">
 <div class="upload" id="dropZone">
   <strong>Drop a reference image (JPG, PNG or WebP) or click to upload</strong>
@@ -194,7 +196,8 @@ footer a:hover{color:#ff6b2b}
   <textarea id="outPrompt" rows="5" placeholder="Your generated AI image prompt will appear here..."></textarea>
 </div></div>
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <div class="geo-box"><strong>Quick Summary — AI Image to Prompt Generator Online Free:</strong> When you upload an image, MailFix immediately extracts dominant colors, orientation, saturation, and lighting locally in your browser. Clicking "Describe with AI Vision" resizes a temporary copy locally and asks our vision API to describe the visible subject, setting, and style.</div>
+<h2>Frequently asked questions</h2>
         <details><summary>How does Image to Prompt work?</summary><p>When you upload an image, MailFix immediately extracts dominant colors, orientation, saturation, and lighting locally in your browser. Clicking "Describe with AI Vision" resizes a temporary copy locally and asks our vision API to describe the visible subject, setting, and style.</p></details><details><summary>Are uploaded images saved on MailFix?</summary><p>No. Local color/lighting analysis never leaves your device, and AI Vision sends only a resized temporary copy for instant prompt generation without storing your image.</p></details><details><summary>Can this recover the exact prompt originally used to generate an AI image?</summary><p>No tool can mathematically reverse-engineer exact hidden seed prompts unless embedded in metadata, but it accurately describes visible subjects, colors, composition, and lighting so you can recreate or remix the aesthetic.</p></details>
       </section>
     </main>

@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#6E1E33"/>
 <title>Image Converter Online Free – JPG, PNG & WebP | MailFix</title>
-<meta name="description" content="Convert images between JPG, PNG, and WebP formats 100% inside your browser. Batch convert up to 25 images, pick JPEG fill color for transparent PNGs, and download as ZIP."/>
+<meta name="description" content="Convert images between JPG, PNG, and WebP 100% inside your browser. Batch convert up to 25 images, choose JPEG fill colors for transparent PNGs, and zip export."/>
 <link rel="canonical" href="https://mailfix.vercel.app/image-converter"/>
 <meta name="author" content="Renjit Kumar, MailFix"/><meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
@@ -91,11 +91,13 @@ footer a:hover{color:#ff6b2b}
 @media(max-width:768px){.nav-links{display:none}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px solid #1e1317;border-radius:8px;background:#fff}}
 </style>
 <link rel="stylesheet" href="/mobile-menu.css"/>
+<link rel="alternate" type="text/plain" href="https://mailfix.vercel.app/llms.txt" title="LLMs.txt — MailFix AI index"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Image Converter Online Free – JPG, PNG & WebP","url":"https://mailfix.vercel.app/image-converter","inLanguage":"en-IN","dateModified":"2026-12-14","speakable":{"@type":"SpeakableSpecification","cssSelector":[".geo-box",".geo-summary","h1",".faq",".section-faq"]},"author":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author","jobTitle":"Founder & Software Engineer"},"publisher":{"@type":"Organization","@id":"https://mailfix.vercel.app/#organization","name":"MailFix","url":"https://mailfix.vercel.app/"}}</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<!-- End Google Tag Manager (noscript) --><a class="skip-link" href="#main-content">Skip to main content</a>
 <nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="logo">
@@ -163,7 +165,7 @@ footer a:hover{color:#ff6b2b}
     <p>Batch convert PNG, WebP, JPG, GIF, or SVG images cleanly in your browser. Preserve transparency with PNG/WebP or fill with a custom backdrop for JPEG.</p>
   </section>
   <div class="layout">
-    <main>
+    <main id="main-content">
       <div class="card">
 <div class="upload" id="dropZone">
   <strong>Drop images here or click to select (up to 25 files)</strong>
@@ -196,7 +198,8 @@ footer a:hover{color:#ff6b2b}
 <div id="status" class="status">Select or drop images to convert between JPG, PNG, and WebP locally.</div>
 <div id="imgGrid" class="img-grid"></div></div>
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <div class="geo-box"><strong>Quick Summary — Image Converter Online Free – JPG, PNG &amp; WebP:</strong> Yes, for websites and blogs WebP files are typically 25–45% smaller than JPG/PNG at matching visual quality while still supporting transparency.</div>
+<h2>Frequently asked questions</h2>
         <details><summary>Should I convert PNG/JPG images to WebP?</summary><p>Yes, for websites and blogs WebP files are typically 25–45% smaller than JPG/PNG at matching visual quality while still supporting transparency.</p></details><details><summary>What happens to transparent areas when converting PNG to JPG?</summary><p>JPEG does not support transparency, so transparent pixels are filled cleanly with the Background Fill color you choose (white by default).</p></details><details><summary>Are converted images uploaded anywhere?</summary><p>No. Conversion uses HTML5 Canvas directly inside your browser and packages ZIP downloads via client-side JSZip.</p></details>
       </section>
     </main>
