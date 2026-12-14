@@ -383,7 +383,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
             <div class="res-card">
               <div class="res-label">Coordinates (Lat, Long)</div>
               <div class="res-val" id="resCoords">—</div>
-              <div class="res-sub" id="resMapLinks">Map links appear after lookup</div>
+              <div class="res-sub" id="resMapLinks">Latitude, Longitude</div>
             </div>
             <div class="res-card">
               <div class="res-label">Local Time &amp; Host / Carrier</div>
@@ -407,7 +407,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
             <div class="output-label"><span class="live-dot"></span> OpenStreetMap Location (<span id="mapCoordLabel">—</span>)</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <button type="button" class="mini-btn" id="copyCoordsBtn">📍 Copy Coordinates</button>
-              <a class="mini-btn accent" id="openOsmFullBtn" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">🗺️ Open Larger Map →</a>
+              <a class="mini-btn accent" id="openGoogleMapsBtn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink:0;background:#fff;border-radius:50%;padding:1.5px"><path fill="#EA4335" d="M12 2C8.13 2 5 5.13 5 9c0 1.74.5 3.37 1.41 4.84.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5s1-.95 1.26-1.5c.36-.81.7-1.51 1.17-2.26.96-1.54 2.21-2.86 3.16-4.4C18.5 12.37 19 10.74 19 9c0-3.87-3.13-7-7-7z"/><path fill="#4285F4" d="M12 2C9.8 2 7.84 3.01 6.56 4.6l3.3 2.77A3.2 3.2 0 0 1 12 5.8V2z"/><path fill="#FBBC05" d="M6.56 4.6A6.96 6.96 0 0 0 5 9c0 1.74.5 3.37 1.41 4.84l3.6-2.99A3.2 3.2 0 0 1 8.8 9c0-.61.17-1.18.46-1.63L6.56 4.6z"/><path fill="#34A853" d="M6.41 13.84c.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5v-9.8a3.2 3.2 0 0 1-2-.71l-3.59 2.35z"/><circle cx="12" cy="9" r="2.6" fill="#FFFFFF"/></svg><span>Open in Google Maps</span></a>
             </div>
           </div>
           <div class="osm-map-wrap">
@@ -585,7 +585,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   const osmMapFrameEl = document.getElementById('osmMapFrame');
   const osmEmptyEl = document.getElementById('osmEmptyState');
   const mapCoordLabelEl = document.getElementById('mapCoordLabel');
-  const openOsmFullEl = document.getElementById('openOsmFullBtn');
+  const openGoogleMapsEl = document.getElementById('openGoogleMapsBtn');
   const historyChipsEl = document.getElementById('historyChips');
   let myDetectedIp = '';
   let currentCoords = '';
@@ -669,7 +669,8 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       osmMapFrameEl.style.display = 'none';
       osmMapFrameEl.removeAttribute('src');
       osmEmptyEl.style.display = 'flex';
-      openOsmFullEl.href = 'https://www.openstreetmap.org/';
+      openGoogleMapsEl.style.display = 'none';
+      openGoogleMapsEl.href = 'https://www.google.com/maps';
       return;
     }
     currentCoords = lat.toFixed(4) + ', ' + lng.toFixed(4);
@@ -683,12 +684,12 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     const embedUrl = 'https://www.openstreetmap.org/export/embed.html?bbox=' +
       encodeURIComponent(minLon + ',' + minLat + ',' + maxLon + ',' + maxLat) +
       '&layer=mapnik&marker=' + encodeURIComponent(lat + ',' + lng);
-    const fullUrl = 'https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) +
-      '&mlon=' + encodeURIComponent(lng) + '#map=13/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng);
+    const googleMapsUrl = 'https://www.google.com/maps?q=' + encodeURIComponent(lat + ',' + lng);
     osmEmptyEl.style.display = 'none';
     osmMapFrameEl.style.display = 'block';
     if(osmMapFrameEl.src !== embedUrl) osmMapFrameEl.src = embedUrl;
-    openOsmFullEl.href = fullUrl;
+    openGoogleMapsEl.style.display = 'inline-flex';
+    openGoogleMapsEl.href = googleMapsUrl;
   }
   function renderGeo(data){
     const ip = data.ip || '—';
@@ -709,9 +710,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     if(data.loc && data.loc.includes(',')){
       const [lat, lng] = data.loc.split(',').map(s => s.trim());
       document.getElementById('resCoords').textContent = lat + ', ' + lng;
-      document.getElementById('resMapLinks').innerHTML =
-        '<a href="https://www.google.com/maps?q=' + encodeURIComponent(lat + ',' + lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">Google Maps →</a> · ' +
-        '<a href="https://www.openstreetmap.org/?mlat=' + encodeURIComponent(lat) + '&mlon=' + encodeURIComponent(lng) + '#map=13/' + encodeURIComponent(lat) + '/' + encodeURIComponent(lng) + '" target="_blank" rel="noopener noreferrer" style="font-weight:800;text-decoration:underline">OpenStreetMap →</a>';
+      document.getElementById('resMapLinks').textContent = 'Pinned on map below';
       updateOsmMap(lat, lng, city || cCode);
     } else {
       document.getElementById('resCoords').textContent = '—';
