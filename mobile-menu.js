@@ -56,6 +56,10 @@
     {t:'📷 QR Code & PhonePe / UPI QR Generator',u:'/qr-generator',c:'Client Tool',k:'qr code upi phonepe gpay wifi vcard'},
     {t:'🔧 JSON Formatter, Validator & CSV/YAML',u:'/json-tools',c:'Developer',k:'json format validate minify csv yaml'},
     {t:'📧 Hinglish AI Email Fixer',u:'/',c:'AI Writing',k:'email fixer rewrite polite formal'},
+    {t:'🔤 Hinglish to English Email Converter',u:'/hinglish-to-english-email-converter',c:'Email Guide',k:'hinglish to english email converter template'},
+    {t:'🗓️ Leave Application Email (Hinglish)',u:'/leave-application-email-hinglish',c:'Email Guide',k:'leave application email hinglish sick urgent manager'},
+    {t:'📈 Salary Hike Request Email India',u:'/salary-hike-request-email-india',c:'Email Guide',k:'salary hike request appraisal increment email india'},
+    {t:'📄 Resignation Email with Notice Period',u:'/resignation-email-with-notice-period-india',c:'Email Guide',k:'resignation email notice period early release buyout india'},
     {t:'✉️ HR Email Generator',u:'/hr-email-generator',c:'AI Writing',k:'hr leave salary increment mail'},
     {t:'🎓 Job Application Email Writer',u:'/job-application',c:'AI Writing',k:'fresher job cover email'},
     {t:'🏛️ Sarkari Letter Generator',u:'/sarkari-letter',c:'AI Writing',k:'bank rti electricity govt application'},
@@ -93,7 +97,7 @@
     {t:'🇨🇦 Canada CRS Score Calculator',u:'/crs-calculator',c:'Immigration',k:'express entry score'},
     {t:'📖 GST Tax Invoice Rules & HSN Guide',u:'/gst-invoice-guide',c:'Guide',k:'rule 46 hsn e-invoice'},
     {t:'📘 Professional Tax Slabs by State',u:'/professional-tax-india',c:'Guide',k:'mp gujarat kerala odisha wb pt'},
-    {t:'📘 Income Tax Slabs FY 2025–26 / 2026–27',u:'/income-tax-slabs',c:'Guide',k:'slab rate'},
+    {t:'📘 Income Tax Slabs Tax Year 2026–27',u:'/income-tax-slabs',c:'Guide',k:'slab rate'},
     {t:'📘 Gratuity Rules & Eligibility India',u:'/gratuity-rules-india',c:'Guide',k:'5 years limit formula'},
     {t:'🗺️ All Tools Directory (Sitemap)',u:'/sitemap',c:'Directory',k:'all tools list'}
   ];
@@ -219,7 +223,7 @@
       '</div>'+
       '<div class="mobile-menu-body">'+
       '<a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>'+
-      '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All 80+ Tools</button>'+
+      '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All MailFix Tools</button>'+
       '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
       '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Format &amp; Maker</a>'+
       '<a href="/video-to-gif" class="mobile-menu-link">🎞️ Video to GIF (Size Cap)</a>'+
@@ -240,6 +244,10 @@
       '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
       '<p class="mobile-menu-section">AI Tools</p>'+
       '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+
+      '<a href="/hinglish-to-english-email-converter" class="mobile-menu-link">🔤 Hinglish Email Guide</a>'+
+      '<a href="/leave-application-email-hinglish" class="mobile-menu-link">🗓️ Leave Email (Hinglish)</a>'+
+      '<a href="/salary-hike-request-email-india" class="mobile-menu-link">📈 Hike Request Email</a>'+
+      '<a href="/resignation-email-with-notice-period-india" class="mobile-menu-link">📄 Resignation Notice Email</a>'+
       '<a href="/hr-email-generator" class="mobile-menu-link">✉️ HR Email Generator</a>'+
       '<a href="/job-application" class="mobile-menu-link">🎓 Job Application</a>'+
       '<a href="/sarkari-letter" class="mobile-menu-link">🏛️ Sarkari Letter</a>'+
@@ -257,7 +265,7 @@
       '<a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a>'+
       '<a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a>'+
       '<a href="/rent-receipt" class="mobile-menu-link">📄 Rent Receipt</a>'+
-      '<a href="/sitemap" class="mobile-menu-link">🗺️ View All 80+ Tools</a>'+
+      '<a href="/sitemap" class="mobile-menu-link">🗺️ View All Tools & Guides</a>'+
       '</div>';
     document.body.appendChild(panel);
     var close=panel.querySelector('#closeMobileBtn');
@@ -267,5 +275,16 @@
     panel.addEventListener('click',function(e){if(e.target.closest('a')||e.target.closest('[data-open-search]'))shut();});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('is-open')){shut();toggle.focus();}});
   }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.mf-copy-ex-btn');
+    if(!btn)return;
+    var card=btn.closest('.mf-ex-card');
+    var out=card&&card.querySelector('.mf-ex-out');
+    if(!out)return;
+    var txt=out.textContent.trim();
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).catch(function(){});}
+    var orig=btn.textContent;btn.textContent='Copied!';
+    setTimeout(function(){btn.textContent=orig;},1600);
+  });
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();

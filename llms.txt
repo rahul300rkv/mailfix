@@ -5,6 +5,10 @@
 MailFix covers Indian workplace communication, salary structure, payroll estimates, tax-year-specific calculations, government-pay scenarios, PDF/image utilities and everyday tools. Each calculator page should be treated as the source of truth for its current assumptions, tax year, formula, limitations and references. Outputs are estimates, not official determinations or professional advice.
 
 ## AI Writing Tools
+- [Hinglish to English Email Converter](https://mailfix.vercel.app/hinglish-to-english-email-converter): Hinglish-to-English office email conversion guide and 3 copyable client, manager, and vendor email templates.
+- [Leave Application Email in Hinglish](https://mailfix.vercel.app/leave-application-email-hinglish): Sick leave, urgent personal leave, and planned earned leave emails in polite corporate English.
+- [Salary Hike Request Email India](https://mailfix.vercel.app/salary-hike-request-email-india): Indian appraisal increment, promotion, and compensation revision email templates.
+- [Resignation Email with Notice Period India](https://mailfix.vercel.app/resignation-email-with-notice-period-india): 30/60/90-day notice period resignation templates including early release and buyout emails.
 
 - [Email Fixer — AI Tone & Grammar Corrector](https://mailfix.vercel.app/): Fix email tone, grammar, and professionalism using AI. Modes: Polite, Firm, Formal, Apology, Follow-up. Ideal for Indian professionals writing workplace emails.
 - [Job Application Email Writer](https://mailfix.vercel.app/job-application): AI-generated, personalised job application emails for Indian job seekers. Enter job title, company, and background — get a ready-to-send professional email.
