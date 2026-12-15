@@ -43,13 +43,14 @@
     {t:'✨ Image to Prompt Generator',u:'/image-to-prompt',c:'AI Studio',k:'image to prompt midjourney flux describe photo'},
     {t:'🔄 Image Converter (JPG, PNG & WebP)',u:'/image-converter',c:'Client Image',k:'convert jpg png webp format'},
     {t:'📐 Social & Custom Image Resizer',u:'/image-resizer',c:'Client Image',k:'resize pixels instagram youtube banner passport'},
-    {t:'🧾 GST Invoice Generator (Tax Bill, UPI QR & PDF)',u:'/gst-invoice',c:'Business',k:'gst bill invoice tax hsn sac cgst sgst igst pdf upi'},
+    {t:'🧾 GST Invoice Format & Generator (PDF & Excel)',u:'/gst-invoice',c:'Business',k:'gst invoice format excel pdf bill template hsn sac cgst sgst igst upi'},
     {t:'📑 Merge PDF Files Online',u:'/merge-pdf',c:'Client PDF',k:'combine join pdf files browser'},
     {t:'✂️ Split PDF & Extract Pages',u:'/split-pdf',c:'Client PDF',k:'extract pages range zip pdf'},
     {t:'🗜️ Compress PDF Size (KB/MB)',u:'/compress-pdf',c:'Client PDF',k:'reduce shrink pdf kb mb exam portal'},
     {t:'🖼️ Image Compressor & WebP/JPG Converter',u:'/image-compressor',c:'Client Image',k:'compress photo jpg png webp resize kb'},
     {t:'🗂️ Images to PDF Converter',u:'/image-to-pdf',c:'Client PDF',k:'jpg png to pdf'},
     {t:'📄 PDF to JPG / PNG Images',u:'/pdf-to-image',c:'Client PDF',k:'pdf to image png jpg zip'},
+    {t:'🎓 CGPA to Percentage Calculator (CBSE, VTU, DU)',u:'/cgpa-to-percentage',c:'Student',k:'cgpa to percentage calculator cbse 9.5 vtu aicte gtu sppu sgpa'},
     {t:'📐 Exam Photo & Signature Resizer',u:'/photo-resizer',c:'Client Image',k:'upsc ssc passport photo signature kb pixel'},
     {t:'🌐 What Is My IP & IP Geo Lookup',u:'/ip-lookup',c:'Network Tool',k:'my ip ipify ipinfo geolocation asn isp carrier ipv4 ipv6'},
     {t:'📷 QR Code & PhonePe / UPI QR Generator',u:'/qr-generator',c:'Client Tool',k:'qr code upi phonepe gpay wifi vcard'},
@@ -220,7 +221,7 @@
       '<a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>'+
       '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All 80+ Tools</button>'+
       '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
-      '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Generator</a>'+
+      '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Format &amp; Maker</a>'+
       '<a href="/video-to-gif" class="mobile-menu-link">🎞️ Video to GIF (Size Cap)</a>'+
       '<a href="/video-trimmer" class="mobile-menu-link">✂️ Video Trimmer</a>'+
       '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
@@ -233,7 +234,8 @@
       '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
       '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
       '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
-      '<a href="/photo-resizer" class="mobile-menu-link">🎓 Exam Photo Resizer</a>'+
+      '<a href="/cgpa-to-percentage" class="mobile-menu-link">🎓 CGPA to Percentage</a>'+
+      '<a href="/photo-resizer" class="mobile-menu-link">📐 Exam Photo Resizer</a>'+
       '<a href="/ip-lookup" class="mobile-menu-link">🌐 IP &amp; Geo Lookup</a>'+
       '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
       '<p class="mobile-menu-section">AI Tools</p>'+
