@@ -301,7 +301,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <h2>Real Example: ₹10 LPA CTC Breakdown</h2>
 <p>Illustration only: a ₹10,00,000 annual CTC with basic at 40% of CTC, HRA at 50% of basic, a modelled ₹25,000 monthly PF wage cap, and a gratuity provision of 4.81% of basic. Actual offer structures and PF eligibility differ.</p>
 
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Component</th><th scope="col">Annual Amount</th><th scope="col">Monthly</th><th scope="col">Note</th></tr>
 <tr><td>Basic Salary (40% of CTC)</td><td>₹4,00,000</td><td>₹33,333</td><td>Taxable</td></tr>
 <tr><td>HRA (50% of Basic)</td><td>₹2,00,000</td><td>₹16,667</td><td>Partially exempt if rent paid</td></tr>
@@ -309,17 +309,17 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <tr><td>Employer PF (12% of modelled ₹3 lakh annual wage base)</td><td>₹36,000</td><td>₹3,000</td><td>Part of CTC, not monthly cash</td></tr>
 <tr><td>Gratuity (4.81% of Basic)</td><td>₹19,240</td><td>₹1,603</td><td>Paid after 5 yrs service</td></tr>
 <tr><td><strong>Total CTC</strong></td><td><strong>₹10,00,000</strong></td><td><strong>₹83,333</strong></td><td></td></tr>
-</table>
+</table></div>
 
 <h3>Now — what's the in-hand monthly salary?</h3>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Item</th><th scope="col">Monthly Amount</th></tr>
 <tr><td>Gross Monthly Salary (excl. Employer PF & Gratuity)</td><td>₹78,730</td></tr>
 <tr><td>Less: Employee PF (12% of modelled ₹3 lakh annual wage base)</td><td>−₹3,000</td></tr>
 <tr><td>Less: Professional Tax (illustrative ₹200/month)</td><td>−₹200</td></tr>
 <tr><td>Less: Income Tax + cess (after section 156 rebate)</td><td>₹0</td></tr>
 <tr><td><strong>Monthly In-Hand</strong></td><td><strong>≈ ₹75,530</strong></td></tr>
-</table>
+</table></div>
 <p style="font-size:13px;color:var(--muted)">*Illustrative calculation: ₹10,00,000 CTC less ₹36,000 employer PF and ₹19,240 gratuity gives ₹9,44,760 gross cash salary. The estimate applies ₹75,000 standard deduction and ₹2,400 professional tax, giving taxable income of ₹8,67,360. The tax before rebate is ₹26,736; the section 156 rebate fully offsets it because total income is below ₹12 lakh, so income tax after 4% cess is ₹0. It assumes a resident individual with no other or special-rate income and no surcharge. Actual payroll may differ. Use the calculator below with your own offer details.</p>
 
 <h2>Why is CTC Always Higher Than In-Hand?</h2>
@@ -330,12 +330,12 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 </ul>
 
 <h2>Gross Salary vs CTC vs In-Hand — The Difference</h2>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Term</th><th scope="col">What it includes</th><th scope="col">What it excludes</th></tr>
 <tr><td>CTC</td><td>Everything the company spends</td><td>Nothing — widest number</td></tr>
 <tr><td>Gross Salary</td><td>All cash components paid to you</td><td>Employer PF, Gratuity (these stay in funds)</td></tr>
 <tr><td>In-Hand / Net Salary</td><td>What hits your bank account</td><td>Employee PF, Professional Tax, Income Tax TDS</td></tr>
-</table>
+</table></div>
 
 </div>
 </div>
@@ -389,16 +389,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
     });
   });
   document.addEventListener('click',()=>document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open')));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});
-
-  const _mp=document.getElementById('mobilePanel');
-  const _mb=document.getElementById('mobileMenuBtn');
-  const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

@@ -451,7 +451,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   <div class="output-section">
     <div id="empty-state" class="empty-state"><div style="font-size:36px;margin-bottom:10px">🚗</div>Enter vehicle details to see scrappage benefits</div>
     <div id="results" style="display:none">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px">
+      <div class="mf-grid-2" style="margin-bottom:14px">
         <div style="background:var(--green-xs);border:2px solid var(--black);border-radius:12px;padding:18px;text-align:center;box-shadow:var(--shadow-sm)">
           <div style="font-size:clamp(22px,4vw,32px);font-weight:800;color:var(--black)" id="r-scrap">₹0</div>
           <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:6px">Scrap Value</div>
@@ -574,14 +574,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       row('State waiver',state==='delhi'?'2% road tax waiver':state==='maharashtra'?'2% road tax waiver':'~1% road tax waiver (check state)');
 
     document.getElementById('breakdownRows').innerHTML = rows;
-  }
-
-  const _mp=document.getElementById('mobilePanel');const _mb=document.getElementById('mobileMenuBtn');const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+  }</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

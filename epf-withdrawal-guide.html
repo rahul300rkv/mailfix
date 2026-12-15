@@ -267,7 +267,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <div class="info-box"><strong>Key rule:</strong> EPF is meant for retirement. Full withdrawal is only allowed after retirement or after remaining unemployed for 2+ months. Withdrawing EPF early without qualifying reasons can result in TDS deduction and loss of EPS (pension) benefits.</div>
 
 <h2>Types of EPF Withdrawal</h2>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Type</th><th scope="col">When Allowed</th><th scope="col">How Much</th></tr>
 <tr><td>Full Withdrawal</td><td>Retirement (58 years) or 2+ months unemployed</td><td>100% EPF + EPS balance</td></tr>
 <tr><td>Partial Withdrawal — Housing</td><td>After 5 years of service</td><td>Up to 90% of EPF balance</td></tr>
@@ -276,7 +276,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <tr><td>Partial Withdrawal — Marriage</td><td>After 7 years of service</td><td>Up to 50% of employee's share</td></tr>
 <tr><td>Partial Withdrawal — Home Loan Repayment</td><td>After 10 years of service</td><td>Up to 90% of EPF balance</td></tr>
 <tr><td>Non-Refundable Advance (COVID / Natural Calamity)</td><td>As notified by government</td><td>Up to 3 months basic+DA or 75% of balance</td></tr>
-</table>
+</table></div>
 
 <h2>Full EPF Withdrawal — When is it Allowed?</h2>
 <p>You can withdraw your <strong>entire EPF balance</strong> only in these situations:</p>
@@ -316,14 +316,14 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 </div>
 
 <h2>Tax on EPF Withdrawal — TDS Rules</h2>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Situation</th><th scope="col">TDS</th><th scope="col">Tax treatment</th></tr>
 <tr><td>Withdrawal after 5 continuous years of service</td><td>No TDS</td><td>Fully tax-exempt</td></tr>
 <tr><td>Withdrawal before 5 years — PAN submitted</td><td>10% TDS (Section 192A)</td><td>Taxable as salary income</td></tr>
 <tr><td>Withdrawal before 5 years — No PAN submitted</td><td>20% TDS (maximum marginal rate)</td><td>Taxable as salary income</td></tr>
 <tr><td>Amount below ₹50,000</td><td>No TDS</td><td>May still be taxable if income exceeds exemption limit</td></tr>
 <tr><td>Submitted Form 15G / 15H</td><td>No TDS</td><td>Tax-exempt only if total income below taxable limit</td></tr>
-</table>
+</table></div>
 
 <p><strong>What counts as 5 years of continuous service?</strong> Service across multiple employers is counted cumulatively — but only if you transferred your EPF instead of withdrawing it when switching jobs. If you withdrew EPF at each job change, each stint counts independently.</p>
 
@@ -380,18 +380,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
     });
   });
   document.addEventListener('click',()=>document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open')));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});
-
-
-  const _mp=document.getElementById('mobilePanel');
-  const _mb=document.getElementById('mobileMenuBtn');
-  const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-
-</script>
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

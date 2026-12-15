@@ -408,7 +408,7 @@ footer{background:white;border-top:3px solid var(--black);padding:48px 24px;font
 
         <!-- Step-Up Options (Conditional) -->
         <div class="form-group full" id="stepUpSection" style="display:none;background:#EAEEE7;padding:16px;border:2px dashed var(--border);border-radius:12px">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div class="mf-grid-2">
             <div>
               <label for="stepUpType">Step-Up Type</label>
               <select id="stepUpType" onchange="calcSip()">
@@ -790,16 +790,7 @@ function toggleFaq(btn){
   btn.parentElement.classList.toggle("open");
 }
 
-calcSip();
-
-// Mobile Drawer handlers
-const _mp = document.getElementById("mobilePanel");
-const _mb = document.getElementById("mobileMenuBtn");
-const _cb = document.getElementById("closeMobileBtn");
-if(_mb) _mb.addEventListener("click", ()=>{ _mp.classList.add("open"); document.body.style.overflow="hidden"; });
-if(_cb) _cb.addEventListener("click", ()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; });
-_mp.querySelectorAll(".mobile-link,.mobile-cta").forEach(a=>a.addEventListener("click",()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; }));
-</script>
+calcSip();</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

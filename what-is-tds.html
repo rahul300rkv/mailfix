@@ -271,7 +271,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <p>When you submit investment declarations (80C proof, HRA rent receipts, home loan certificate), your employer recalculates the TDS and adjusts the remaining monthly deductions. This is why TDS deducted in January-March is sometimes higher — to cover any shortfall from under-declaration earlier in the year.</p>
 
 <h2>TDS Rates for Common Income Types — Tax Year 2026–27</h2>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Income Type</th><th scope="col">Section</th><th scope="col">TDS Rate</th><th scope="col">Threshold (no TDS below this)</th></tr>
 <tr><td>Salary</td><td>192</td><td>As per income tax slab</td><td>Basic exemption limit</td></tr>
 <tr><td>Bank FD Interest</td><td>194A</td><td>10%</td><td>₹40,000/year (₹50,000 for senior citizens)</td></tr>
@@ -282,7 +282,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <tr><td>Dividend from shares/MF</td><td>194</td><td>10%</td><td>₹5,000/year</td></tr>
 <tr><td>Property purchase (buyer deducts)</td><td>194IA</td><td>1%</td><td>Property value above ₹50 lakh</td></tr>
 <tr><td>EPF withdrawal before 5 years</td><td>192A</td><td>10%</td><td>₹50,000</td></tr>
-</table>
+</table></div>
 
 <div class="warn-box">⚠️ <strong>No PAN = 20% TDS:</strong> If you haven't linked your PAN for a payment that attracts TDS, the deductor must deduct TDS at 20% instead of the standard rate — regardless of income. Always submit PAN to your employer, bank, and clients.</div>
 
@@ -360,18 +360,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
     });
   });
   document.addEventListener('click',()=>document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open')));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});
-
-
-  const _mp=document.getElementById('mobilePanel');
-  const _mb=document.getElementById('mobileMenuBtn');
-  const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-
-</script>
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

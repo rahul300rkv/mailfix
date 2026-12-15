@@ -617,14 +617,7 @@ Both JSON objects are identical.';out.className='json-output success';setStatus(
   function loadSample() {
     document.getElementById('jsonInput').value=JSON.stringify({name:'Rahul Sharma',age:28,city:'Bhopal',skills:['JavaScript','Python','React'],salary:{ctc:1200000,inhand:85000},active:true},null,2);
     process();
-  }
-
-  const _mp=document.getElementById('mobilePanel');const _mb=document.getElementById('mobileMenuBtn');const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+  }</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

@@ -589,13 +589,7 @@ function calculate(){
  el('r-tax-diff').textContent=(taxDiff>=0?'+':'−')+fmt(taxDiff);
  const br=el('bonusRow');if(bonus>0){br.style.display='flex';el('r-bonus').textContent=fmt(bonus)+' (one-time; excluded from monthly estimate)'}else br.style.display='none';
  const note=el('tax-model-note');if(note)note.style.display=newPay.taxable>5000000?'block':'none';
-}
-const _mp=document.getElementById('mobilePanel'),_mb=document.getElementById('mobileMenuBtn'),_cb=document.getElementById('closeMobileBtn');
-if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-_mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+}</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

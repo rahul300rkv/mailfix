@@ -385,7 +385,7 @@ footer{background:white;border-top:3px solid var(--black);padding:48px 24px;font
         <div class="fnf-panel-head">Your estimated settlement</div>
         <div class="fnf-panel-body">
           <div class="fnf-total"><div class="label">Estimated net amount payable</div><div class="amount" id="netTotal">₹0</div><div class="sub" id="resultNote">Enter your exit details and calculate.</div></div>
-          <table class="fnf-breakdown" aria-label="Full and final settlement breakdown">
+          <div class="mf-scroll-x"><table class="fnf-breakdown" aria-label="Full and final settlement breakdown">
             <tbody>
               <tr><td>Unpaid salary</td><td id="salaryResult">₹0</td></tr>
               <tr><td>Leave encashment estimate</td><td id="leaveResult">₹0</td></tr>
@@ -395,7 +395,7 @@ footer{background:white;border-top:3px solid var(--black);padding:48px 24px;font
               <tr class="deduction"><td>Other deductions</td><td id="deductionsResult">−₹0</td></tr>
               <tr class="total"><td>Estimated net settlement</td><td id="netResult">₹0</td></tr>
             </tbody>
-          </table>
+          </table></div>
           <div class="fnf-note" id="gratuityNote">Gratuity is included only when the entered service category and duration meet the assumptions above.</div>
           <div class="fnf-actions"><button type="button" class="fnf-btn secondary" onclick="window.print()">Print breakdown</button></div>
         </div>
@@ -476,17 +476,7 @@ fnfIds.forEach(id=>document.getElementById(id).addEventListener("input",calculat
 fnfIds.forEach(id=>document.getElementById(id).addEventListener("change",calculateFnf));
 calculateFnf();
 </script>
-<script>
-// Mobile Drawer handlers
-const _mp = document.getElementById("mobilePanel");
-const _mb = document.getElementById("mobileMenuBtn");
-const _cb = document.getElementById("closeMobileBtn");
-if(_mp && _mb && _cb) {
-  _mb.addEventListener("click", ()=>{ _mp.classList.add("open"); document.body.style.overflow="hidden"; });
-  _cb.addEventListener("click", ()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; });
-  _mp.querySelectorAll(".mobile-link,.mobile-cta").forEach(a=>a.addEventListener("click",()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; }));
-}
-</script>
+
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

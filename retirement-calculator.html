@@ -561,13 +561,7 @@ function calculate(){
  const hero=el('hero'),verdict=el('verdictBox');
  if(surplus>=0){hero.style.background='var(--green-xs)';hero.style.borderColor='var(--green)';verdict.style.background='var(--green-xs)';verdict.style.borderColor='var(--green)';verdict.textContent='Under these assumptions, your projected corpus exceeds the modelled withdrawal requirement by '+fmtCr(surplus)+'. No additional starting SIP is required in this scenario. This is a projection, not a guarantee.'}
  else{hero.style.background='var(--red-lt)';hero.style.borderColor='var(--black)';verdict.style.background='var(--red-lt)';verdict.style.borderColor='var(--black)';verdict.textContent='Projected funding gap: '+fmtCr(Math.abs(surplus))+'. An additional starting monthly investment of about '+fmt(additional)+' may close the gap if the assumed return, inflation and annual step-up are achieved. Actual market outcomes can differ.'}
-}
-const _mp=document.getElementById('mobilePanel'),_mb=document.getElementById('mobileMenuBtn'),_cb=document.getElementById('closeMobileBtn');
-if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-_mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+}</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

@@ -289,14 +289,14 @@ The 15 represents 15 days' wages for each qualifying year; 26 is the working-day
 
 <h2>Gratuity Examples — Illustrative Calculations</h2>
 <p>The examples below assume the stated amount is the employee's <strong>monthly gratuity wage base</strong> after applying the statutory definition. They are not a rule that basic salary alone always determines gratuity.</p>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Assumed Monthly Wage Base</th><th scope="col">Years of Service</th><th scope="col">Gratuity Amount</th></tr>
 <tr><td>₹30,000/month</td><td>5 years</td><td>₹30,000 × 15 × 5 ÷ 26 = <strong>₹86,538</strong></td></tr>
 <tr><td>₹50,000/month</td><td>8 years</td><td>₹50,000 × 15 × 8 ÷ 26 = <strong>₹2,30,769</strong></td></tr>
 <tr><td>₹80,000/month</td><td>12 years</td><td>₹80,000 × 15 × 12 ÷ 26 = <strong>₹5,53,846</strong></td></tr>
 <tr><td>₹1,50,000/month</td><td>20 years</td><td>₹1,50,000 × 15 × 20 ÷ 26 = <strong>₹17,30,769</strong></td></tr>
 <tr><td>₹2,00,000/month</td><td>25 years</td><td>₹2,00,000 × 15 × 25 ÷ 26 = ₹28,84,615 → capped at <strong>₹20,00,000</strong></td></tr>
-</table>
+</table></div>
 
 <h2>Maximum Gratuity Limit</h2>
 <p>The Ministry of Labour and Employment currently states that the maximum gratuity amount notified by the Central Government is <strong>₹20 lakh</strong>. Better gratuity terms may apply under an award, agreement or employment contract. Do not assume that the statutory maximum and the income-tax exemption limit are interchangeable.</p>
@@ -368,18 +368,7 @@ The 15 represents 15 days' wages for each qualifying year; 26 is the working-day
     });
   });
   document.addEventListener('click',()=>document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open')));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});
-
-
-  const _mp=document.getElementById('mobilePanel');
-  const _mb=document.getElementById('mobileMenuBtn');
-  const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-
-</script>
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

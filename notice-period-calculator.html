@@ -706,16 +706,7 @@ function toggleFaq(btn){
   document.getElementById(id).addEventListener("input", calcBuyout);
   document.getElementById(id).addEventListener("change", calcBuyout);
 });
-calcBuyout();
-
-// Mobile Drawer handlers
-const _mp = document.getElementById("mobilePanel");
-const _mb = document.getElementById("mobileMenuBtn");
-const _cb = document.getElementById("closeMobileBtn");
-if(_mb) _mb.addEventListener("click", ()=>{ _mp.classList.add("open"); document.body.style.overflow="hidden"; });
-if(_cb) _cb.addEventListener("click", ()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; });
-_mp.querySelectorAll(".mobile-link,.mobile-cta").forEach(a=>a.addEventListener("click",()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; }));
-</script>
+calcBuyout();</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

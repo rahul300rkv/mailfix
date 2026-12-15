@@ -198,13 +198,13 @@ footer.mf-footer .footer-copy a{color:#C8D1C4!important;text-decoration:underlin
 }
 .mobile-menu-link:focus-visible,.mobile-menu-cta:focus-visible,.mobile-menu-toggle:focus-visible,.mobile-menu-close:focus-visible,.mobile-menu-search:focus-visible{outline:3px solid #e66b38;outline-offset:3px}
 body.mobile-menu-open{overflow:hidden}
-@media(max-width:768px){
+@media(max-width:860px){
   nav[aria-label="Primary"] .nav-links,
   nav[aria-label="Primary"] .nav-cta{display:none!important}
   .mobile-menu-toggle{display:inline-flex!important}
   .mobile-menu-panel{display:block}
 }
-@media(min-width:769px){
+@media(min-width:861px){
   .mobile-menu-toggle,.mobile-toggle,.hamburger,.mobile-menu-panel,.mobile-panel{display:none!important}
 }
 @media(prefers-reduced-motion:reduce){.mobile-menu-panel,.mobile-menu-toggle{transition:none!important}}
@@ -948,7 +948,7 @@ html[data-theme="dark"] .qr-empty{color:#555555!important}
 :where(.related-guide-link):hover{background:#FFF0E8;color:#6E1E33}
 
 /* 5-dropdown desktop fit */
-@media(max-width:1060px)and (min-width:901px){nav[aria-label="Primary"] .nav-trigger{padding:6px 7px;font-size:12.5px}nav[aria-label="Primary"] .nav-cta{padding:8px 12px;font-size:13px}}
+@media(max-width:1080px)and (min-width:861px){nav[aria-label="Primary"] .nav-trigger{padding:6px 7px;font-size:12.5px}nav[aria-label="Primary"] .nav-cta{padding:8px 12px;font-size:13px}}
 
 /* Shared Static Explainer, Worked Table & Hinglish Example Cards (Light + Dark) */
 .mf-static-guide{max-width:960px;margin:20px auto;background:#FCFDFB;border:2px solid #1E1317;border-radius:16px;padding:24px;box-shadow:3px 3px 0 #1E1317;color:#191718}
@@ -989,3 +989,18 @@ html[data-theme="dark"] .mf-inbound-note{color:#C2B6BA;border-color:#065F46}
 html[data-theme="dark"] .mf-inbound-note a{color:#6EE7B7}
 
 img[width][height]:not(.logo-thumb){height:auto}
+
+/* Sitewide Mobile Safety & Responsive Grids */
+.mf-grid-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.mf-grid-2>*{min-width:0}
+pre,.geo-box{max-width:100%;overflow-x:auto}
+@media(max-width:860px){
+  .page-layout>*,.layout>*,.calc-split>*,.calc-layout>*,.tool-split>*,.para-split>*,.sb-layout>*,.offers>*,.sim-grid>*{min-width:0;max-width:100%}
+  .form-card,.calc-card,.tool-card{max-width:100%}
+  input,select,textarea{max-width:100%;font-size:16px}
+}
+@media(max-width:640px){
+  .mf-grid-2{grid-template-columns:minmax(0,1fr)}
+  .hero h1,h1{overflow-wrap:break-word}
+}
+.mf-scroll-x{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}

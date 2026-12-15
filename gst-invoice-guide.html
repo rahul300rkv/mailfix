@@ -265,16 +265,16 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 
 <h2>1. GST tax invoice vs bill of supply</h2>
 <p>A registered supplier making a taxable supply generally issues a tax invoice. A registered composition taxpayer or a registered supplier making an exempt supply generally issues a bill of supply instead. A person who is not registered under GST cannot issue a GST tax invoice or collect GST as tax.</p>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Document</th><th scope="col">Typical use</th><th scope="col">GST charged on document?</th></tr>
 <tr><td>Tax invoice</td><td>Registered supplier making a taxable supply</td><td>Yes, at the applicable rate</td></tr>
 <tr><td>Bill of supply</td><td>Composition taxpayer or supplier of exempt supplies, where applicable</td><td>No GST amount is charged as tax</td></tr>
 <tr><td>Commercial invoice</td><td>Ordinary billing document used by an unregistered person</td><td>Cannot show GST collected as tax</td></tr>
-</table>
+</table></div>
 
 <h2>2. Mandatory particulars under Rule 46</h2>
 <p>Rule 46 of the Central Goods and Services Tax Rules, 2017 prescribes the particulars of a tax invoice. The precise requirements can vary with the transaction and applicable exceptions, but a supplier should review the following before issuing an invoice:</p>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Particular</th><th scope="col">What to check</th></tr>
 <tr><td>Supplier identity</td><td>Legal name, registered address and GSTIN</td></tr>
 <tr><td>Invoice number and date</td><td>Consecutive serial number, not exceeding 16 characters, unique for the financial year; date of issue</td></tr>
@@ -285,16 +285,16 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
 <tr><td>Tax particulars</td><td>Applicable tax rate and amount of CGST, SGST/UTGST, IGST and cess, where applicable</td></tr>
 <tr><td>Place of supply</td><td>Place-of-supply state and state code for inter-state supplies</td></tr>
 <tr><td>Reverse charge and authentication</td><td>Whether tax is payable on reverse charge basis and supplier signature/digital signature, subject to applicable exceptions</td></tr>
-</table>
+</table></div>
 <p>For an unregistered recipient, where the taxable value of the supply is ₹50,000 or more, Rule 46 also requires the recipient's name and address, delivery address, and the state name and code. For a lower-value supply, these particulars are required when the recipient asks for them. For the statutory text, read <a href="https://cbic-gst.gov.in/pdf/cgst-rules-30122017.pdf" target="_blank" rel="noopener noreferrer">the CGST Rules, including Rule 46</a>. CBIC also summarises the main tax-invoice particulars in its <a href="https://cbic-gst.gov.in/hindi/sectoral-faq.html" target="_blank" rel="noopener noreferrer">sectoral GST FAQs</a>.</p>
 
 <h2>3. CGST, SGST/UTGST and IGST explained</h2>
 <p>GST follows a destination-based structure. For a domestic intra-state supply, the applicable GST is generally split into Central GST (CGST) and State GST (SGST) or Union Territory GST (UTGST). For an inter-state supply, Integrated GST (IGST) generally applies.</p>
-<table class="data-table">
+<div class="mf-scroll-x"><table class="data-table">
 <tr><th scope="col">Example on taxable value ₹10,000 at 18%</th><th scope="col">Tax calculation</th><th scope="col">Total invoice value</th></tr>
 <tr><td>Intra-state</td><td>₹900 CGST + ₹900 SGST</td><td>₹11,800</td></tr>
 <tr><td>Inter-state</td><td>₹1,800 IGST</td><td>₹11,800</td></tr>
-</table>
+</table></div>
 <p>The supplier's location and the legally determined place of supply decide whether a supply is intra-state or inter-state. Do not automatically use the buyer's billing address as the place of supply in every case. Services, immovable property, events, transportation and other special categories can have specific place-of-supply rules under the IGST Act.</p>
 
 <h2>4. HSN and SAC codes: goods vs services</h2>
@@ -396,16 +396,7 @@ footer{border-top:4px solid var(--black);background:var(--black);color:#FCFDFB;p
     });
   });
   document.addEventListener('click',()=>document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open')));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});
-
-  const _mp=document.getElementById('mobilePanel');
-  const _mb=document.getElementById('mobileMenuBtn');
-  const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.nav-group').forEach(g=>g.classList.remove('open'))});</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

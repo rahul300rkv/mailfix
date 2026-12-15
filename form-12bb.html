@@ -505,7 +505,7 @@ footer{background:white;border-top:3px solid var(--black);padding:48px 24px;font
         <div>4. Employer Name / Employee ID: <strong id="pEmpEmployer"></strong> (ID: <span id="pEmpCode"></span>)</div>
       </div>
 
-      <table class="govt-table">
+      <div class="mf-scroll-x"><table class="govt-table">
         <thead>
           <tr>
             <th scope="col" style="width:8%">Sl. No.</th>
@@ -573,7 +573,7 @@ footer{background:white;border-top:3px solid var(--black);padding:48px 24px;font
             <td colspan="2" style="font-weight:bold;font-size:14px" id="pGrandTotal">₹0</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <!-- Verification clause -->
       <div style="margin-top:24px;border-top:1px solid #1E1317;padding-top:16px">
@@ -813,16 +813,7 @@ function copy12BBText(){
 
 function toggleFaq(btn){
   btn.parentElement.classList.toggle("open");
-}
-
-// Mobile Drawer handlers
-const _mp = document.getElementById("mobilePanel");
-const _mb = document.getElementById("mobileMenuBtn");
-const _cb = document.getElementById("closeMobileBtn");
-if(_mb) _mb.addEventListener("click", ()=>{ _mp.classList.add("open"); document.body.style.overflow="hidden"; });
-if(_cb) _cb.addEventListener("click", ()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; });
-_mp.querySelectorAll(".mobile-link,.mobile-cta").forEach(a=>a.addEventListener("click",()=>{ _mp.classList.remove("open"); document.body.style.overflow=""; }));
-</script>
+}</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;

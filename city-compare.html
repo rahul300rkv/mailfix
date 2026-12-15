@@ -469,7 +469,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
       </div>
     </div>
 
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px">
+    <div class="mf-grid-2" style="margin-top:8px">
       <div>
         <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:10px" id="city1Label">City 1 Monthly Costs</div>
         <div class="form-grid" style="gap:10px">
@@ -495,7 +495,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   <div class="output-section">
     <div id="empty-state" class="empty-state"><div style="font-size:36px;margin-bottom:10px">🏙️</div>Enter your CTC and select cities to compare</div>
     <div id="results" style="display:none">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px">
+      <div class="mf-grid-2" style="margin-bottom:14px">
         <div class="result-hero-sm" id="card1">
           <div class="big" id="savings1">₹0</div>
           <div class="lbl" id="cityName1">City 1</div>
@@ -694,14 +694,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   }
 
   // Init with defaults
-  fillCity('city1'); fillCity('city2');
-
-  const _mp=document.getElementById('mobilePanel');const _mb=document.getElementById('mobileMenuBtn');const _cb=document.getElementById('closeMobileBtn');
-  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
-  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
-  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
-</script>
+  fillCity('city1'); fillCity('city2');</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;
