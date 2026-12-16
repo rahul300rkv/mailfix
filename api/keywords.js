@@ -1,11 +1,10 @@
 // GET / POST /api/keywords — Server-side multi-engine keyword autocomplete & suggestion miner
-// Fetches Google Search (client=chrome with suggestrelevance), YouTube (ds=yt), Google Shopping (ds=sh), and DuckDuckGo.
-
+// Fetches Google Search (client=chrome with suggestrelevance), YouTube (ds=yt), Google Shopping (ds=sh), and DuckDuckGo,
+// plus calibrated Est. Monthly Volume Bands & Keyword Difficulty (KD 0-100) estimates.
 const { parseBody } = require("./_nim");
 
 const VALID_GL = new Set(["in", "us", "gb", "ae", "ca", "au", "sg"]);
 const VALID_HL = new Set(["en", "hi", "mr", "ta", "te", "bn", "gu"]);
-
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
 
 function extractInput(rawQ, rawGl, rawHl, rawSource) {
@@ -14,7 +13,6 @@ function extractInput(rawQ, rawGl, rawHl, rawSource) {
   let hl = String(rawHl || "en").toLowerCase().trim();
   let source = String(rawSource || "all").toLowerCase().trim();
 
-  // Support pasting a full suggestqueries.google.com URL directly
   if (/^https?:\/\/suggestqueries\.google\.com\//i.test(q)) {
     try {
       const u = new URL(q);
@@ -34,6 +32,7 @@ function extractInput(rawQ, rawGl, rawHl, rawSource) {
   if (!VALID_GL.has(gl)) gl = "in";
   if (!VALID_HL.has(hl)) hl = "en";
   if (!["all", "google", "youtube", "shopping", "duckduckgo"].includes(source)) source = "all";
+
   return { q, gl, hl, source };
 }
 
@@ -48,6 +47,62 @@ function classifyIntent(kw) {
   if (/\b(calculator|calc|generator|maker|converter|tool|template|format|checker|check|chart|pdf|download|app)\b/.test(s)) return "Tool / Asset";
   if (/\b(price|cost|best|top|buy|review|under|cheap|near me|fees|charges)\b/.test(s)) return "Commercial";
   return "Informational";
+}
+
+function estimateMetrics({ relevance, rank, sources, words, intent }) {
+  const rel = Number(relevance) || 500;
+  const rnk = Number(rank) || 5;
+  const srcList = Array.isArray(sources) ? sources : [];
+  const w = Number(words) || 2;
+
+  // 1. Estimated Monthly Search Volume Band (calibrated from autocomplete relevance + rank + overlap + specificity)
+  let demandIndex = rel;
+  if (srcList.length >= 2) demandIndex += 45;
+  if (srcList.length >= 3) demandIndex += 35;
+  if (rnk === 1) demandIndex += 35;
+  else if (rnk === 2) demandIndex += 20;
+  else if (rnk === 3) demandIndex += 10;
+  if (w >= 5) demandIndex -= 35;
+  else if (w <= 2 && rel >= 700) demandIndex += 40;
+
+  let volumeBand = "< 200/mo";
+  let volumeMid = 90;
+  if (demandIndex >= 1220) {
+    volumeBand = "10K–100K/mo";
+    volumeMid = 35000;
+  } else if (demandIndex >= 900) {
+    volumeBand = "5K–20K/mo";
+    volumeMid = 10000;
+  } else if (demandIndex >= 660) {
+    volumeBand = "1K–10K/mo";
+    volumeMid = 3500;
+  } else if (demandIndex >= 595) {
+    volumeBand = "500–2K/mo";
+    volumeMid = 1100;
+  } else if (demandIndex >= 535) {
+    volumeBand = "100–1K/mo";
+    volumeMid = 400;
+  }
+
+  // 2. Estimated Keyword Difficulty (KD 0-100) from head-term length, relevance concentration, intent & commerciality
+  let kd = w <= 2 ? 42 : w === 3 ? 28 : w === 4 ? 17 : w === 5 ? 10 : 6;
+  kd += Math.max(0, Math.round((rel - 460) / 28));
+
+  if (intent === "Commercial") kd += 18;
+  else if (intent === "Tool / Asset") kd += 12;
+  else if (intent === "Informational") kd += 6;
+  else if (intent === "Comparison") kd += 4;
+  else if (intent === "Question") kd -= 4;
+  else if (intent === "Hindi / Hinglish" || intent === "Question / Hinglish") kd -= 9;
+
+  if (srcList.includes("Shopping")) kd += 10;
+  if (srcList.length >= 2 && rel >= 700) kd += 4;
+
+  kd = Math.max(8, Math.min(95, Math.round(kd)));
+  const kdTier = kd <= 29 ? "easy" : kd <= 59 ? "medium" : "hard";
+  const kdLabel = kd <= 29 ? "Easy" : kd <= 59 ? "Medium" : "Hard";
+
+  return { volumeBand, volumeMid, kd, kdLabel, kdTier };
 }
 
 async function fetchJson(url) {
@@ -187,7 +242,14 @@ module.exports = async function handler(req, res) {
     }
   }
 
-  const results = Array.from(map.values()).sort((a, b) => b.relevance - a.relevance || a.rank - b.rank);
+  if (batch === "seed" && verbatimRelevance && map.has(q.toLowerCase())) {
+    const exact = map.get(q.toLowerCase());
+    if (verbatimRelevance > exact.relevance) exact.relevance = verbatimRelevance;
+  }
+
+  const results = Array.from(map.values())
+    .map(item => ({ ...item, ...estimateMetrics(item) }))
+    .sort((a, b) => b.relevance - a.relevance || a.rank - b.rank);
 
   res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
   return res.status(200).json({
