@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Keyword Planner &amp; Autocomplete Tool India | MailFix</title>
+  <meta name="description" content="Mine real Google Search, YouTube, Shopping, and DuckDuckGo autocomplete keywords with relevance scores, Hinglish question filters, and CSV export. Free."/>
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+  <link rel="canonical" href="https://mailfix.vercel.app/keyword-planner"/>
+  <link rel="alternate" hreflang="en-IN" href="https://mailfix.vercel.app/keyword-planner"/>
+  <meta name="theme-color" content="#6E1E33"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Free Keyword Planner &amp; Autocomplete Tool India | MailFix"/>
+  <meta property="og:description" content="Mine real Google Search, YouTube, Shopping, and DuckDuckGo autocomplete keywords with relevance scores, Hinglish question filters, and CSV export. Free."/>
+  <meta property="og:url" content="https://mailfix.vercel.app/keyword-planner"/>
+  <meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Free Keyword Planner &amp; Autocomplete Tool India | MailFix"/>
+  <meta name="twitter:description" content="Mine real Google Search, YouTube, Shopping, and DuckDuckGo autocomplete keywords with relevance scores, Hinglish question filters, and CSV export. Free."/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2386243E'/><path d='M9 17l5 5 9-11' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/mobile-menu.css"/>
+  <script>(function(){var s='';try{s=localStorage.getItem('mailfix_theme')||'';}catch(e){}if(s==='dark'||(!s&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free Keyword Planner & Autocomplete Explorer India","url":"https://mailfix.vercel.app/keyword-planner","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"inLanguage":"en-IN","dateModified":"2026-12-16"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does this free keyword planner pull real search suggestions without paid APIs?","acceptedAnswer":{"@type":"Answer","text":"It queries Google Search (client=chrome), YouTube (ds=yt), Google Shopping (ds=sh), and DuckDuckGo autocomplete endpoints through our server-side /api/keywords proxy so browser CORS never blocks results."}},{"@type":"Question","name":"What does the Demand Score column represent for Google keywords?","acceptedAnswer":{"@type":"Answer","text":"When Google Search returns suggestrelevance metadata (such as 1250 for mulank bhagyank calculator vs 601 for lower-volume variants), higher scores indicate stronger autocomplete query demand."}},{"@type":"Question","name":"Can I paste a suggestqueries.google.com URL directly into the search bar?","acceptedAnswer":{"@type":"Answer","text":"Yes, pasting a full suggestqueries.google.com URL automatically extracts its query, country (gl), language (hl), and dataset parameters and runs multi-engine expansion."}},{"@type":"Question","name":"How do I find Hindi, Hinglish, and long-tail questions for Indian SEO?","acceptedAnswer":{"@type":"Answer","text":"Select Questions & Modifiers or Deep A–Z Mine with Country set to India (in) to mine what/how/kya/kaise queries and filter them with the Question or Hindi/Hinglish tabs."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mailfix.vercel.app/"},{"@type":"ListItem","position":2,"name":"All Tools","item":"https://mailfix.vercel.app/sitemap"},{"@type":"ListItem","position":3,"name":"Keyword Planner","item":"https://mailfix.vercel.app/keyword-planner"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Free Keyword Planner & Autocomplete Tool India | MailFix","url":"https://mailfix.vercel.app/keyword-planner","inLanguage":"en-IN","dateModified":"2026-12-16","speakable":{"@type":"SpeakableSpecification","cssSelector":[".mf-static-guide","h1",".section-faq"]},"author":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author","jobTitle":"Founder & Software Engineer"},"publisher":{"@type":"Organization","@id":"https://mailfix.vercel.app/#organization","name":"MailFix","url":"https://mailfix.vercel.app/"}}</script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --green:#86243E;--green-dk:#6E1E33;--green-lt:#D2DCD0;--green-xs:#E3E9DF;
+      --black:#1E1317;--white:#FCFDFB;--ink:#191718;--muted:#525D52;
+      --border:#C3CEC0;--paper:#EFF2EC;--tangerine:#FF6B2B;--tangerine-dk:#D94D14;
+      --shadow:4px 4px 0px 0px #1E1317;--shadow-sm:2px 2px 0px 0px #1E1317;--shadow-lg:6px 6px 0px 0px #1E1317;
+      --font:'Plus Jakarta Sans',sans-serif;
+    }
+    body{font-family:var(--font);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;min-height:100vh}
+    .breadcrumb{background:var(--green-xs);border-bottom:2px solid var(--black);padding:10px 24px}
+    .breadcrumb-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    .breadcrumb-inner a{font-size:12px;font-weight:700;color:var(--green-dk);text-decoration:none}
+    .breadcrumb-inner a:hover{text-decoration:underline}
+    .breadcrumb-inner span{font-size:12px;font-weight:500;color:var(--muted)}
+    .page-hero{max-width:960px;margin:0 auto;padding:40px 20px 26px;text-align:center}
+    .page-badge{display:inline-flex;align-items:center;gap:8px;padding:5px 16px;border:2px solid var(--black);border-radius:99px;background:#fff;box-shadow:var(--shadow-sm);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;color:var(--black)}
+    h1{font-size:clamp(26px,4.5vw,44px);font-weight:800;line-height:1.12;letter-spacing:-.8px;color:var(--black);margin-bottom:12px}
+    h1 .accent{color:var(--green-dk)}
+    .page-sub{font-size:16px;color:var(--muted);font-weight:500;max-width:660px;margin:0 auto 20px;line-height:1.65}
+    .tool-wrap{max-width:1040px;margin:0 auto;padding:0 16px 40px}
+    .tool-card{background:var(--white);border:2px solid var(--black);border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden}
+    .card-body{padding:24px}
+    .seed-row{display:flex;gap:10px;align-items:stretch;margin-bottom:12px}
+    .seed-input{flex:1;min-width:0;padding:13px 16px;border:2px solid var(--black);border-radius:12px;font-family:var(--font);font-size:15px;font-weight:600;background:#fff;color:var(--ink);outline:none}
+    .seed-input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(134,36,62,.15)}
+    .run-btn{padding:13px 22px;background:var(--green);color:#fff;border:2px solid var(--black);border-radius:12px;font-family:var(--font);font-size:15px;font-weight:800;cursor:pointer;box-shadow:var(--shadow-sm);white-space:nowrap;transition:transform .12s,box-shadow .12s,background .12s}
+    .run-btn:hover:not(:disabled){background:var(--tangerine-dk);transform:translate(1px,1px);box-shadow:none}
+    .run-btn:disabled{opacity:.65;cursor:wait}
+    .chips-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+    .chips-label{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+    .chip{padding:5px 12px;border:1.5px solid var(--border);border-radius:99px;background:#EAEEE7;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer;font-family:var(--font)}
+    .chip:hover{border-color:var(--green);background:var(--green-xs);color:var(--green-dk)}
+    .kp-controls-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+    .ctrl-box label{display:block;font-size:11.5px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
+    .ctrl-box select{width:100%;padding:10px 12px;border:2px solid var(--border);border-radius:10px;background:#fff;font-family:var(--font);font-size:13.5px;font-weight:700;color:var(--ink);outline:none}
+    .ctrl-box select:focus{border-color:var(--green)}
+    .prog-wrap{display:none;margin-bottom:16px;background:#EAEEE7;border:1.5px solid var(--black);border-radius:10px;padding:10px 14px}
+    .prog-top{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:6px}
+    .prog-bar-bg{height:8px;background:#D2DCD0;border-radius:99px;overflow:hidden}
+    .prog-bar-fill{height:100%;width:0%;background:var(--green);transition:width .25s ease}
+    .kp-kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+    .kpi-card{background:#F5F7F3;border:1.5px solid var(--black);border-radius:12px;padding:12px 14px}
+    .kpi-card small{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+    .kpi-card strong{display:block;font-size:22px;font-weight:800;color:var(--black);margin-top:2px}
+    .kp-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;padding-bottom:14px;border-bottom:2px solid var(--border)}
+    .tab-group{display:flex;flex-wrap:wrap;gap:6px}
+    .tab-btn{padding:6px 12px;border:1.5px solid var(--border);border-radius:8px;background:#fff;font-family:var(--font);font-size:12.5px;font-weight:700;color:var(--muted);cursor:pointer}
+    .tab-btn.active{background:var(--green);color:#fff;border-color:var(--black)}
+    .filter-inputs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    .mini-input{padding:7px 11px;border:1.5px solid var(--border);border-radius:8px;font-family:var(--font);font-size:13px;font-weight:600;min-width:140px;background:#fff;color:var(--ink)}
+    .actions-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+    .act-group{display:flex;flex-wrap:wrap;gap:8px}
+    .act-btn{padding:8px 13px;border:2px solid var(--black);border-radius:9px;background:#fff;font-family:var(--font);font-size:12.5px;font-weight:800;color:var(--black);cursor:pointer;box-shadow:var(--shadow-sm)}
+    .act-btn:hover{background:#FFF0E8;color:var(--green-dk)}
+    .act-btn.primary{background:var(--green-xs);color:var(--green-dk)}
+    .kw-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:640px}
+    .kw-table th,.kw-table td{padding:10px 10px;border-bottom:1px solid #DCE3D8;text-align:left;vertical-align:middle}
+    .kw-table thead th{background:#EAEEE7;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-bottom:2px solid var(--black)}
+    .kw-table tbody tr:hover{background:#F5F7F3}
+    .kw-cell{font-weight:700;color:var(--ink)}
+    .intent-pill{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:800;border:1px solid var(--border);background:#EAEEE7;color:var(--ink);white-space:nowrap}
+    .intent-question{background:#EFF6FF;color:#1D4ED8;border-color:#BFDBFE}
+    .intent-tool{background:#ECFDF5;color:#065F46;border-color:#A7F3D0}
+    .intent-commercial{background:#FFF7ED;color:#C2410C;border-color:#FDBA74}
+    .intent-comparison{background:#F5F3FF;color:#6D28D9;border-color:#DDD6FE}
+    .intent-hindi{background:#FDF2F8;color:#9D174D;border-color:#FBCFE8}
+    .intent-info{background:#EAEEE7;color:var(--ink);border-color:var(--border)}
+    .score-wrap{display:flex;align-items:center;gap:8px;min-width:110px}
+    .score-bar{flex:1;height:7px;background:#DCE3D8;border-radius:99px;overflow:hidden}
+    .score-fill{height:100%;background:var(--green)}
+    .score-num{font-size:12px;font-weight:800;min-width:34px;text-align:right}
+    .src-badge{display:inline-block;padding:1px 6px;border-radius:5px;font-size:10.5px;font-weight:800;background:#fff;border:1px solid var(--border);margin-right:3px;color:var(--muted)}
+    .row-btns{display:flex;gap:5px}
+    .mini-btn{padding:4px 8px;border:1.5px solid var(--black);border-radius:6px;background:#fff;font-size:11.5px;font-weight:700;cursor:pointer;font-family:var(--font);white-space:nowrap;color:var(--black)}
+    .mini-btn:hover{background:var(--green-xs);color:var(--green-dk)}
+    .empty-box{text-align:center;padding:36px 16px;color:var(--muted);font-size:14px}
+    .url-note{margin-top:16px;background:#F5F7F3;border:1.5px dashed var(--border);border-radius:10px;padding:12px 14px;font-size:12.5px;color:var(--muted);word-break:break-all}
+    .url-note code{color:var(--green-dk);font-weight:700}
+    .section-faq{padding:32px 16px 40px;max-width:1040px;margin:0 auto}
+    .section-faq-inner{background:var(--white);border:2px solid var(--black);border-radius:16px;padding:24px;box-shadow:var(--shadow-sm)}
+    .section-faq h2{font-size:20px;font-weight:800;margin-bottom:14px;color:var(--black)}
+    .faq-list{display:flex;flex-direction:column;gap:10px}
+    details.faq-item{background:#fff;border:2px solid var(--black);border-radius:12px;overflow:hidden}
+    details.faq-item summary{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;cursor:pointer;list-style:none;font-size:14px;font-weight:800;background:#EAEEE7}
+    details.faq-item summary::-webkit-details-marker{display:none}
+    .faq-arrow svg{width:14px;height:14px}
+    .faq-body{padding:12px 16px;font-size:13.5px;color:var(--muted);border-top:1.5px solid var(--black);line-height:1.65}
+    .mf-footer{background:var(--black);color:#fff;padding:36px 20px;border-top:4px solid var(--black);margin-top:28px}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+    .footer-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+    .footer-logo{font-size:18px;font-weight:800}.footer-logo span{color:var(--tangerine)}
+    .footer-links{display:flex;flex-wrap:wrap;gap:14px}
+    .footer-links a{font-size:13px;font-weight:700;color:#C8D1C4;text-decoration:none}
+    .footer-copy{font-size:12px;color:#A8B5A5;border-top:1px solid #2B2628;padding-top:14px}
+    .footer-copy a{color:#F28BA3}
+    @media(max-width:780px){
+      .kp-controls-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .kp-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .seed-row{flex-direction:column}
+      .run-btn{width:100%}
+    }
+    @media(max-width:520px){
+      .card-body{padding:16px}
+      .kp-controls-grid{grid-template-columns:minmax(0,1fr)}
+      .filter-inputs{width:100%}
+      .mini-input{flex:1;min-width:0}
+      .breadcrumb{padding:10px 14px}
+    }
+    html[data-theme="dark"] body{background:#120D0F;color:#F4EFEF}
+    html[data-theme="dark"] .tool-card,html[data-theme="dark"] .section-faq-inner,html[data-theme="dark"] details.faq-item{background:#1B1517;border-color:#000}
+    html[data-theme="dark"] .seed-input,html[data-theme="dark"] .ctrl-box select,html[data-theme="dark"] .mini-input,html[data-theme="dark"] .tab-btn,html[data-theme="dark"] .act-btn,html[data-theme="dark"] .mini-btn{background:#221A1D;border-color:#46353B;color:#F4EFEF}
+    html[data-theme="dark"] .kpi-card,html[data-theme="dark"] .url-note,html[data-theme="dark"] .prog-wrap{background:#221A1D;border-color:#46353B}
+    html[data-theme="dark"] .kpi-card strong,html[data-theme="dark"] h1,html[data-theme="dark"] .section-faq h2,html[data-theme="dark"] .kw-cell{color:#F4EFEF}
+    html[data-theme="dark"] .kw-table thead th,html[data-theme="dark"] details.faq-item summary{background:#2B1F24;color:#F4EFEF;border-color:#46353B}
+    html[data-theme="dark"] .kw-table tbody tr:hover{background:#221A1D}
+    html[data-theme="dark"] .kw-table td{border-color:#34262B}
+    html[data-theme="dark"] .chip,html[data-theme="dark"] .src-badge{background:#2B1F24;border-color:#46353B;color:#F4EFEF}
+    html[data-theme="dark"] .page-badge{background:#221A1D;border-color:#46353B;color:#F4EFEF}
+    html[data-theme="dark"] .tab-btn.active{background:#86243E;border-color:#000;color:#fff}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<nav aria-label="Primary">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+      <span class="logo-word">Mail<span class="logo-accent">Fix</span></span>
+    </a>
+    <div class="nav-links">
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Email Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer (Hinglish &rarr; English)</a>
+          <a href="/hinglish-to-english-email-converter">Hinglish Email Converter Guide</a>
+          <a href="/hr-email-generator">HR Email Generator</a>
+          <a href="/leave-application-email-hinglish">Leave Application (Hinglish)</a>
+          <a href="/salary-hike-request-email-india">Salary Hike Request Email</a>
+          <a href="/job-application">Job Application Writer</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/resignation-email-with-notice-period-india">Resignation &amp; Notice Email</a>
+          <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
+          <a href="/paraphrase">Paraphrase Tool</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Salary &amp; Tax <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/ctc-calculator">CTC to In-Hand Calculator</a>
+          <a href="/increment-calculator">Salary Increment Calculator</a>
+          <a href="/job-offer-comparison">Job Offer Comparison</a>
+          <a href="/salary-breakup-calculator">Salary Breakup Calculator</a>
+          <a href="/salary-slip-calculator">Salary Slip Generator</a>
+          <a href="/itr-calculator">ITR / Income Tax Calculator</a>
+          <a href="/hra-calculator">HRA Exemption Calculator</a>
+          <a href="/retirement-calculator">Retirement Corpus Calculator</a>
+          <a href="/pf-calculator">EPF Calculator</a>
+          <a href="/nps-calculator">NPS Calculator</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up Calculator</a>
+          <a href="/emi-calculator">EMI Calculator</a>
+          <a href="/city-compare">City Salary Comparison</a>
+          <a href="/8th-pay-commission-tools">8th CPC Tools Hub</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">PDF &amp; Documents <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/gst-invoice">GST Invoice Format &amp; Maker</a>
+          <a href="/rent-receipt">Rent Receipt Generator</a>
+          <a href="/form-12bb">Form 12BB Generator</a>
+          <a href="/merge-pdf">Merge PDF</a>
+          <a href="/split-pdf">Split PDF</a>
+          <a href="/compress-pdf">Compress PDF</a>
+          <a href="/image-to-pdf">Images to PDF</a>
+          <a href="/pdf-to-image">PDF to Images</a>
+          <a href="/cgpa-to-percentage">CGPA to Percentage Calculator</a>
+          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
+          <a href="/json-tools">JSON Formatter &amp; CSV</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Image &amp; Video <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/photo-resizer">Exam Photo &amp; Signature Resizer</a>
+          <a href="/remove-background">Background Remover</a>
+          <a href="/image-compressor">Image Compressor</a>
+          <a href="/image-converter">Image Converter</a>
+          <a href="/image-resizer">Social &amp; Custom Image Resizer</a>
+          <a href="/image-to-prompt">Image to Prompt</a>
+          <a href="/video-trimmer">Video Trimmer</a>
+          <a href="/video-to-gif">Video to GIF</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger" type="button">Guides <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/8th-pay-commission-fitment-factor-explained">8th CPC Fitment Factor Guide</a>
+          <a href="/income-tax-slabs">Income Tax Slabs Tax Year 2026&ndash;27</a>
+          <a href="/new-vs-old-tax-regime">New vs Old Tax Regime</a>
+          <a href="/how-ctc-is-calculated">How CTC is Calculated</a>
+          <a href="/new-labour-code-salary-guide">New Labour Code Guide</a>
+          <a href="/gst-invoice-guide">GST Invoice Rules Guide</a>
+          <a href="/gratuity-rules-india">Gratuity Rules India</a>
+          <a href="/epf-withdrawal-guide">EPF Withdrawal Guide</a>
+          <a href="/pf-transfer-guide">PF Transfer Guide</a>
+          <a href="/exam-photo-signature-guide">Exam Photo &amp; Sign Guide</a>
+          <a href="/keyword-planner">Keyword Planner (Autocomplete)</a>
+          <a href="/sitemap">All Tools &amp; Guides</a>
+          <a href="/about">About &amp; Author</a>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
+      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span>&rsaquo;</span><a href="/sitemap">All Tools</a><span>&rsaquo;</span><span>Keyword Planner</span></div></div>
+
+<main id="main-content">
+  <section class="page-hero">
+    <div class="page-badge">🔍 Free SEO Tool &middot; India &amp; Global</div>
+    <h1>Free <span class="accent">Keyword Planner</span> &amp; Autocomplete Miner</h1>
+    <p class="page-sub">Pull live keyword suggestions from Google Search (with Demand Scores), YouTube, Google Shopping, and DuckDuckGo. Paste any topic or <code>suggestqueries.google.com</code> URL to expand A&ndash;Z long-tails, Hinglish queries, and questions in seconds.</p>
+  </section>
+
+  <section class="tool-wrap" aria-label="Keyword Planner Tool">
+    <div class="tool-card">
+      <div class="card-body">
+        <div class="seed-row">
+          <input id="seedInput" class="seed-input" type="text" value="mulank bhagyank" placeholder="Enter seed keyword or paste suggestqueries.google.com URL..." aria-label="Seed keyword or autocomplete URL"/>
+          <button id="runBtn" class="run-btn" type="button" onclick="runKeywordMiner()">Find Keywords</button>
+        </div>
+
+        <div class="chips-row">
+          <span class="chips-label">Try:</span>
+          <button type="button" class="chip" onclick="useSeed('mulank bhagyank')">mulank bhagyank</button>
+          <button type="button" class="chip" onclick="useSeed('gst invoice format')">gst invoice format</button>
+          <button type="button" class="chip" onclick="useSeed('cgpa to percentage')">cgpa to percentage</button>
+          <button type="button" class="chip" onclick="useSeed('8th pay commission')">8th pay commission</button>
+          <button type="button" class="chip" onclick="useSeed('leave application email')">leave application email</button>
+        </div>
+
+        <div class="kp-controls-grid">
+          <div class="ctrl-box">
+            <label for="glSelect">Country (gl)</label>
+            <select id="glSelect">
+              <option value="in" selected>India (in)</option>
+              <option value="us">United States (us)</option>
+              <option value="gb">United Kingdom (gb)</option>
+              <option value="ae">UAE (ae)</option>
+              <option value="ca">Canada (ca)</option>
+              <option value="au">Australia (au)</option>
+              <option value="sg">Singapore (sg)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="hlSelect">Language (hl)</label>
+            <select id="hlSelect">
+              <option value="en" selected>English (en)</option>
+              <option value="hi">Hindi (hi)</option>
+              <option value="mr">Marathi (mr)</option>
+              <option value="ta">Tamil (ta)</option>
+              <option value="te">Telugu (te)</option>
+              <option value="bn">Bengali (bn)</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="sourceSelect">Data Source</label>
+            <select id="sourceSelect">
+              <option value="all" selected>All (Google + YouTube + DDG)</option>
+              <option value="google">Google Search Only</option>
+              <option value="youtube">YouTube Search (ds=yt)</option>
+              <option value="shopping">Google Shopping (ds=sh)</option>
+              <option value="duckduckgo">DuckDuckGo Only</option>
+            </select>
+          </div>
+          <div class="ctrl-box">
+            <label for="depthSelect">Expansion Depth</label>
+            <select id="depthSelect">
+              <option value="quick">Quick Seed (~15–35 keywords)</option>
+              <option value="expanded" selected>Questions &amp; Modifiers (~60–130)</option>
+              <option value="deep">Deep A–Z Mine (~150–300+)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="prog-wrap" id="progWrap">
+          <div class="prog-top"><span id="progLabel">Fetching Google, YouTube &amp; DuckDuckGo suggestions...</span><span id="progPct">0%</span></div>
+          <div class="prog-bar-bg"><div class="prog-bar-fill" id="progFill"></div></div>
+        </div>
+
+        <div class="kp-kpi-grid">
+          <div class="kpi-card"><small>Total Keywords</small><strong id="kpiTotal">0</strong></div>
+          <div class="kpi-card"><small>Questions / Hinglish</small><strong id="kpiQuestions">0</strong></div>
+          <div class="kpi-card"><small>Tools &amp; Commercial</small><strong id="kpiTools">0</strong></div>
+          <div class="kpi-card"><small>Top Demand Score</small><strong id="kpiTopScore">&mdash;</strong></div>
+        </div>
+
+        <div class="kp-toolbar">
+          <div class="tab-group" id="intentTabs">
+            <button type="button" class="tab-btn active" data-intent="ALL" onclick="setIntentFilter('ALL', this)">All</button>
+            <button type="button" class="tab-btn" data-intent="Question" onclick="setIntentFilter('Question', this)">Questions</button>
+            <button type="button" class="tab-btn" data-intent="Tool / Asset" onclick="setIntentFilter('Tool / Asset', this)">Tools / PDF</button>
+            <button type="button" class="tab-btn" data-intent="Hindi / Hinglish" onclick="setIntentFilter('Hindi / Hinglish', this)">Hindi / Hinglish</button>
+            <button type="button" class="tab-btn" data-intent="Comparison" onclick="setIntentFilter('Comparison', this)">Vs / Compare</button>
+            <button type="button" class="tab-btn" data-intent="Commercial" onclick="setIntentFilter('Commercial', this)">Buyer</button>
+          </div>
+          <div class="filter-inputs">
+            <input id="filterInclude" class="mini-input" type="text" placeholder="Filter text..." oninput="renderTable()" aria-label="Filter results"/>
+            <input id="filterExclude" class="mini-input" type="text" placeholder="Exclude (-free, pdf)" oninput="renderTable()" aria-label="Exclude words"/>
+            <select id="wordsFilter" class="mini-input" onchange="renderTable()" aria-label="Word count filter">
+              <option value="0">Any length</option>
+              <option value="3">3+ words (Mid/Long-tail)</option>
+              <option value="4">4+ words (Long-tail)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="actions-bar">
+          <div class="act-group">
+            <button type="button" class="act-btn primary" onclick="copyVisible('lines')">📋 Copy Visible (<span id="visCount">0</span>)</button>
+            <button type="button" class="act-btn" onclick="copyVisible('selected')">☑️ Copy Selected (<span id="selCount">0</span>)</button>
+            <button type="button" class="act-btn" onclick="exportCSV()">⬇️ Export CSV</button>
+          </div>
+          <span style="font-size:12px;color:var(--muted);font-weight:600">Click <strong>Drill &rarr;</strong> on any keyword to mine sub-topics</span>
+        </div>
+
+        <div class="mf-scroll-x" id="resultsWrap">
+          <table class="kw-table" aria-label="Keyword research results">
+            <thead>
+              <tr>
+                <th style="width:32px"><input type="checkbox" id="selectAllBox" aria-label="Select all visible keywords" onchange="toggleSelectAll(this.checked)"/></th>
+                <th>Keyword</th>
+                <th>Intent</th>
+                <th>Demand Score</th>
+                <th>Words</th>
+                <th>Sources</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="kwTbody">
+              <tr><td colspan="7" class="empty-box">Loading live suggestions for <strong>mulank bhagyank</strong>...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="url-note" id="urlNote">
+          <strong>Live API Source Pattern:</strong> <code id="liveUrlPreview">https://suggestqueries.google.com/complete/search?client=chrome&amp;gl=in&amp;hl=en&amp;q=mulank+bhagyank</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mf-static-guide" aria-label="How the Free Keyword Planner Works">
+    <div class="mf-reviewed-badge">Last reviewed: 16 December 2026 &middot; By <a href="/about#author">Renjit Kumar</a></div>
+    <h2>How This Free Keyword Planner &amp; Google Suggest Miner Works</h2>
+    <p>Search engines cannot expose raw autocomplete JSON directly to browser JavaScript via <code>fetch()</code> because endpoints like <code>suggestqueries.google.com/complete/search?client=chrome</code> do not send permissive CORS headers. MailFix solves this with a fast edge-cached server endpoint (<code>/api/keywords</code>) that queries Google Search, YouTube Search (<code>ds=yt</code>), Google Shopping (<code>ds=sh</code>), and DuckDuckGo in parallel without requiring an expensive Google Ads API key.</p>
+    <p>Better still, calling Google with <code>client=chrome</code> returns hidden <code>google:suggestrelevance</code> scores alongside each suggestion. Combined with our automated <strong>Questions</strong> (<code>what</code>, <code>how</code>, <code>kya</code>, <code>kaise</code>), <strong>Modifiers</strong> (<code>calculator</code>, <code>chart</code>, <code>format</code>, <code>pdf</code>), and <strong>Deep A&ndash;Z</strong> suffix sweeps, you can uncover hundreds of low-competition Indian and Hinglish long-tail topics for blog guides, calculators, and YouTube videos. Explore our <a href="/sitemap">90+ SEO-ready utilities</a>, refine article outlines with the <a href="/paraphrase">Paraphrase Tool</a>, or inspect structured data setups on <a href="/json-tools">JSON Tools</a>.</p>
+    <h3>Worked Example: Autocomplete Demand Scores for &ldquo;mulank bhagyank&rdquo; (India, en)</h3>
+    <div class="mf-table-wrap">
+      <table>
+        <thead><tr><th>Google Autocomplete Keyword</th><th>Detected Intent</th><th>Google Relevance Score</th><th>Recommended Content Angle</th></tr></thead>
+        <tbody>
+          <tr><td><strong>mulank bhagyank calculator</strong></td><td>Tool / Asset</td><td><strong>1250</strong> (Highest)</td><td>Interactive DOB calculator + Mulank/Bhagyank table</td></tr>
+          <tr><td><strong>mulank bhagyank combination</strong></td><td>Informational</td><td><strong>700</strong></td><td>1&ndash;9 pairing compatibility matrix</td></tr>
+          <tr><td><strong>mulank bhagyank kaise nikale</strong></td><td>Question / Hinglish</td><td><strong>650</strong></td><td>Step-by-step Hinglish/English calculation formula</td></tr>
+          <tr><td><strong>mulank bhagyank and namank</strong></td><td>Informational</td><td><strong>601</strong></td><td>Comparison section linking Birth vs Name number</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section-faq">
+    <div class="section-faq-inner">
+      <h2>Keyword Planner FAQs</h2>
+      <div class="faq-list"><details class="faq-item" open><summary>How does this free keyword planner pull real search suggestions without paid APIs?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">It queries Google Search (client=chrome), YouTube (ds=yt), Google Shopping (ds=sh), and DuckDuckGo autocomplete endpoints through our server-side /api/keywords proxy so browser CORS never blocks results.</div></details><details class="faq-item"><summary>What does the Demand Score column represent for Google keywords?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">When Google Search returns suggestrelevance metadata (such as 1250 for mulank bhagyank calculator vs 601 for lower-volume variants), higher scores indicate stronger autocomplete query demand.</div></details><details class="faq-item"><summary>Can I paste a suggestqueries.google.com URL directly into the search bar?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes, pasting a full suggestqueries.google.com URL automatically extracts its query, country (gl), language (hl), and dataset parameters and runs multi-engine expansion.</div></details><details class="faq-item"><summary>How do I find Hindi, Hinglish, and long-tail questions for Indian SEO?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Select Questions & Modifiers or Deep A–Z Mine with Country set to India (in) to mine what/how/kya/kaise queries and filter them with the Question or Hindi/Hinglish tabs.</div></details></div>
+    </div>
+  </section>
+
+  <div class="related-guides">
+    <div class="related-guides-inner">
+      <h3>Related SEO, Writing &amp; Utility Tools</h3>
+      <div class="related-guides-grid">
+        <a href="/paraphrase" class="related-guide-link">✍️ AI Paraphrasing Tool</a>
+        <a href="/hinglish-to-english-email-converter" class="related-guide-link">🔤 Hinglish Email Guide</a>
+        <a href="/json-tools" class="related-guide-link">🔧 JSON &amp; CSV Tools</a>
+        <a href="/cgpa-to-percentage" class="related-guide-link">🎓 CGPA to Percentage</a>
+        <a href="/gst-invoice" class="related-guide-link">🧾 GST Invoice Maker</a>
+        <a href="/sitemap" class="related-guide-link">🗺️ All MailFix Tools</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="mf-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">Mail<span>Fix</span></div>
+      <div class="footer-links">
+        <a href="/">Email Tool</a>
+        <a href="/gst-invoice">GST Invoice</a>
+        <a href="/merge-pdf">Merge PDF</a>
+        <a href="/compress-pdf">Compress PDF</a>
+        <a href="/remove-background">BG Remover</a>
+        <a href="/ctc-calculator">Salary Calc</a>
+        <a href="/emi-calculator">EMI Calc</a>
+        <a href="/8th-pay-commission-tools">8th CPC</a>
+        <a href="/about">About</a>
+        <a href="/sitemap">Sitemap</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses. · Built &amp; maintained by <a href="/about#author">Renjit Kumar</a> · <a href="/about#methodology">Editorial Policy</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  let allKeywords = new Map();
+  let visibleRows = [];
+  let selectedSet = new Set();
+  let activeIntent = 'ALL';
+  let runSeq = 0;
+
+  function parseSeedDisplay(raw) {
+    const t = String(raw || '').trim();
+    if (/^https?:\/\/suggestqueries\.google\.com\//i.test(t)) {
+      try {
+        const u = new URL(t);
+        const q = u.searchParams.get('q');
+        const gl = u.searchParams.get('gl');
+        const hl = u.searchParams.get('hl');
+        const ds = u.searchParams.get('ds');
+        if (gl && document.querySelector('#glSelect option[value="' + gl.toLowerCase() + '"]')) document.getElementById('glSelect').value = gl.toLowerCase();
+        if (hl && document.querySelector('#hlSelect option[value="' + hl.toLowerCase() + '"]')) document.getElementById('hlSelect').value = hl.toLowerCase();
+        if (ds === 'yt') document.getElementById('sourceSelect').value = 'youtube';
+        else if (ds === 'sh') document.getElementById('sourceSelect').value = 'shopping';
+        if (q) {
+          document.getElementById('seedInput').value = q;
+          return q;
+        }
+      } catch(e) {}
+    }
+    return t;
+  }
+
+  function updatePreviewUrl(q, gl, hl, source) {
+    const ds = source === 'youtube' ? '&ds=yt' : source === 'shopping' ? '&ds=sh' : '';
+    const client = source === 'youtube' ? 'firefox' : 'chrome';
+    document.getElementById('liveUrlPreview').textContent =
+      'https://suggestqueries.google.com/complete/search?client=' + client + ds + '&gl=' + gl + '&hl=' + hl + '&q=' + encodeURIComponent(q);
+  }
+
+  function mergeBatch(items) {
+    for (const item of items) {
+      const k = item.keyword.toLowerCase();
+      if (!allKeywords.has(k)) {
+        allKeywords.set(k, { ...item });
+      } else {
+        const cur = allKeywords.get(k);
+        for (const s of (item.sources || [])) {
+          if (!cur.sources.includes(s)) cur.sources.push(s);
+        }
+        if ((item.relevance || 0) > (cur.relevance || 0)) cur.relevance = item.relevance;
+      }
+    }
+  }
+
+  function updateKPIs() {
+    const arr = Array.from(allKeywords.values());
+    document.getElementById('kpiTotal').textContent = arr.length;
+    document.getElementById('kpiQuestions').textContent = arr.filter(x => x.intent.includes('Question') || x.intent.includes('Hindi')).length;
+    document.getElementById('kpiTools').textContent = arr.filter(x => x.intent === 'Tool / Asset' || x.intent === 'Commercial').length;
+    const maxRel = arr.reduce((m, x) => Math.max(m, x.relevance || 0), 0);
+    document.getElementById('kpiTopScore').textContent = maxRel ? String(maxRel) : '—';
+  }
+
+  window.renderTable = function() {
+    const inc = document.getElementById('filterInclude').value.trim().toLowerCase();
+    const excRaw = document.getElementById('filterExclude').value.trim().toLowerCase();
+    const excludes = excRaw ? excRaw.split(',').map(s => s.replace(/^[-\s]+/, '').trim()).filter(Boolean) : [];
+    const minWords = parseInt(document.getElementById('wordsFilter').value, 10) || 0;
+
+    visibleRows = Array.from(allKeywords.values()).filter(item => {
+      const lw = item.keyword.toLowerCase();
+      if (activeIntent !== 'ALL') {
+        if (activeIntent === 'Question' && !item.intent.includes('Question')) return false;
+        else if (activeIntent === 'Hindi / Hinglish' && !item.intent.includes('Hindi')) return false;
+        else if (activeIntent !== 'Question' && activeIntent !== 'Hindi / Hinglish' && item.intent !== activeIntent) return false;
+      }
+      if (inc && !lw.includes(inc)) return false;
+      if (excludes.some(ex => lw.includes(ex))) return false;
+      if (minWords && item.words < minWords) return false;
+      return true;
+    }).sort((a, b) => (b.relevance || 0) - (a.relevance || 0));
+
+    document.getElementById('visCount').textContent = visibleRows.length;
+    document.getElementById('selCount').textContent = selectedSet.size;
+    const tbody = document.getElementById('kwTbody');
+    if (!visibleRows.length) {
+      tbody.innerHTML = '<tr><td colspan="7" class="empty-box">No matching keywords found for the current filter.</td></tr>';
+      return;
+    }
+
+    const maxScore = Math.max(1250, visibleRows[0]?.relevance || 1250);
+    tbody.innerHTML = visibleRows.map(item => {
+      const k = item.keyword.toLowerCase();
+      const checked = selectedSet.has(k) ? 'checked' : '';
+      const pct = Math.min(100, Math.max(12, Math.round(((item.relevance || 500) / maxScore) * 100)));
+      const srcHtml = (item.sources || []).map(s => '<span class="src-badge">' + escHtml(s) + '</span>').join('');
+      const safeKw = escAttr(item.keyword);
+      const icls = intentClass(item.intent);
+      return '<tr>' +
+        '<td><input type="checkbox" class="kw-check" ' + checked + ' data-kw="' + safeKw + '" aria-label="Select keyword"/></td>' +
+        '<td class="kw-cell">' + escHtml(item.keyword) + '</td>' +
+        '<td><span class="intent-pill ' + icls + '">' + escHtml(item.intent) + '</span></td>' +
+        '<td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:' + pct + '%"></div></div><span class="score-num">' + (item.relevance || '—') + '</span></div></td>' +
+        '<td>' + item.words + '</td>' +
+        '<td>' + srcHtml + '</td>' +
+        '<td><div class="row-btns"><button type="button" class="mini-btn" data-act="copy" data-kw="' + safeKw + '">Copy</button><button type="button" class="mini-btn" data-act="drill" data-kw="' + safeKw + '">Drill &rarr;</button></div></td>' +
+      '</tr>';
+    }).join('');
+  };
+
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function intentClass(intent){
+    if (intent === "Question" || intent === "Question / Hinglish") return "intent-question";
+    if (intent === "Tool / Asset") return "intent-tool";
+    if (intent === "Commercial") return "intent-commercial";
+    if (intent === "Comparison") return "intent-comparison";
+    if (intent === "Hindi / Hinglish") return "intent-hindi";
+    return "intent-info";
+  }
+  function escAttr(s){ return escHtml(s).replace(/'/g,'&#39;').replace(/"/g,'&quot;'); }
+
+  window.useSeed = function(val) {
+    document.getElementById('seedInput').value = val;
+    runKeywordMiner();
+  };
+
+  window.setIntentFilter = function(intent, btn) {
+    activeIntent = intent;
+    document.querySelectorAll('#intentTabs .tab-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    renderTable();
+  };
+
+  window.toggleOne = function(kw, checked) {
+    const k = kw.toLowerCase();
+    if (checked) selectedSet.add(k); else selectedSet.delete(k);
+    document.getElementById('selCount').textContent = selectedSet.size;
+  };
+
+  window.toggleSelectAll = function(checked) {
+    for (const item of visibleRows) {
+      const k = item.keyword.toLowerCase();
+      if (checked) selectedSet.add(k); else selectedSet.delete(k);
+    }
+    renderTable();
+  };
+
+  window.copyOne = function(kw, btn) {
+    if (navigator.clipboard) navigator.clipboard.writeText(kw).catch(()=>{});
+    const orig = btn.textContent; btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = orig; }, 1200);
+  };
+
+  window.copyVisible = function(mode) {
+    const list = mode === 'selected'
+      ? Array.from(allKeywords.values()).filter(x => selectedSet.has(x.keyword.toLowerCase())).map(x => x.keyword)
+      : visibleRows.map(x => x.keyword);
+    if (!list.length) return;
+    if (navigator.clipboard) navigator.clipboard.writeText(list.join('\n')).catch(()=>{});
+    const btns = document.querySelectorAll('.act-btn');
+    const target = mode === 'selected' ? btns[1] : btns[0];
+    if (target) {
+      const orig = target.innerHTML;
+      target.textContent = '✓ Copied ' + list.length + ' keywords!';
+      setTimeout(() => { target.innerHTML = orig; }, 1600);
+    }
+  };
+
+  window.exportCSV = function() {
+    if (!visibleRows.length) return;
+    const rows = [['Keyword', 'Intent', 'Demand Score', 'Word Count', 'Sources', 'Seed Query']];
+    for (const r of visibleRows) {
+      rows.push([r.keyword, r.intent, r.relevance || '', r.words, (r.sources || []).join(' | '), r.seedQuery || '']);
+    }
+    const csv = rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'mailfix-keywords-' + (document.getElementById('seedInput').value.trim().replace(/[^a-z0-9]+/gi, '-') || 'export') + '.csv';
+    a.click();
+  };
+
+  window.runKeywordMiner = async function() {
+    const raw = document.getElementById('seedInput').value;
+    const q = parseSeedDisplay(raw);
+    if (!q) return;
+
+    const gl = document.getElementById('glSelect').value;
+    const hl = document.getElementById('hlSelect').value;
+    const source = document.getElementById('sourceSelect').value;
+    const depth = document.getElementById('depthSelect').value;
+    updatePreviewUrl(q, gl, hl, source);
+
+    const mySeq = ++runSeq;
+    allKeywords.clear();
+    selectedSet.clear();
+    document.getElementById('selectAllBox').checked = false;
+    updateKPIs();
+
+    const btn = document.getElementById('runBtn');
+    const progWrap = document.getElementById('progWrap');
+    const progFill = document.getElementById('progFill');
+    const progPct = document.getElementById('progPct');
+    const progLabel = document.getElementById('progLabel');
+
+    btn.disabled = true;
+    btn.textContent = 'Mining...';
+    progWrap.style.display = 'block';
+
+    const batches = depth === 'quick'
+      ? ['seed']
+      : depth === 'expanded'
+        ? ['seed', 'questions', 'modifiers']
+        : ['seed', 'questions', 'modifiers', 'az1', 'az2', 'az3'];
+
+    try {
+      for (let i = 0; i < batches.length; i++) {
+        if (mySeq !== runSeq) return;
+        const b = batches[i];
+        progLabel.textContent = b === 'seed' ? 'Fetching primary autocomplete...'
+          : b === 'questions' ? 'Expanding What / How / Kya / Kaise questions...'
+          : b === 'modifiers' ? 'Mining Indian SEO modifiers...'
+          : 'Running Deep A–Z suffix sweep (' + b.toUpperCase() + ')...';
+        const pct = Math.round(((i) / batches.length) * 100);
+        progFill.style.width = Math.max(8, pct) + '%';
+        progPct.textContent = pct + '%';
+
+        const url = '/api/keywords?q=' + encodeURIComponent(q) + '&gl=' + gl + '&hl=' + hl + '&source=' + source + '&batch=' + b;
+        const resp = await fetch(url);
+        if (resp.ok) {
+          const data = await resp.json();
+          if (mySeq !== runSeq) return;
+          if (Array.isArray(data.results)) mergeBatch(data.results);
+          updateKPIs();
+          renderTable();
+        }
+      }
+      progFill.style.width = '100%';
+      progPct.textContent = '100%';
+      progLabel.textContent = 'Done — ' + allKeywords.size + ' unique keywords mined.';
+    } catch (err) {
+      document.getElementById('kwTbody').innerHTML = '<tr><td colspan="7" class="empty-box">Could not reach keyword endpoint. Please retry in a moment.</td></tr>';
+    } finally {
+      if (mySeq === runSeq) {
+        btn.disabled = false;
+        btn.textContent = 'Find Keywords';
+        setTimeout(() => { if (mySeq === runSeq) progWrap.style.display = 'none'; }, 1200);
+      }
+    }
+  };
+
+  document.getElementById('seedInput').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') { e.preventDefault(); runKeywordMiner(); }
+  });
+
+  document.getElementById('kwTbody').addEventListener('change', function(e) {
+    const cb = e.target.closest('.kw-check');
+    if (cb) toggleOne(cb.getAttribute('data-kw') || '', cb.checked);
+  });
+
+  document.getElementById('kwTbody').addEventListener('click', function(e) {
+    const btn = e.target.closest('button[data-act]');
+    if (!btn) return;
+    const kw = btn.getAttribute('data-kw') || '';
+    if (btn.getAttribute('data-act') === 'copy') copyOne(kw, btn);
+    else if (btn.getAttribute('data-act') === 'drill') useSeed(kw);
+  });
+
+  runKeywordMiner();
+})();
+</script>
+<script src="/mobile-menu.js" defer></script>
+</body>
+</html>

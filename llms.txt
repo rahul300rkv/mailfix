@@ -160,3 +160,5 @@ All 8th CPC calculations are scenario estimates. Do not treat future factors, pa
 
 - **Founder & Maintainer**: Renjit Kumar (Software Engineer) — https://mailfix.vercel.app/about#author
 - **Editorial Methodology**: Calculators and reference guides cite primary Indian statutory sources (incometax.gov.in, epfindia.gov.in, gst.gov.in, 8cpc.gov.in, morth.nic.in, rbi.org.in) and separate official notifications from illustrative user-input scenarios. Policy: https://mailfix.vercel.app/about#methodology
+
+- [Free Keyword Planner & Autocomplete Miner](https://mailfix.vercel.app/keyword-planner): Live Google Search (client=chrome suggestrelevance), YouTube, Shopping, and DuckDuckGo keyword research tool with A-Z expansion and CSV export.
