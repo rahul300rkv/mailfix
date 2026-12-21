@@ -5,19 +5,32 @@
     <link>https://mailfix.vercel.app/</link>
     <description>Latest salary calculators, career tools, tax exemption calculators, and formal letter templates for Indian salaried professionals.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 29 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://mailfix.vercel.app/rss.xml" rel="self" type="application/rss+xml"/>
-
     <item>
-      <title>Home Loan Tax Benefit &amp; Reducing Balance EMI Calculator</title>
-      <link>https://mailfix.vercel.app/emi-calculator</link>
-      <guid isPermaLink="true">https://mailfix.vercel.app/emi-calculator</guid>
-      <pubDate>Thu, 29 Oct 2026 11:00:00 +0000</pubDate>
-      <description>Calculate reducing balance vs flat rate EMI, loan repayment schedule, processing fee APR, Section 24(b) &amp; 80C home loan tax benefits, and Rent vs Buy comparison in India.</description>
+      <title>Loan Prepayment &amp; Prepay vs SIP Interactive Sliders</title>
+      <link>https://mailfix.vercel.app/loan-prepayment-calculator</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/loan-prepayment-calculator</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Drag extra EMI, annual step-up, and lumpsum prepayment sliders to see real-time interest &amp; years saved in INR or USD plus Prepay vs SIP wealth comparison.</description>
+    </item>
+    <item>
+      <title>Client-Side Video to GIF Converter (2MB / 5MB / 8MB Cap)</title>
+      <link>https://mailfix.vercel.app/video-to-gif</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/video-to-gif</guid>
+      <pubDate>Tue, 08 Dec 2026 11:45:00 +0000</pubDate>
+      <description>Convert MP4, WebM, and MOV clips into GIFs 100% locally with automatic sizing under target MB limits.</description>
+    </item>
+    <item>
+      <title>Free Browser Video Trimmer with Size Limit</title>
+      <link>https://mailfix.vercel.app/video-trimmer</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/video-trimmer</guid>
+      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
+      <description>Trim video timestamps locally in your browser and fit under WhatsApp 16MB or Discord 10MB limits without uploading.</description>
     </item>
 
     <item>
-      <title>Notice Period Buyout Calculator India 2025-26</title>
+      <title>Notice Period Buyout Calculator India Tax Year 2026–27</title>
       <link>https://mailfix.vercel.app/notice-period-calculator</link>
       <guid isPermaLink="true">https://mailfix.vercel.app/notice-period-calculator</guid>
       <pubDate>Thu, 29 Oct 2026 10:00:00 +0000</pubDate>
@@ -49,11 +62,11 @@
     </item>
 
     <item>
-      <title>CTC to In-Hand Salary Calculator India FY 2025-26</title>
+      <title>CTC to In-Hand Salary Calculator India Tax Year 2026–27</title>
       <link>https://mailfix.vercel.app/ctc-calculator</link>
       <guid isPermaLink="true">https://mailfix.vercel.app/ctc-calculator</guid>
       <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
-      <description>Accurate monthly take-home salary after EPF (12%), Professional Tax, Standard Deduction, and Budget 2025-26 tax slabs.</description>
+      <description>Accurate monthly take-home salary after EPF (12%), Professional Tax, Standard Deduction, and Budget Tax Year 2026–27 tax slabs.</description>
     </item>
 
     <item>
@@ -61,7 +74,7 @@
       <link>https://mailfix.vercel.app/sitemap</link>
       <guid isPermaLink="true">https://mailfix.vercel.app/sitemap</guid>
       <pubDate>Thu, 29 Oct 2026 07:30:00 +0000</pubDate>
-      <description>Complete visual directory and HTML sitemap of all 37 tools, calculators, and career resources for Indian professionals.</description>
+      <description>Complete visual directory and HTML sitemap of all 36 tools, calculators, and career resources for Indian professionals.</description>
     </item>
 
     <item>
@@ -94,6 +107,48 @@
       <guid isPermaLink="true">https://mailfix.vercel.app/resignation</guid>
       <pubDate>Wed, 28 Oct 2026 13:00:00 +0000</pubDate>
       <description>Generate formal, polite, immediate, or firm resignation letters, and WhatsApp nudges for relieving letter &amp; FNF.</description>
+    </item>
+    <item>
+      <title>Upgraded Free GST Invoice Generator with Live Preview & UPI QR</title>
+      <link>https://mailfix.vercel.app/gst-invoice</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/gst-invoice#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Create Tax Invoices, Bills of Supply & Proforma bills online with instant live preview, HSN quick-fill, UPI QR code, and A4 PDF export.</description>
+    </item>
+    <item>
+      <title>Free 100% Client-Side PDF Tools: Merge, Split & Compress PDF</title>
+      <link>https://mailfix.vercel.app/merge-pdf</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/merge-pdf#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Merge PDFs, extract or split pages to ZIP, and compress PDFs locally inside your browser with zero server uploads.</description>
+    </item>
+    <item>
+      <title>Batch Image Compressor & WebP Converter (Client-Side)</title>
+      <link>https://mailfix.vercel.app/image-compressor</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/image-compressor#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Shrink JPG, PNG & WebP photos and convert formats locally inside your browser with batch ZIP download.</description>
+    </item>
+    <item>
+      <title>Client-Side AI Background Remover & Image to Prompt Studio</title>
+      <link>https://mailfix.vercel.app/remove-background</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/remove-background#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Cut out subjects locally inside your browser for transparent PNGs or passport backdrops, plus generate editable prompts from any image.</description>
+    </item>
+    <item>
+      <title>Batch Image Converter & Social Media Resizer (Client-Side)</title>
+      <link>https://mailfix.vercel.app/image-converter</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/image-converter#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Convert JPG, PNG & WebP in bulk and resize images to Instagram, YouTube, LinkedIn, or custom pixel dimensions locally.</description>
+    </item>
+      <item>
+      <title>What Is My IP &amp; IP Geolocation Lookup (IPify + IPinfo)</title>
+      <link>https://mailfix.vercel.app/ip-lookup</link>
+      <guid isPermaLink="true">https://mailfix.vercel.app/ip-lookup#2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 08:55:00 +0000</pubDate>
+      <description>Detect your public IPv4/IPv6 address via IPify and trace city, region, country, ASN, ISP, timezone and coordinates via IPinfo directly in your browser.</description>
     </item>
   </channel>
 </rss>

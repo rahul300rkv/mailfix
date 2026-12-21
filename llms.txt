@@ -1,10 +1,14 @@
 # MailFix
 
-> MailFix (mailfix.vercel.app) is a free, no-signup suite of AI-powered tools and calculators built specifically for Indian professionals. It covers salary and tax calculations (FY 2025-26), HR document generation, utility tools, and AI writing assistants — calculators and utility tools run in the browser, while the six AI writing tools send the text you enter to a third-party LLM API (NVIDIA NIM) through a Vercel serverless function.
+> MailFix (mailfix.vercel.app) is a free suite of AI-assisted writing tools, salary and tax calculators, employment guides, and browser-based document utilities for people in India. Calculators and document utilities generally process inputs in the browser; the AI writing tools send the text needed to generate a response to a configured third-party AI provider through a MailFix serverless function. See the Privacy Policy for current data-handling details.
 
-MailFix is made for salaried employees, small business owners, freelancers, students, and government workers in India. Every tool is free, instant, and works without creating an account. Financial calculators use current FY 2025-26 tax slabs and Indian-specific rules (PF, HRA, professional tax, GST, 7th Pay Commission).
+MailFix covers Indian workplace communication, salary structure, payroll estimates, tax-year-specific calculations, government-pay scenarios, PDF/image utilities and everyday tools. Each calculator page should be treated as the source of truth for its current assumptions, tax year, formula, limitations and references. Outputs are estimates, not official determinations or professional advice.
 
 ## AI Writing Tools
+- [Hinglish to English Email Converter](https://mailfix.vercel.app/hinglish-to-english-email-converter): Hinglish-to-English office email conversion guide and 3 copyable client, manager, and vendor email templates.
+- [Leave Application Email in Hinglish](https://mailfix.vercel.app/leave-application-email-hinglish): Sick leave, urgent personal leave, and planned earned leave emails in polite corporate English.
+- [Salary Hike Request Email India](https://mailfix.vercel.app/salary-hike-request-email-india): Indian appraisal increment, promotion, and compensation revision email templates.
+- [Resignation Email with Notice Period India](https://mailfix.vercel.app/resignation-email-with-notice-period-india): 30/60/90-day notice period resignation templates including early release and buyout emails.
 
 - [Email Fixer — AI Tone & Grammar Corrector](https://mailfix.vercel.app/): Fix email tone, grammar, and professionalism using AI. Modes: Polite, Firm, Formal, Apology, Follow-up. Ideal for Indian professionals writing workplace emails.
 - [Job Application Email Writer](https://mailfix.vercel.app/job-application): AI-generated, personalised job application emails for Indian job seekers. Enter job title, company, and background — get a ready-to-send professional email.
@@ -15,57 +19,146 @@ MailFix is made for salaried employees, small business owners, freelancers, stud
 
 ## Salary & Tax Calculators
 
+- [Salary Breakup Calculator](https://mailfix.vercel.app/salary-breakup-calculator): Model an illustrative CTC structure with basic pay, HRA, variable pay, employer PF, gratuity and benefits. Confirm assumptions against the employer's offer or payroll policy.
+- [Full and Final Settlement Calculator](https://mailfix.vercel.app/full-and-final-settlement): Estimate final salary, leave encashment, gratuity and other settlement components using user-entered assumptions. Check eligibility and applicable rules before relying on a result.
+- [Job Offer Comparison](https://mailfix.vercel.app/job-offer-comparison): Compare fixed cash, variable pay, joining or retention bonuses, employer benefits and estimated living costs across two offers.
+- [Salary Slip Calculator](https://mailfix.vercel.app/salary-slip-calculator): Prepare an illustrative salary-slip breakdown from entered earnings and deductions; it is not an employer-issued payslip.
+
 - [Notice Period Buyout Calculator](https://mailfix.vercel.app/notice-period-calculator): Calculates exact notice period buyout recovery amount for Indian corporate and IT employees. Supports Basic vs Gross salary formulas, 30 vs 26-day per-day rates, leave encashment offset, CBIC 18% GST rules, and auto-drafts HR early release emails.
 - [SIP & Step-Up Calculator](https://mailfix.vercel.app/sip-calculator): Mutual fund SIP and annual step-up compounding calculator for India. Computes total invested capital, estimated returns, inflation-adjusted value, and Budget 2024-25 revised Section 112A LTCG tax (₹1.25L exemption + 12.5% tax).
 - [NPS Pension & Corpus Calculator](https://mailfix.vercel.app/nps-calculator): Projects National Pension System Tier 1 retirement corpus, 60% tax-free lump sum withdrawal under Section 10(12A), lifetime monthly annuity pension, and annual Section 80CCD(1B) ₹50,000 extra tax saving.
 
-- [CTC to In-Hand Salary Calculator](https://mailfix.vercel.app/ctc-calculator): Calculates exact monthly take-home salary from annual CTC. Accounts for PF (12% of basic), professional tax, HRA, and income tax under New or Old regime. FY 2025-26 slabs. Shows itemised deduction breakdown.
-- [HRA Exemption Calculator](https://mailfix.vercel.app/hra-calculator): Computes tax-free HRA under Section 10(13A). Uses the minimum-of-three formula: actual HRA, 50%/40% of basic (metro/non-metro), rent paid minus 10% of basic. FY 2025-26.
-- [Old vs New Tax Regime Calculator (ITR)](https://mailfix.vercel.app/itr-calculator): Side-by-side tax comparison for FY 2025-26. New Regime: ₹12 lakh effectively tax-free after 87A rebate. Old Regime: supports 80C, HRA, 80D, home loan deductions. Recommends better regime.
+- [CTC to In-Hand Salary Calculator](https://mailfix.vercel.app/ctc-calculator): Calculates exact monthly take-home salary from annual CTC. Accounts for PF (12% of basic), professional tax, HRA, and income tax under New or Old regime. the tax year stated on the tool page slabs. Shows itemised deduction breakdown.
+- [HRA Exemption Calculator](https://mailfix.vercel.app/hra-calculator): Computes tax-free HRA under Section 10(13A). Uses the minimum-of-three formula: actual HRA, 50%/40% of basic (metro/non-metro), rent paid minus 10% of basic. the tax year stated on the relevant tool page.
+- [Old vs New Tax Regime Calculator (ITR)](https://mailfix.vercel.app/itr-calculator): Side-by-side tax comparison for the tax year stated on the relevant tool page. New Regime: ₹12 lakh effectively tax-free after 87A rebate. Old Regime: supports 80C, HRA, 80D, home loan deductions. Recommends better regime.
 - [City Salary Comparison](https://mailfix.vercel.app/city-compare): Compares purchasing power of salaries across Indian cities. Normalises for cost of living — rent, food, transport — across Tier-1 metros, Tier-2 cities, and smaller urban centres.
 - [Salary Increment Calculator](https://mailfix.vercel.app/increment-calculator): Calculates new CTC and in-hand salary after a percentage hike. Includes Government/Central Govt increment mode (3% of Basic Pay, 7th Pay Commission). Shows exact take-home increase after tax.
 - [Leave Encashment Calculator](https://mailfix.vercel.app/leave-encashment): Computes leave encashment payout and Section 10(10AA) tax exemption. Differentiates government employees (fully exempt) vs private sector (exempt up to ₹25 lakh limit). Per-day rate based on Basic + DA.
-- [Retirement Corpus & Pension Calculator](https://mailfix.vercel.app/retirement-calculator): Projects retirement corpus needed and monthly SIP required. Accounts for inflation (default 6%), expected return (equity/balanced/debt), and current age vs retirement age. Includes EPF/PPF, EPS-95, NPS, and 8th CPC pension guidance.
-- [Home Loan Tax Benefit & Reducing EMI Calculator](https://mailfix.vercel.app/emi-calculator): Calculates reducing balance vs flat rate EMI, processing fee APR (including 18% GST), year-by-year repayment amortization schedule, Section 24(b) & 80C tax savings for 1st/2nd homes, and Rent vs Buy wealth comparison.
+- [Retirement Corpus & SIP Calculator](https://mailfix.vercel.app/retirement-calculator): Projects retirement corpus needed and monthly SIP required. Accounts for inflation (default 6%), expected return (equity/balanced/debt), and current age vs retirement age. Includes EPF/PPF integration guidance.
 
 ## Utility Tools
 
-- [Date & Age Calculator](https://mailfix.vercel.app/date-calculator): Calculate exact date difference in years/months/days, add or subtract days from a date, or compute age from date of birth. Supports business-days-only mode and handles leap years.
+- [Date & Age Calculator](https://mailfix.vercel.app/date-calculator): Calculate exact date difference in years/months/days, add or subtract days from a date, or compute age from date of birth. Counts Monday–Friday working days (excluding weekends, not public holidays) and handles leap years.
 - [Health Calculator Suite](https://mailfix.vercel.app/health-calculator): BMI (Body Mass Index), BMR (Basal Metabolic Rate), TDEE (Total Daily Energy Expenditure), Ideal Weight (Devine formula), and Body Fat percentage. Metric and imperial units. Includes Asia-specific BMI threshold guidance.
 - [Vehicle Scrappage Calculator](https://mailfix.vercel.app/vehicle-scrappage): Estimates scrap value for vehicles eligible under India's Voluntary Vehicle Fleet Modernisation Programme (V-VMP). Covers petrol vehicles 15+ years and diesel vehicles 10+ years. Shows road tax rebate and registration fee waiver on new vehicle.
 - [QR Code Generator](https://mailfix.vercel.app/qr-generator): Generates static QR codes for URLs, UPI payments (GPay/PhonePe/Paytm/BHIM compatible), WiFi networks, vCard contacts, plain text, email, and SMS. Downloads as high-resolution PNG. No server upload.
-- [Photo Resizer](https://mailfix.vercel.app/photo-resizer): Client-side image resizer using HTML5 Canvas. Presets for Indian passport photo (35×45mm), government portal uploads (Aadhaar, PAN, UPSC/SSC). Supports JPG, PNG, WebP. Adjustable quality slider. Nothing uploaded to servers.
+- [Photo Resizer](https://mailfix.vercel.app/photo-resizer): Client-side image resizer using HTML5 Canvas. Includes editable generic square-photo, portrait-photo and landscape-signature starting presets plus custom pixel and KB controls. These are not official portal specifications; users must verify each current exam or authority notice. Supports JPG, PNG and WebP. Browser-based processing.
+- [What Is My IP & IP Geolocation Lookup](https://mailfix.vercel.app/ip-lookup): Browser-side public IPv4/IPv6 detector via IPify (`api.ipify.org`) and IP geolocation inspector via IPinfo (`ipinfo.io/{ip}/geo`) showing city, region, country, postal code, ASN, company/ISP, coordinates, timezone, and an embedded OpenStreetMap location preview.
 - [JSON Tools](https://mailfix.vercel.app/json-tools): Format (pretty-print), minify, validate with error line numbers, convert JSON to CSV and YAML. Tree viewer for nested objects. All processing in-browser — no data leaves the device.
 
-## Document Generators
+## Document Generators & PDF Utilities
+
+- [PDF to Images Converter](https://mailfix.vercel.app/pdf-to-image): Render PDF pages as JPG or PNG images and download them together in a ZIP file. Processing runs in the browser.
+- [Images to PDF Converter](https://mailfix.vercel.app/image-to-pdf): Combine one or more JPG, PNG or WebP images into a PDF, reorder pages and choose page size, orientation and margins. Processing runs in the browser.
 
 - [Form 12BB Generator](https://mailfix.vercel.app/form-12bb): Free official Form 12BB investment declaration under Rule 26C for employer payroll TDS. Includes HRA landlord PAN verification, Section 24b home loan interest, and Chapter VI-A deductions (80C, 80D, 80CCD 1B). Instant printable A4 format and copyable text for HRMS portals.
 
 - [GST Invoice Generator](https://mailfix.vercel.app/gst-invoice): Generates valid GST tax invoices with GSTIN, HSN codes, CGST/SGST (intrastate) and IGST (interstate) breakdown. Print or download as PDF. Covers all GST rates (5%, 12%, 18%, 28%).
-- [Rent Receipt Generator](https://mailfix.vercel.app/rent-receipt): Printable rent receipts in the format accepted by Indian employers for HRA claims. Includes revenue stamp guidance for cash payments above ₹5,000. Supports bank transfer, UPI, cheque payment modes.
+- [Rent Receipt Generator](https://mailfix.vercel.app/rent-receipt): Printable rent receipts in the format accepted by Indian employers for HRA claims. Includes revenue stamp guidance for cash payments above ₹5,000. Supports bank transfer, UPI, cheque payment modes.\n- [PDF to Images Converter](https://mailfix.vercel.app/pdf-to-image): Renders PDF pages as JPG or PNG images and downloads the converted pages together in a ZIP file. Conversion runs in the browser.\n- [Images to PDF Converter](https://mailfix.vercel.app/image-to-pdf): Combines one or multiple JPG, PNG or WebP images into a single PDF. Reorder images, choose A4 or Letter page size, orientation and margins. Processing runs in the browser.
 
 ## Other Pages
 
-- [Privacy Policy](https://mailfix.vercel.app/privacy): No user accounts. Text entered in AI tools is sent to the NVIDIA NIM LLM API for processing and is not stored by MailFix. Analytics via Google Analytics only. Ad-supported via Google AdSense.
+- [Privacy Policy](https://mailfix.vercel.app/privacy): No user accounts. Text entered in AI tools is sent to the NVIDIA NIM LLM API for processing and is not stored by MailFix. Analytics technologies may be used as described in the Privacy Policy. Ad-supported via Google AdSense.
 
 ## About MailFix
+
+- [About, Methodology & Editorial Standards](https://mailfix.vercel.app/about): Explains the purpose of the tools, calculation assumptions, source preferences, privacy boundaries and correction process.
 
 - **Domain**: mailfix.vercel.app
 - **Audience**: Indian salaried professionals, small business owners, freelancers, government employees, students
 - **Language**: English (India), with Hinglish support in relevant tools
 - **Data privacy**: The AI tools (email fixer, job application, resignation letter, sarkari letter, WhatsApp Dhanda, paraphrase) send the text you enter to the NVIDIA NIM LLM API via a Vercel serverless function; MailFix does not store it. All other tools (calculators, document generators, utilities) run client-side in the browser. No user login required anywhere.
 - **Monetisation**: Google AdSense display ads. No paid tiers or subscriptions.
-- **Tax data freshness**: All financial calculators use FY 2025-26 (Assessment Year 2026-27) Indian income tax slabs and rules.
+- **Tax data freshness**: All financial calculators use the tax year stated on the relevant tool page (Assessment Year 2026-27) Indian income tax slabs and rules.
 - **Last updated**: August 2026
 
 ## Guides & Reference Pages
 
-- [Income Tax Slabs FY 2025-26 — New & Old Regime](https://mailfix.vercel.app/income-tax-slabs): Complete income tax slab tables for FY 2025-26 (AY 2026-27). New regime: 0% up to ₹4L, 5% up to ₹8L, 10% up to ₹12L, effectively ₹0 tax due to 87A rebate for income ≤₹12L. Old regime: 5%/20%/30% slabs with full deductions. Surcharge rates for income above ₹50L. 4% health and education cess. Side-by-side comparison table by income level.
+- [Income Tax Slabs the tax year stated on the relevant tool page — New & Old Regime](https://mailfix.vercel.app/income-tax-slabs): Complete income tax slab tables for the tax year stated on the relevant tool page (AY 2026-27). New regime: 0% up to ₹4L, 5% up to ₹8L, 10% up to ₹12L, effectively ₹0 tax due to 87A rebate for income ≤₹12L. Old regime: 5%/20%/30% slabs with full deductions. Surcharge rates for income above ₹50L. 4% health and education cess. Side-by-side comparison table by income level.
 - [How CTC is Calculated in India](https://mailfix.vercel.app/how-ctc-is-calculated): Explains every CTC component — basic salary (40-50% of CTC), HRA (40-50% of basic), special allowance, employer PF (12% of basic), gratuity (4.81% of basic), variable pay/bonus. Includes a real ₹10 LPA salary breakdown table showing CTC vs gross vs in-hand. Explains why CTC is always higher than take-home.
-- [New vs Old Tax Regime — FY 2025-26 Comparison](https://mailfix.vercel.app/new-vs-old-tax-regime): Detailed comparison with break-even analysis at ₹3.75 lakh deductions. Tax comparison tables for incomes from ₹8L to ₹30L. Lists all deductions available only in Old Regime (80C, HRA, 24b, 80D). Explains switching rules for salaried vs business income earners.
+- [New vs Old Tax Regime — tax-year-specific Comparison](https://mailfix.vercel.app/new-vs-old-tax-regime): Detailed comparison with break-even analysis at ₹3.75 lakh deductions. Tax comparison tables for incomes from ₹8L to ₹30L. Lists all deductions available only in Old Regime (80C, HRA, 24b, 80D). Explains switching rules for salaried vs business income earners.
 - [What is Form 16](https://mailfix.vercel.app/what-is-form-16): Complete guide to Form 16 for salaried employees. Explains Part A (TRACES-generated, quarter-wise TDS) vs Part B (employer-generated, salary and deduction breakdown). Step-by-step guide to using Form 16 to file ITR. What to do if employer hasn't issued Form 16. Difference between Form 16, 16A, and 16B.
-- [Professional Tax in India by State](https://mailfix.vercel.app/professional-tax-india): State-wise professional tax slab tables for Maharashtra (₹2,500/year), Karnataka (up to ₹2,400), West Bengal, Tamil Nadu, Andhra Pradesh, Telangana, Gujarat, Kerala, Madhya Pradesh (Vritti Kar Act), and Odisha. Lists states with zero professional tax (Delhi, UP, Rajasthan, Haryana, Bihar, etc.). Notes Maharashtra women exemption up to ₹25,000/month.
+- [Professional Tax in India by State](https://mailfix.vercel.app/professional-tax-india): State-wise professional tax slab tables for Maharashtra (₹2,500/year), Karnataka (up to ₹2,400), West Bengal, Tamil Nadu, Andhra Pradesh, Telangana, Gujarat, Kerala. Lists states with zero professional tax (Delhi, UP, Rajasthan, Haryana, MP, Bihar, etc.). Notes Maharashtra women exemption up to ₹25,000/month.
 - [Salary & Payslip Terms Glossary](https://mailfix.vercel.app/salary-glossary): Plain-language definitions of 30+ salary and tax terms: CTC, Gross Salary, In-Hand, TDS, EPF, EPS, ESOP, FBP, Form 16, Form 26AS, Gratuity, HRA, ITR, LTA, NPS, Professional Tax, Standard Deduction, Surcharge, TAN, UAN, Variable Pay. Cross-linked to relevant calculators and guides.
-- [What is TDS (Tax Deducted at Source)](https://mailfix.vercel.app/what-is-tds): Explains TDS for salaried employees and freelancers. TDS rates table for FY 2025-26 covering salary (192), FD interest (194A), professional fees (194J), rent (194IB), property purchase (194IA). How to check TDS via Form 26AS and AIS. Step-by-step TDS refund claim process. Form 15G/15H explained. Lower/Nil TDS certificate (Section 197) for freelancers.
-- [EPF Withdrawal & Form 13 Transfer Guide India](https://mailfix.vercel.app/epf-withdrawal-guide): Complete EPF withdrawal and Form 13 online PF transfer rules ("One Member - One EPF Account", 7–20 working day processing), employer PF admin charges (12% + 0.50% A/c 2 + 0.50% EDLI), full withdrawal (retirement/2-month unemployment), partial advance (housing after 5yrs, medical anytime, education/marriage after 7yrs), and TDS rules (10% before 5 years, exempt after 5 years, 20% without PAN).
+- [What is TDS (Tax Deducted at Source)](https://mailfix.vercel.app/what-is-tds): Explains TDS for salaried employees and freelancers. TDS rates table for the tax year stated on the relevant tool page covering salary (192), FD interest (194A), professional fees (194J), rent (194IB), property purchase (194IA). How to check TDS via Form 26AS and AIS. Step-by-step TDS refund claim process. Form 15G/15H explained. Lower/Nil TDS certificate (Section 197) for freelancers.
+- [EPF Withdrawal Guide India](https://mailfix.vercel.app/epf-withdrawal-guide): Complete EPF withdrawal rules — full withdrawal (retirement/2-month unemployment), partial advance (housing after 5yrs, medical anytime, education/marriage after 7yrs). Online withdrawal process via EPFO member portal. TDS rules: 10% TDS before 5 years, exempt after 5 years, 20% without PAN. EPS pension withdrawal (Form 10C) vs monthly pension. UAN activation and EPF transfer on job change.
 - [Gratuity Rules India](https://mailfix.vercel.app/gratuity-rules-india): Payment of Gratuity Act 1972 explained. Eligibility: 5 years continuous service (4 years + 240 days court exception). Formula: (Basic+DA) × 15 × Years ÷ 26 with real examples. Maximum ₹20 lakh. Tax exemption under Section 10(10): fully exempt for government employees, ₹20L exempt for private sector. Forfeiture conditions. Employer obligation to pay within 30 days.
+
+
+## 8th Central Pay Commission Tools and Guides
+- [8th CPC Resource Hub](https://mailfix.vercel.app/8th-pay-commission-tools): all scenario calculators and source-led guides.
+- [8th Pay Commission Salary Calculator](https://mailfix.vercel.app/8th-pay-commission-salary-calculator): Estimate scenario basic, gross and take-home pay from your own fitment, DA, HRA and deduction assumptions.
+- [8th Pay Commission Pay Matrix Calculator](https://mailfix.vercel.app/8th-pay-commission-pay-matrix-calculator): Model hypothetical revised basic pay from a current pay level, adjustable factor and rounding unit. This is not an official future matrix.
+- [8th Pay Commission Pension Calculator](https://mailfix.vercel.app/8th-pay-commission-pension-calculator): Estimate revised basic pension and family-pension illustration. Eligibility and final pension rules are not determined here.
+- [8th Pay Commission Arrears Calculator](https://mailfix.vercel.app/8th-pay-commission-arrears-calculator): Estimate possible arrears from old and scenario revised pay, DA assumptions and user-entered months. No arrears order is assumed.
+- [8th Pay Commission In-Hand Salary Calculator](https://mailfix.vercel.app/8th-pay-commission-in-hand-salary-calculator): Estimate gross and take-home pay with separate DA, HRA, transport, NPS and deduction assumptions.
+- [8th Pay Commission Fitment Factor Comparison](https://mailfix.vercel.app/8th-pay-commission-fitment-factor-comparison): Compare three editable fitment scenarios side by side. None of the sample factors is an official recommendation.
+- [8th Pay Commission DA Calculator](https://mailfix.vercel.app/8th-pay-commission-da-calculator): Compare current and hypothetical dearness allowance or relief. This tool does not forecast inflation or future government instalments.
+- [8th Pay Commission HRA Calculator](https://mailfix.vercel.app/8th-pay-commission-hra-calculator): Estimate HRA from your own basic-pay and percentage assumptions. City category and eligibility must be checked separately.
+- [8th Pay Commission Defence Salary Calculator](https://mailfix.vercel.app/8th-pay-commission-defence-salary-calculator): Model defence pay components separately. No rank-wise entitlement or future defence pay matrix is invented.
+- [8th Pay Commission Gratuity Calculator](https://mailfix.vercel.app/8th-pay-commission-gratuity-calculator): Estimate gratuity under the Payment of Gratuity Act formula for eligible employees. Separate government service rules may apply.
+- [8th Pay Commission Minimum Salary Calculator](https://mailfix.vercel.app/8th-pay-commission-minimum-salary-calculator): Compare a scenario minimum basic-pay amount with a target you enter. No future minimum pay is represented as notified.
+- [8th Pay Commission Increment Calculator](https://mailfix.vercel.app/8th-pay-commission-increment-calculator): Project basic pay over multiple years with an adjustable increment rate and rounding unit. Not official pay-matrix progression.
+- [8th Pay Commission Latest Updates: Official Status and Timeline](https://mailfix.vercel.app/8th-pay-commission-latest-updates): A source-led status guide separating official notifications from estimates and speculation.
+- [8th Pay Commission Fitment Factor Explained: Formula and Impact](https://mailfix.vercel.app/8th-pay-commission-fitment-factor-explained): Understand the fitment factor and why viral multiplier claims are not official decisions.
+- [7th vs 8th Pay Commission: Pay Matrix, Salary and Pension](https://mailfix.vercel.app/7th-vs-8th-pay-commission-comparison): Compare the existing 7th CPC framework with the areas the 8th CPC is reviewing, without inventing a future matrix.
+- [8th Pay Commission Pay Matrix: Levels, Cells and Fitment](https://mailfix.vercel.app/8th-pay-commission-pay-matrix-guide): A practical guide to pay levels, matrix cells, rounding and employee records to verify.
+- [8th Pay Commission Pension Revision: Basic Pension, DR and Family Pension](https://mailfix.vercel.app/8th-pay-commission-pension-revision-guide): Understand pension issues in the review, including basic pension, dearness relief and family pension.
+- [8th Pay Commission Arrears: Effective Date, Calculation and Tax](https://mailfix.vercel.app/8th-pay-commission-arrears-guide): Understand the difference between an expected effective date, implementation order and actual arrears payment.
+- [8th Pay Commission Allowances: HRA, TA, DA and Other Components](https://mailfix.vercel.app/8th-pay-commission-allowances-guide): Understand allowance categories under review and model them without assuming future rates.
+- [8th Pay Commission for Defence Personnel: Pay, MSP and Pension](https://mailfix.vercel.app/8th-pay-commission-defence-personnel-guide): A careful guide to defence personnel coverage and inputs needed for individual pay scenarios.
+- [8th Pay Commission Minimum Pay: What Is Known and How to Estimate](https://mailfix.vercel.app/8th-pay-commission-minimum-pay-guide): Separate minimum-pay demands and projections from confirmed government decisions.
+- [8th Pay Commission DA and DR: Difference, Merger Questions and Calculation](https://mailfix.vercel.app/8th-pay-commission-da-dr-guide): Learn the difference between dearness allowance and dearness relief, and why future treatment must follow orders.
+
+All 8th CPC calculations are scenario estimates. Do not treat future factors, pay-matrix cells, allowance rates, minimum pay, pension formulas or arrears periods as official unless confirmed by government notification or order.
+
+## Client-Side PDF & Image Utilities
+- [Merge PDF Online](https://mailfix.vercel.app/merge-pdf): Combine and reorder multiple PDF documents 100% locally in your browser.
+- [Split PDF & Extract Pages](https://mailfix.vercel.app/split-pdf): Extract PDF page ranges or split every page into a ZIP locally.
+- [Compress PDF Online](https://mailfix.vercel.app/compress-pdf): Shrink PDF file size for government portals and email 100% locally.
+- [Image Compressor & Converter](https://mailfix.vercel.app/image-compressor): Batch compress JPG, PNG, WebP images and convert formats locally.
+- [AI Background Remover](https://mailfix.vercel.app/remove-background): Remove backgrounds locally in your browser and export transparent PNG or solid color backdrops.
+- [Image to Prompt Generator](https://mailfix.vercel.app/image-to-prompt): Turn reference images into editable Midjourney/Flux prompts via local palette analysis or consented AI Vision.
+- [JPG, PNG & WebP Image Converter](https://mailfix.vercel.app/image-converter): Batch convert between JPG, PNG, and WebP locally.
+- [Social & Custom Image Resizer](https://mailfix.vercel.app/image-resizer): Resize images to exact pixel dimensions or social media presets locally.
+
+## Interactive Loan & Client-Side Video Tools (Deep-Link & AI Agent Ready)
+- [Loan Prepayment & Prepay vs SIP Calculator](https://mailfix.vercel.app/loan-prepayment-calculator): 100% browser-side interactive loan prepayment simulator supporting ₹ INR (Lakhs/Crores) and $ USD. Sliders for extra monthly payment, annual step-up %, yearly lumpsum, and 13th EMI rule with real-time HTML5 Canvas balance curve, Equal-Cashflow Prepay-vs-SIP wealth comparison, and CSV export. Supports pre-filled URL parameters: `?c=INR|USD&p=<principal>&r=<ratePct>&y=<years>&e=<extraMonthly>&s=<stepUpPct>&l=<annualLumpsum>&extraEmi=0|1&sip=<sipPct>`. Verified benchmark (₹50,00,000 @ 8.5%, 20 yrs): +₹10,000/mo saves ₹21,78,721 and 7 yrs 1 mo.
+- [Video to GIF Converter with Size Limit](https://mailfix.vercel.app/video-to-gif): 100% client-side MP4, WebM, and MOV to animated GIF converter with clip start/end sliders and automatic 2-pass width/FPS optimization under 2MB, 5MB, 8MB (Discord), or 16MB file-size caps. Supports deep-linking size cap via `?cap=2|5|8|16|0`. Zero uploads, zero watermarks.
+- [Browser Video Trimmer & Size Limiter](https://mailfix.vercel.app/video-trimmer): 100% client-side MP4/WebM/MOV video cutter preserving original audio via Canvas + MediaRecorder, with target bitrate compression for WhatsApp (16MB), Discord (10MB), and Email (5MB). Supports deep-linking via `?cap=16|10|5|0`. Zero server uploads.
+
+
+## AI Search Quick Facts & Canonical Answers (Updated Dec 2026)
+
+- **India Income Tax Slabs FY 2026-27 (New Regime, Salaried Standard Deduction)**: Under the Income-tax Act, 2025 (effective Tax Year 2026-27, aligned with `incometax.gov.in` rates), New Regime slabs are Nil up to ₹4L, 5% (₹4L–₹8L), 10% (₹8L–₹12L), 15% (₹12L–₹16L), 20% (₹16L–₹20L), 25% (₹20L–₹24L), and 30% above ₹24L. Salaried taxpayers receive a flat **₹75,000 standard deduction** (Old Regime: ₹50,000), making gross salary up to **₹12.75 lakh** tax-free after Section 156/87A rebate. Source: https://mailfix.vercel.app/income-tax-slabs
+- **How Many Years of Form 16 Is Required for a Home Loan**: Indian lenders (SBI, HDFC, ICICI, Axis) typically require **2 to 3 consecutive years of Form 16** (Part A & Part B), alongside 2–3 years of ITR acknowledgments and 3–6 months of salary slips and bank statements. Source: https://mailfix.vercel.app/what-is-form-16
+- **EPFO Form 13 & "One Member - One EPF Account" Alerts**:
+  - *"Please take the necessary action as not all service have been transferred to the primary member ID"* / *"Action: Use One Member - One EPF Account on the EPFO portal today!"*: Your UAN holds unmerged previous employer Member IDs. Go to Unified Member Portal → *Online Services → One Member – One EPF Account (Transfer Request)*, select Present Employer for attestation, verify via Aadhaar OTP, and submit **Form 13**.
+  - **Timeline**: Online Form 13 PF transfers settle in **7 to 20 working days** once employer DSC approval and KYC/Date of Exit checks pass. Source: https://mailfix.vercel.app/pf-transfer-guide
+- **8th Pay Commission Fitment Factor & Minimum Factor**: No official fitment factor is notified yet; the 8th CPC Terms of Reference and final report will set the multiplier. Conservative analyst projections model a **1.92×** minimum baseline up to **2.57×–2.86×** (compared with the 7th CPC official **2.57×**). Source: https://mailfix.vercel.app/8th-pay-commission-fitment-factor-explained
+- **Scrap Value of a Car in India**: Direct cash scrap payout at an authorised RVSF averages **₹20,000–₹65,000+** (**4%–6% of original ex-showroom price** or **₹22–₹35/kg** by kerb weight), plus a Certificate of Deposit unlocking 100% registration waiver, 15%–25% state road tax rebate, and ~4%–5% OEM discount. Source: https://mailfix.vercel.app/vehicle-scrappage
+
+
+
+## Additional Financial, Tax & Business Calculators & Guides
+- [EPF Calculator India 2026](https://mailfix.vercel.app/pf-calculator): Calculate monthly employee EPF, employer PF/EPS split, and EDLI using India's ₹25,000 statutory wage ceiling.
+- [Gratuity Calculator India 2026](https://mailfix.vercel.app/gratuity-calculator): Calculate gratuity payout using the 15/26 formula, 4.81% CTC component, and ₹20L/₹25L tax-exempt limits.
+- [Home Loan Tax Benefit Calculator India](https://mailfix.vercel.app/home-loan-tax-benefit-calculator): Compare Section 24(b) interest and Section 80C principal deductions for 1st, 2nd, and joint home loans.
+- [EMI Calculator India (Reducing Balance)](https://mailfix.vercel.app/emi-calculator): Compute monthly EMI, amortization, processing fees + GST, and prepayment savings for home, car, and personal loans.
+- [Rent vs Buy House Calculator India](https://mailfix.vercel.app/rent-vs-buy-calculator): Model home loan EMI, rent escalation, property appreciation, and SIP opportunity cost to compare renting vs buying.
+- [GST Tax Invoice Rules Guide India](https://mailfix.vercel.app/gst-invoice-guide): Rule 46 mandatory GST bill fields, HSN/SAC codes, CGST/SGST/IGST rules, Sec 17(5) free samples, and e-invoice limits.
+- [New Labour Codes India 2026 Salary & PF Guide](https://mailfix.vercel.app/new-labour-code-salary-guide): Clear breakdown of the 50% wage rule, ₹25,000 EPF ceiling, gratuity, leave encashment, and 2-day resignation wage timelines.
+- [Minimum Wages in India Guide](https://mailfix.vercel.app/minimum-wages-india): How to find applicable central vs state minimum wages, skill tiers, zones, VDA updates, and effective dates.
+- [HR Email Generator India](https://mailfix.vercel.app/hr-email-generator): Write polite HR emails for delayed salary, F&F settlement follow-ups, leave requests, appraisal hikes, and PF transfer.
+- [CGPA to Percentage Calculator India (CBSE, VTU, DU)](https://mailfix.vercel.app/cgpa-to-percentage): Convert CGPA to percentage (CBSE ×9.5, VTU/AICTE, GTU, Anna University, SPPU, DU & 4.0 GPA), reverse Percentage to CGPA, and multi-semester weighted SGPA to CGPA calculator.
+- [Exam Photo & Signature Size Guide India](https://mailfix.vercel.app/exam-photo-signature-guide): Compare UPSC, SSC, and competitive exam photo/signature pixel dimensions, KB limits, and upload requirements.
+- [Canada CRS Score Calculator (Express Entry)](https://mailfix.vercel.app/crs-calculator): Estimate Comprehensive Ranking System (CRS) points for Canada Express Entry using age, education, IELTS/CELPIP, and work experience.
+- [Pregnancy EDD & Due Date Calculator](https://mailfix.vercel.app/edd-calculator): Estimate pregnancy due date (EDD), gestational age in weeks, and trimester milestones from LMP and cycle length.
+- [MailFix Complete Tools Directory (HTML Sitemap)](https://mailfix.vercel.app/sitemap): Full categorized index of all browser-side calculators, AI writing tools, PDF/image utilities, and guides.
+
+## Publisher, Author & Editorial Accountability (E-E-A-T)
+
+- **Founder & Maintainer**: Renjit Kumar (Software Engineer) — https://mailfix.vercel.app/about#author
+- **Editorial Methodology**: Calculators and reference guides cite primary Indian statutory sources (incometax.gov.in, epfindia.gov.in, gst.gov.in, 8cpc.gov.in, morth.nic.in, rbi.org.in) and separate official notifications from illustrative user-input scenarios. Policy: https://mailfix.vercel.app/about#methodology
+
+- [Free Keyword Planner & Autocomplete Miner](https://mailfix.vercel.app/keyword-planner): Live Google Search (client=chrome suggestrelevance), YouTube, Shopping, and DuckDuckGo keyword research tool with A-Z expansion and CSV export.

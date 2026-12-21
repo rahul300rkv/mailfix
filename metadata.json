@@ -1,7 +1,0 @@
-{
-  "name": "MailFix AI Email Writer & Salary Calculators India",
-  "description": "Free AI tools for Indian professionals — Hinglish email writer, CTC salary calculator, HRA, income tax, WhatsApp messages, sarkari letters, resignation kit.",
-  "capabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
