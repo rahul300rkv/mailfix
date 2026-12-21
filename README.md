@@ -1,4 +1,4 @@
-# MailFix — Free AI Email Writer & Salary Calculators for India 🇮🇳 
+# MailFix — Free AI Email Writer & Salary Calculators for India 🇮🇳
 
 [![Live Demo](https://img.shields.io/badge/Live%20Website-mailfix.vercel.app-22c55e?style=for-the-badge&logo=vercel&logoColor=white)](https://mailfix.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -11,7 +11,7 @@
 
 ---
 
-## 🚀 Overview 
+## 🚀 Overview
 
 **MailFix** is a zero-signup, 100% free web platform engineered specifically for **Indian salaried employees, job switchers, freelancers, and small business owners**. It combines AI-powered workplace communication utilities (converting Hinglish drafts to corporate emails and WhatsApp messages) with high-precision Indian financial calculators calibrated for **Union Budget 2025–26 tax slabs**.
 

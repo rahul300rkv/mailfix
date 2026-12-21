@@ -1,27 +1,76 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MQCT27KW');</script>
-<!-- End Google Tag Manager -->
 <meta charset="UTF-8"/><meta name="theme-color" content="#6E1E33"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Date &amp; Age Calculator: Days &amp; Working Days | MailFix</title>
 <link rel="canonical" href="https://mailfix.vercel.app/date-calculator"/>
-  <link rel="alternate" hreflang="en-IN" href="https://mailfix.vercel.app/date-calculator"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","SoftwareApplication"],"name":"Date Difference & Age Calculator","description":"Calculates exact date difference in years, months, and days; computes age from date of birth; adds or subtracts days from any date. Supports working-days-only mode and handles leap years accurately.","url":"https://mailfix.vercel.app/date-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any — runs in web browser","browserRequirements":"Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.","featureList":["Date difference calculator","Age from date of birth","Add/subtract days from date","Business days mode","Leap year support"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR","availability":"https://schema.org/InStock"},"publisher":{"@type":"Organization","@id":"https://mailfix.vercel.app/#organization","name":"MailFix","url":"https://mailfix.vercel.app/","logo":{"@type":"ImageObject","url":"https://mailfix.vercel.app/og-image.png"},"founder":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author"}},"inLanguage":["en-IN","hi"],"isAccessibleForFree":true,"isFamilyFriendly":true,"countryOfOrigin":"IN","audience":{"@type":"Audience","audienceType":"Indian salaried professionals, small business owners, freelancers","geographicArea":{"@type":"Country","name":"India"}},"author":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author","jobTitle":"Founder & Software Engineer"}}</script>
-<meta name="description" content="Calculate exact age, date difference, calendar days and working days between dates, or add and subtract days. Free online date calculator."/>
-<meta name="author" content="Renjit Kumar, MailFix"/><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "WebApplication",
+    "SoftwareApplication"
+  ],
+  "name": "Date Difference & Age Calculator",
+  "description": "Calculates exact date difference in years, months, and days; computes age from date of birth; adds or subtracts days from any date. Supports business-days-only mode and handles leap years accurately.",
+  "url": "https://mailfix.vercel.app/date-calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any — runs in web browser",
+  "browserRequirements": "Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.",
+  "featureList": [
+    "Date difference calculator",
+    "Age from date of birth",
+    "Add/subtract days from date",
+    "Business days mode",
+    "Leap year support"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MailFix",
+    "url": "https://mailfix.vercel.app/"
+  },
+  "inLanguage": [
+    "en-IN",
+    "hi"
+  ],
+  "isAccessibleForFree": true,
+  "isFamilyFriendly": true,
+  "countryOfOrigin": "IN",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Indian salaried professionals, small business owners, freelancers",
+    "geographicArea": {
+      "@type": "Country",
+      "name": "India"
+    }
+  }
+}
+</script>
+<meta name="description" content="Calculate exact age, date difference in days/months/years, and add or subtract days from any date. Free, instant. No signup."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
 <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
 <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
 
 <!-- Regional Geo-Targeting (India) -->
+<meta name="geo.region" content="IN"/>
+<meta name="geo.placename" content="India"/>
+<meta name="geo.position" content="20.593684;78.96288"/>
+<meta name="ICBM" content="20.593684, 78.96288"/>
 
 <!-- Search Engine Verification -->
 <meta name="google-site-verification" content="google3dfa12bb82b9d6b2"/>
 <meta name="msvalidate.01" content="D29A28C9D6AD37573C4F07224CFDA0D2"/>
 
 <!-- Regional Language Alternates -->
+<link rel="alternate" hreflang="en-IN" href="https://mailfix.vercel.app/date-calculator"/>
+<link rel="alternate" hreflang="x-default" href="https://mailfix.vercel.app/date-calculator"/>
 <link rel="alternate" type="text/plain" href="https://mailfix.vercel.app/llms.txt" title="LLMs.txt — MailFix AI index"/>
 
 <meta property="og:type" content="website"/>
@@ -34,9 +83,103 @@
 <meta name="twitter:title" content="Date & Age Calculator: Days & Working Days | MailFix"/>
 <meta name="twitter:description" content="Calculate exact age from date of birth, date difference in years/months/days, or add/subtract days from any date. Free instant calculator."/>
 <meta name="twitter:image" content="https://mailfix.vercel.app/og-image.png"/>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mailfix.vercel.app/"},{"@type":"ListItem","position":2,"name":"All Tools","item":"https://mailfix.vercel.app/sitemap"},{"@type":"ListItem","position":3,"name":"Date Calculator","item":"https://mailfix.vercel.app/date-calculator"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the number of days between two dates?","acceptedAnswer":{"@type":"Answer","text":"Select the 'Date Difference' option, then enter your start date and end date. The calculator shows the exact gap in years, months, days, and also the total number of calendar days. You can also select working days only to count Monday through Friday. Public holidays are not excluded."}},{"@type":"Question","name":"Can I calculate my exact age in years, months, and days?","acceptedAnswer":{"@type":"Answer","text":"Yes. Select the 'Age Calculator' tab, enter your date of birth, and the tool shows your age as of today in years, months, and days — along with your next birthday countdown."}},{"@type":"Question","name":"How do I find a date 90 days from today?","acceptedAnswer":{"@type":"Answer","text":"Use the 'Add Days to Date' option. Enter today's date (or any start date) and add 90 days — the tool will show the exact future date. This is useful for calculating notice period end dates, contract deadlines, or visa validity."}},{"@type":"Question","name":"Does the calculator handle leap years correctly?","acceptedAnswer":{"@type":"Answer","text":"Yes. The calculator fully accounts for leap years in all calculations. February 29th dates are handled correctly, and year-long gaps across leap years are calculated accurately."}},{"@type":"Question","name":"How do I calculate working days between two dates?","acceptedAnswer":{"@type":"Answer","text":"Open Date Difference, enter the start date and end date, and select Count working days only. The result counts Monday through Friday between the dates. Saturdays and Sundays are excluded; public holidays are not automatically removed."}},{"@type":"Question","name":"Does the working days calculator include the start and end dates?","acceptedAnswer":{"@type":"Answer","text":"The calculator counts weekdays from the start date up to, but not including, the end date. If you need to count both boundary dates, add one day to the end date and check the result."}},{"@type":"Question","name":"Are Indian public and bank holidays excluded from working days?","acceptedAnswer":{"@type":"Answer","text":"No. The working days result excludes Saturdays and Sundays only. National, state, bank and company holidays are not included because holiday calendars differ by location and employer."}},{"@type":"Question","name":"Can I calculate working days for a notice period or delivery deadline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the relevant start and end dates to estimate weekdays for a notice period, service-level agreement, project schedule or delivery window. Check your contract or organisation's holiday policy separately."}}]}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Date Difference and Age Calculator",
+  "description": "Free online date calculator. Calculate exact age from date of birth, date difference between two dates in years/months/days, add or subtract days from any date. Handles leap years and business-days-only mode. Useful for notice period end dates, visa validity, and contract deadlines.",
+  "url": "https://mailfix.vercel.app/date-calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web Browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MailFix",
+    "url": "https://mailfix.vercel.app/"
+  },
+  "inLanguage": "en-IN",
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mailfix.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Utilities",
+      "item": "https://mailfix.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Date Calculator",
+      "item": "https://mailfix.vercel.app/date-calculator"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I calculate the number of days between two dates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select the 'Date Difference' option, then enter your start date and end date. The calculator shows the exact gap in years, months, days, and also the total number of calendar days. Weekends and holidays are included unless you select business days only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate my exact age in years, months, and days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select the 'Age Calculator' tab, enter your date of birth, and the tool shows your age as of today in years, months, and days — along with your next birthday countdown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find a date 90 days from today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the 'Add Days to Date' option. Enter today's date (or any start date) and add 90 days — the tool will show the exact future date. This is useful for calculating notice period end dates, contract deadlines, or visa validity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the calculator handle leap years correctly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The calculator fully accounts for leap years in all calculations. February 29th dates are handled correctly, and year-long gaps across leap years are calculated accurately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate business days excluding weekends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Toggle the 'Business Days Only' option and the calculator will exclude Saturdays and Sundays from the day count. Public holiday exclusion is not currently supported."
+      }
+    }
+  ]
+}
+</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3532554351654388" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
 
@@ -288,15 +431,6 @@ details.faq-item summary:hover{background:var(--green-xs)}
 details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 .faq-body{padding:14px 20px 18px;font-size:13px;font-weight:500;color:#525D52;line-height:1.7;border-top:2px solid var(--black)}
 
-
-/* Shared tool-page layout and sidebar */
-.page-layout{max-width:1240px;margin:0 auto;padding:0 24px 72px;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:28px;align-items:start}
-.page-layout .form-wrap{max-width:none;margin:0;padding:0}
-.business-days-toggle input{width:16px;height:16px;accent-color:var(--green-dk)}
-.tools-sidebar{position:sticky;top:82px;background:var(--card);border:2px solid var(--black);border-radius:15px;box-shadow:var(--shadow);padding:16px}.tools-sidebar h2{font-size:16px;margin-bottom:4px}.tools-sidebar .sidebar-intro{font-size:11px;color:var(--muted);margin-bottom:12px}.tools-sidebar details{border-top:1px solid var(--border);padding:10px 0}.tools-sidebar summary{font-size:12px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}.tools-sidebar summary::-webkit-details-marker{display:none}.tools-sidebar summary::after{content:"+";font-size:16px;line-height:1}.tools-sidebar details[open] summary::after{content:"−"}.tools-sidebar details a{display:block;padding:7px 8px;margin-top:5px;border-radius:7px;background:var(--green-xs);font-size:11px;font-weight:700;text-decoration:none}.tools-sidebar details a:hover{text-decoration:underline;background:#d8e3d2}.tools-sidebar .sidebar-note{font-size:10px;color:var(--muted);line-height:1.5;margin-top:12px}@media(max-width:1100px){.page-layout{grid-template-columns:1fr}.tools-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.tools-sidebar h2,.tools-sidebar .sidebar-intro,.tools-sidebar .sidebar-note{grid-column:1/-1}}
-@media(max-width:1100px){.page-layout{grid-template-columns:1fr}.tools-sidebar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.tools-sidebar h2,.tools-sidebar .sidebar-intro,.tools-sidebar .sidebar-note{grid-column:1/-1}}
-@media(max-width:768px){.page-layout{padding:0 16px 60px;gap:24px}.tools-sidebar{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.tools-sidebar{grid-template-columns:1fr}}
 </style>
 
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://mailfix.vercel.app/sitemap.xml"/>
@@ -306,123 +440,116 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
 :focus-visible{outline:3px solid #6E1E33;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
-<link rel="stylesheet" href="/mobile-menu.css"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Date & Age Calculator: Days & Working Days","url":"https://mailfix.vercel.app/date-calculator","inLanguage":"en-IN","dateModified":"2026-12-14","speakable":{"@type":"SpeakableSpecification","cssSelector":[".geo-box",".geo-summary","h1",".faq",".section-faq"]},"author":{"@type":"Person","@id":"https://mailfix.vercel.app/about#author","name":"Renjit Kumar","url":"https://mailfix.vercel.app/about#author","jobTitle":"Founder & Software Engineer"},"publisher":{"@type":"Organization","@id":"https://mailfix.vercel.app/#organization","name":"MailFix","url":"https://mailfix.vercel.app/"}}</script>
-<style>html[data-theme="dark"] .mf-context-note{background:#221A1D!important;border-color:#46353B!important;color:#F4EFEF!important}html[data-theme="dark"] .mf-context-note a{color:#F28BA3!important}</style></head>
+</head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQCT27KW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <!-- ═══════════════ SHARED NAV SNIPPET ═══════════════ -->
 <nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="logo">
-      <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
-      <span class="logo-word">Mail<span class="logo-accent">Fix</span></span>
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      Mailflix
     </a>
     <div class="nav-links">
       <div class="nav-item">
-        <button class="nav-trigger" type="button">Email Tools <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <button class="nav-trigger">Calculators <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
         <div class="dropdown-panel">
-          <a href="/">Email Fixer (Hinglish &rarr; English)</a>
-          <a href="/hinglish-to-english-email-converter">Hinglish Email Converter Guide</a>
-          <a href="/hr-email-generator">HR Email Generator</a>
-          <a href="/leave-application-email-hinglish">Leave Application (Hinglish)</a>
-          <a href="/salary-hike-request-email-india">Salary Hike Request Email</a>
-          <a href="/job-application">Job Application Writer</a>
-          <a href="/resignation">Resignation Kit</a>
-          <a href="/resignation-email-with-notice-period-india">Resignation &amp; Notice Email</a>
+          <a href="/notice-period-calculator">Notice Period Buyout</a>
+          <a href="/sip-calculator">SIP &amp; Step-Up Calc</a>
+          <a href="/nps-calculator">NPS Pension Calc</a>
+          <a href="/ctc-calculator">CTC to In-Hand</a>
+          <a href="/city-compare">City Salary Compare</a>
+          <a href="/hra-calculator">HRA Exemption</a>
+          <a href="/itr-calculator">ITR / Tax</a>
+          <a href="/increment-calculator">Govt Increment</a>
+          <a href="/leave-encashment">Leave Encashment</a>
+          <a href="/retirement-calculator">Retirement</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger">Documents <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
+          <a href="/">Email Fixer</a>
+          <a href="/job-application">Job Application</a>
           <a href="/sarkari-letter">Sarkari Letter</a>
+          <a href="/resignation">Resignation Kit</a>
+          <a href="/form-12bb">Form 12BB Generator</a>
+          <a href="/rent-receipt">Rent Receipt</a>
+          <a href="/gst-invoice">GST Invoice</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger">Utilities <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
+        <div class="dropdown-panel">
           <a href="/whatsapp-dhanda">WhatsApp Dhanda</a>
           <a href="/paraphrase">Paraphrase Tool</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <button class="nav-trigger" type="button">Salary &amp; Tax <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
-        <div class="dropdown-panel">
-          <a href="/ctc-calculator">CTC to In-Hand Calculator</a>
-          <a href="/increment-calculator">Salary Increment Calculator</a>
-          <a href="/job-offer-comparison">Job Offer Comparison</a>
-          <a href="/salary-breakup-calculator">Salary Breakup Calculator</a>
-          <a href="/salary-slip-calculator">Salary Slip Generator</a>
-          <a href="/itr-calculator">ITR / Income Tax Calculator</a>
-          <a href="/hra-calculator">HRA Exemption Calculator</a>
-          <a href="/retirement-calculator">Retirement Corpus Calculator</a>
-          <a href="/pf-calculator">EPF Calculator</a>
-          <a href="/nps-calculator">NPS Calculator</a>
-          <a href="/sip-calculator">SIP &amp; Step-Up Calculator</a>
-          <a href="/emi-calculator">EMI Calculator</a>
-          <a href="/city-compare">City Salary Comparison</a>
-          <a href="/8th-pay-commission-tools">8th CPC Tools Hub</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <button class="nav-trigger" type="button">PDF &amp; Documents <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
-        <div class="dropdown-panel">
-          <a href="/gst-invoice">GST Invoice Format &amp; Maker</a>
-          <a href="/rent-receipt">Rent Receipt Generator</a>
-          <a href="/form-12bb">Form 12BB Generator</a>
-          <a href="/merge-pdf">Merge PDF</a>
-          <a href="/split-pdf">Split PDF</a>
-          <a href="/compress-pdf">Compress PDF</a>
-          <a href="/image-to-pdf">Images to PDF</a>
-          <a href="/pdf-to-image">PDF to Images</a>
-          <a href="/cgpa-to-percentage">CGPA to Percentage Calculator</a>
-          <a href="/qr-generator">QR &amp; UPI QR Generator</a>
-          <a href="/json-tools">JSON Formatter &amp; CSV</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <button class="nav-trigger" type="button">Image &amp; Video <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
-        <div class="dropdown-panel">
-          <a href="/photo-resizer">Exam Photo &amp; Signature Resizer</a>
-          <a href="/remove-background">Background Remover</a>
-          <a href="/image-compressor">Image Compressor</a>
-          <a href="/image-converter">Image Converter</a>
-          <a href="/image-resizer">Social &amp; Custom Image Resizer</a>
-          <a href="/image-to-prompt">Image to Prompt</a>
-          <a href="/video-trimmer">Video Trimmer</a>
-          <a href="/video-to-gif">Video to GIF</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <button class="nav-trigger" type="button">Guides <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></button>
-        <div class="dropdown-panel">
-          <a href="/8th-pay-commission-fitment-factor-explained">8th CPC Fitment Factor Guide</a>
-          <a href="/income-tax-slabs">Income Tax Slabs Tax Year 2026&ndash;27</a>
-          <a href="/new-vs-old-tax-regime">New vs Old Tax Regime</a>
-          <a href="/how-ctc-is-calculated">How CTC is Calculated</a>
-          <a href="/new-labour-code-salary-guide">New Labour Code Guide</a>
-          <a href="/gst-invoice-guide">GST Invoice Rules Guide</a>
-          <a href="/gratuity-rules-india">Gratuity Rules India</a>
-          <a href="/epf-withdrawal-guide">EPF Withdrawal Guide</a>
-          <a href="/pf-transfer-guide">PF Transfer Guide</a>
-          <a href="/exam-photo-signature-guide">Exam Photo &amp; Sign Guide</a>
-          <a href="/keyword-planner">Keyword Planner (Autocomplete)</a>
-          <a href="/sitemap">All Tools &amp; Guides</a>
-          <a href="/about">About &amp; Author</a>
+          <a href="/photo-resizer">Photo Resizer</a>
+          <a href="/qr-generator">QR Generator</a>
+          <a href="/json-tools">JSON Tools</a>
+          <a href="/date-calculator">Date & Age Calc</a>
+          <a href="/health-calculator">Health Calculators</a>
+          <a href="/vehicle-scrappage">Vehicle Scrappage</a>
         </div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;gap:10px">
+    <div style="display:flex;align-items:center;gap:12px">
       <a href="/#main-tool" class="nav-cta">Fix Email Free</a>
-      <button aria-controls="mobilePanel" aria-expanded="false" class="mobile-toggle mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" type="button">
-        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <button aria-controls="mobilePanel" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileMenuBtn">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
 </nav>
+<div class="mobile-panel" id="mobilePanel">
+  <div class="mobile-panel-head">
+    <a href="/" class="logo">Mailflix</a>
+    <button aria-label="Close menu" class="close-btn" id="closeMobileBtn">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="mobile-panel-body">
+    <a href="/#main-tool" class="mobile-cta">Fix Email Free →</a>
+    <p class="mobile-section-label">AI Tools</p>
+    <a href="/" class="mobile-link">📧 Email Fixer</a>
+    <a href="/job-application" class="mobile-link">🎓 Job Application</a>
+    <a href="/sarkari-letter" class="mobile-link">🏛️ Sarkari Letter</a>
+    <a href="/resignation" class="mobile-link">🚪 Resignation Kit</a>
+    <a href="/whatsapp-dhanda" class="mobile-link">📱 WhatsApp Dhanda</a>
+    <a href="/paraphrase" class="mobile-link">✍️ Paraphrase Tool</a>
+    <p class="mobile-section-label">Calculators</p>
+    <a href="/ctc-calculator" class="mobile-link">💰 CTC to In-Hand</a>
+    <a href="/city-compare" class="mobile-link">🏙️ City Compare</a>
+    <a href="/hra-calculator" class="mobile-link">🏠 HRA Exemption</a>
+    <a href="/itr-calculator" class="mobile-link">📊 ITR / Tax</a>
+    <a href="/increment-calculator" class="mobile-link">📈 Govt Increment</a>
+    <a href="/leave-encashment" class="mobile-link">🏖️ Leave Encashment</a>
+    <a href="/retirement-calculator" class="mobile-link">🎯 Retirement</a>
+    <p class="mobile-section-label">Utilities</p>
+    <a href="/photo-resizer" class="mobile-link">🖼️ Photo Resizer</a>
+    <a href="/qr-generator" class="mobile-link">📷 QR Generator</a>
+    <a href="/json-tools" class="mobile-link">🔧 JSON Tools</a>
+    <a href="/date-calculator" class="mobile-link">📅 Date & Age</a>
+    <a href="/health-calculator" class="mobile-link">💪 Health Calculators</a>
+    <a href="/vehicle-scrappage" class="mobile-link">🚗 Vehicle Scrappage</a>
+    <a href="/rent-receipt" class="mobile-link">📄 Rent Receipt</a>
+    <a href="/gst-invoice" class="mobile-link">🧾 GST Invoice</a>
+  </div>
+</div>
 <!-- ═══════════════ END NAV SNIPPET ═══════════════ -->
 
-<nav class="breadcrumb mf-breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">›</span><a href="/sitemap">All Tools</a><span class="breadcrumb-sep" aria-hidden="true">›</span><span aria-current="page">Date Calculator</span></div></nav>
+<div class="breadcrumb"><div class="breadcrumb-inner">
+  <a href="/">🏠 Home</a><span class="breadcrumb-sep">›</span>
+  <span>Utilities › Date & Age Calculator</span>
+</div></div>
 <main id="main-content">
-<div class="page-hero mf-hero">
-  <div class="mf-pill-badge">📅 Utility Tool</div>
+<div class="page-hero" style="padding-bottom:28px">
+  <div class="page-badge">📅 Utility Tool</div>
   <h1>Date & Age <span class="accent">Calculator</span></h1>
-  <p class="page-sub">Calculate exact age, compare two dates, count weekdays, or add and subtract days from any date — with leap-year-aware results.</p>
+  <p class="page-sub">Calculate exact age, find date differences, or add/subtract days from any date. Includes zodiac, weekday count and next birthday.</p>
 </div>
-<div class="page-layout"><div class="primary-column"><div class="form-wrap">
+<div class="form-wrap">
 
 <div class="form-card">
   <div class="form-card-header"><span class="form-card-title">📅 Date & Age Calculator</span></div>
@@ -447,8 +574,6 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
         <div class="form-group"><label for="diffStart">Start Date</label><input type="date" id="diffStart" onchange="calcDiff()"/></div>
         <div class="form-group"><label for="diffEnd">End Date</label><input type="date" id="diffEnd" onchange="calcDiff()"/></div>
       </div>
-      <label class="business-days-toggle" style="display:flex;align-items:center;gap:9px;margin-top:16px;font-size:13px;font-weight:700"><input type="checkbox" id="businessDaysOnly" onchange="calcDiff()"/> Count working days only (Monday–Friday)</label>
-      <p style="font-size:11px;color:var(--muted);margin-top:5px">Public holidays are not excluded.</p>
     </div>
 
     <!-- Add/Subtract -->
@@ -466,124 +591,106 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
     </div>
   </div>
 </div>
-</div><aside class="tools-sidebar" aria-label="Other MailFix tools"><h2>Explore MailFix tools</h2><p class="sidebar-intro">Quick access to related workplace tools and calculators.</p><details><summary>AI writing tools</summary><a href="/">Email Fixer</a><a href="/job-application">Job Application Email</a><a href="/resignation">Resignation Kit</a><a href="/sarkari-letter">Sarkari Letter</a><a href="/whatsapp-dhanda">WhatsApp Dhanda</a><a href="/hr-email-generator">HR Email Generator</a></details><details open><summary>Salary &amp; payroll</summary><a href="/ctc-calculator">CTC to In-Hand Calculator</a><a href="/salary-breakup-calculator">Salary Breakup Calculator</a><a href="/salary-slip-calculator">Salary Slip Calculator</a><a href="/new-labour-code-salary-guide">New Labour Code Salary Guide</a></details><details><summary>Exit &amp; benefits</summary><a href="/full-and-final-settlement">Full &amp; Final Settlement Calculator</a><a href="/notice-period-calculator">Notice Period Buyout</a><a href="/leave-encashment">Leave Encashment Calculator</a><a href="/gratuity-rules-india">Gratuity Rules and Eligibility</a></details><details><summary>Provident fund &amp; tax</summary><a href="/pf-calculator">EPF Calculator</a><a href="/pf-transfer-guide">PF Transfer Guide</a><a href="/epf-withdrawal-guide">EPF Withdrawal Guide</a><a href="/itr-calculator">Income Tax Calculator</a></details><details open><summary>Everyday tools</summary><a href="/gst-invoice">GST Invoice Generator</a><a href="/photo-resizer">Photo Resizer</a><a href="/qr-generator">QR Generator</a><a href="/date-calculator" aria-current="page">Date &amp; Age Calculator</a><a href="/emi-calculator">EMI Calculator</a><a href="/rent-vs-buy-calculator">Rent vs Buy Calculator</a><a href="/crs-calculator">Canada CRS Calculator</a><a href="/edd-calculator">EDD Calculator</a></details><p class="sidebar-note">Figures are estimates. Review generated content and verify applicable rules before making financial, employment or compliance decisions.</p></aside></div>
+</div>
 
 <div class="section-how"><div class="section-how-inner">
   <h2>How the Date & Age Calculator Works</h2><p class="how-sub">Calculate date differences, your exact age, and deadline dates instantly.</p>
-  <div class="how-steps"><div class="how-step"><div class="how-step-num">1</div><h3>Choose Calculation Type</h3><p>Select what you want — date difference between two dates, add/subtract days to a date, or calculate age from a birth date.</p></div><div class="how-step"><div class="how-step-num">2</div><h3>Enter Your Dates</h3><p>Pick dates from the calendar or type them in. The tool accepts any date from the past or future.</p></div><div class="how-step"><div class="how-step-num">3</div><h3>Get Instant Results</h3><p>See the exact calendar-day difference, weekday and weekend counts, or your precise age in years, months and days.</p></div></div>
+  <div class="how-steps"><div class="how-step"><div class="how-step-num">1</div><h3>Choose Calculation Type</h3><p>Select what you want — date difference between two dates, add/subtract days to a date, or calculate age from a birth date.</p></div><div class="how-step"><div class="how-step-num">2</div><h3>Enter Your Dates</h3><p>Pick dates from the calendar or type them in. The tool accepts any date from the past or future.</p></div><div class="how-step"><div class="how-step-num">3</div><h3>Get Instant Results</h3><p>See the exact number of years, months, days, hours and minutes between dates — or your precise age to the day.</p></div></div>
 </div></div>
 <div class="section-faq"><div class="section-faq-inner">
-  <div class="geo-box"><strong>Quick Summary — Date &amp; Age Calculator: Days &amp; Working Days:</strong> Select the 'Date Difference' option, then enter your start date and end date. The calculator shows the exact gap in years, months, days, and also the total number of calendar days. You can also select working days only to count Monday through Friday. Public holidays are not excluded.</div>
-<h2>Frequently Asked Questions</h2>
-  <div class="faq-list"><details class="faq-item"><summary>How do I calculate the number of days between two dates?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Select the 'Date Difference' option, then enter your start date and end date. The calculator shows the exact gap in years, months, days, and also the total number of calendar days. You can also select working days only to count Monday through Friday. Public holidays are not excluded.</div></details><details class="faq-item"><summary>Can I calculate my exact age in years, months, and days?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. Select the 'Age Calculator' tab, enter your date of birth, and the tool shows your age as of today in years, months, and days — along with your next birthday countdown.</div></details><details class="faq-item"><summary>How do I find a date 90 days from today?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Use the 'Add Days to Date' option. Enter today's date (or any start date) and add 90 days — the tool will show the exact future date. This is useful for calculating notice period end dates, contract deadlines, or visa validity.</div></details><details class="faq-item"><summary>Does the calculator handle leap years correctly?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. The calculator fully accounts for leap years in all calculations. February 29th dates are handled correctly, and year-long gaps across leap years are calculated accurately.</div></details><details class="faq-item"><summary>How do I calculate working days between two dates?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Open Date Difference, enter the start date and end date, and select Count working days only. The result counts Monday through Friday between the dates. Saturdays and Sundays are excluded; public holidays are not automatically removed.</div></details>
-<details class="faq-item"><summary>Does the working days calculator include the start and end dates?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">The calculator counts weekdays from the start date up to, but not including, the end date. If you need to count both boundary dates, add one day to the end date and check the result.</div></details>
-<details class="faq-item"><summary>Are Indian public and bank holidays excluded from working days?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">No. The working days result excludes Saturdays and Sundays only. National, state, bank and company holidays are not included because holiday calendars differ by location and employer.</div></details>
-<details class="faq-item"><summary>Can I calculate working days for a notice period or delivery deadline?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. Enter the relevant start and end dates to estimate weekdays for a notice period, service-level agreement, project schedule or delivery window. Check your contract or organisation's holiday policy separately.</div></details></div>
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-list"><details class="faq-item"><summary>How do I calculate the number of days between two dates?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Select the 'Date Difference' option, then enter your start date and end date. The calculator shows the exact gap in years, months, days, and also the total number of calendar days. Weekends and holidays are included unless you select business days only.</div></details><details class="faq-item"><summary>Can I calculate my exact age in years, months, and days?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. Select the 'Age Calculator' tab, enter your date of birth, and the tool shows your age as of today in years, months, and days — along with your next birthday countdown.</div></details><details class="faq-item"><summary>How do I find a date 90 days from today?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Use the 'Add Days to Date' option. Enter today's date (or any start date) and add 90 days — the tool will show the exact future date. This is useful for calculating notice period end dates, contract deadlines, or visa validity.</div></details><details class="faq-item"><summary>Does the calculator handle leap years correctly?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. The calculator fully accounts for leap years in all calculations. February 29th dates are handled correctly, and year-long gaps across leap years are calculated accurately.</div></details><details class="faq-item"><summary>Can I calculate business days excluding weekends?<div class="faq-arrow"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 4l4 4 4-4"/></svg></div></summary><div class="faq-body">Yes. Toggle the 'Business Days Only' option and the calculator will exclude Saturdays and Sundays from the day count. Public holiday exclusion is not currently supported.</div></details></div>
 </div></div>
 </main>
-<p class="mf-context-note" style="max-width:960px;margin:12px auto 16px;padding:12px 16px;background:#F5F7F3;border:1.5px solid #C3CEC0;border-radius:10px;font-size:13.5px;color:#1E1317"><strong>Checking an old car or bike’s age?</strong> Vehicles over 15 years may qualify for Voluntary Vehicle Scrappage incentives — estimate your RVSF payout with our <a href="/vehicle-scrappage" style="font-weight:700;color:#6E1E33">Car Scrap Value Calculator India</a>.</p>
-<footer class="mf-footer">
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-logo">Mail<span>Fix</span></div>
-      <div class="footer-links">
-        <a href="/">Email Tool</a>
-        <a href="/gst-invoice">GST Invoice</a>
-        <a href="/merge-pdf">Merge PDF</a>
-        <a href="/compress-pdf">Compress PDF</a>
-        <a href="/remove-background">BG Remover</a>
-        <a href="/ctc-calculator">Salary Calc</a>
-        <a href="/emi-calculator">EMI Calc</a>
-        <a href="/8th-pay-commission-tools">8th CPC</a>
-        <a href="/about">About</a>
-        <a href="/sitemap">Sitemap</a>
-        <a href="/privacy">Privacy Policy</a>
-      </div>
-    </div>
-    <p class="footer-copy">© 2026 MailFix. Free 100% Browser-Side Tools for Indian Professionals &amp; Businesses. · Built &amp; maintained by <a href="/about#author">Renjit Kumar</a> · <a href="/about#methodology">Editorial Policy</a></p>
-  </div>
-</footer>
+<footer><div class="footer-inner"><div class="footer-top"><div class="footer-logo">MailFix</div><div class="footer-links"><a href="/">Email Tool</a><a href="/ctc-calculator">Salary Calc</a><a href="/income-tax-slabs">Tax Slabs</a><a href="/how-ctc-is-calculated">CTC Guide</a><a href="/new-vs-old-tax-regime">Tax Regime</a><a href="/salary-glossary">Glossary</a><a href="/city-compare">City Compare</a><a href="/whatsapp-dhanda">WA Dhanda</a><a href="/sarkari-letter">Sarkari Letter</a><a href="/sitemap">Sitemap</a> <a href="/privacy">Privacy Policy</a></div></div><div class="footer-copy">© 2026 MailFix. Free Tools for Indian Professionals.</div></div></footer>
 <script>
   let activeTab = 'age';
-  const DAY_MS = 86400000;
-  function parseLocalDate(value) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return null;
-    const parts=value.split('-').map(Number), y=parts[0], m=parts[1], d=parts[2];
-    const date=new Date(y,m-1,d);
-    return date.getFullYear()===y && date.getMonth()===m-1 && date.getDate()===d ? date : null;
-  }
-  function dateKey(date) { return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-'); }
-  function dayNumber(date) { return Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/DAY_MS); }
-  function dateFromDayNumber(number) { return new Date(number*DAY_MS); }
-  function formatDate(date) { return date.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}); }
-  const today=dateKey(new Date());
-  document.getElementById('asOn').value=today;
-  document.getElementById('diffEnd').value=today;
-  document.getElementById('addStart').value=today;
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('asOn').value = today;
+  document.getElementById('diffEnd').value = today;
+  document.getElementById('addStart').value = today;
 
   function switchTab(tab) {
-    activeTab=tab;
-    ['age','diff','add'].forEach(function(t){
-      document.getElementById('panel-'+t).style.display=t===tab?'block':'none';
-      document.getElementById('tab-'+t).className=t===tab?'btn btn-black':'btn btn-white';
+    activeTab = tab;
+    ['age','diff','add'].forEach(t => {
+      document.getElementById('panel-'+t).style.display = t===tab ? 'block' : 'none';
+      document.getElementById('tab-'+t).className = t===tab ? 'btn btn-black' : 'btn btn-white';
     });
-    document.getElementById('output').innerHTML='<div style="padding:28px;text-align:center;color:#6F7B6F;font-style:italic">Select a date to see the result</div>';
+    document.getElementById('output').innerHTML = '<div style="padding:28px;text-align:center;color:#6F7B6F;font-style:italic">Select a date to see the result</div>';
   }
-  function row(k,v,cls) { return '<div class="bd-row"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'; }
+
+  function row(k, v, cls='') { return `<div class="bd-row"><span class="k">${k}</span><span class="v ${cls}">${v}</span></div>`; }
 
   function calcAge() {
-    const dob=parseLocalDate(document.getElementById('dob').value), asOn=parseLocalDate(document.getElementById('asOn').value);
-    if(!dob||!asOn||dayNumber(dob)>dayNumber(asOn)){document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--red);font-weight:700">Enter valid dates. The date of birth cannot be after the As on Date.</div>';return;}
-    let years=asOn.getFullYear()-dob.getFullYear(), months=asOn.getMonth()-dob.getMonth(), days=asOn.getDate()-dob.getDate();
-    if(days<0){months--;days+=new Date(asOn.getFullYear(),asOn.getMonth(),0).getDate();}
-    if(months<0){years--;months+=12;}
-    const totalDays=dayNumber(asOn)-dayNumber(dob), totalWeeks=Math.floor(totalDays/7), totalMonths=years*12+months;
-    function birthdayIn(year){const lastDay=new Date(year,dob.getMonth()+1,0).getDate();return new Date(year,dob.getMonth(),Math.min(dob.getDate(),lastDay));}
-    let nextBirthday=birthdayIn(asOn.getFullYear());
-    if(dayNumber(nextBirthday)<=dayNumber(asOn))nextBirthday=birthdayIn(asOn.getFullYear()+1);
-    const daysToNext=dayNumber(nextBirthday)-dayNumber(asOn);
+    const dob = new Date(document.getElementById('dob').value);
+    const asOn = new Date(document.getElementById('asOn').value);
+    if (isNaN(dob)||isNaN(asOn)||dob>asOn) { document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--red);font-weight:700">Invalid dates</div>'; return; }
+    let yrs=asOn.getFullYear()-dob.getFullYear(), mos=asOn.getMonth()-dob.getMonth(), days=asOn.getDate()-dob.getDate();
+    if(days<0){mos--;const prev=new Date(asOn.getFullYear(),asOn.getMonth(),0);days+=prev.getDate();}
+    if(mos<0){yrs--;mos+=12;}
+    const totalDays=Math.floor((asOn-dob)/(1000*60*60*24));
+    const totalWeeks=Math.floor(totalDays/7);
+    const totalMonths=yrs*12+mos;
+    const nextBday=new Date(asOn.getFullYear(),dob.getMonth(),dob.getDate());
+    if(nextBday<=asOn)nextBday.setFullYear(asOn.getFullYear()+1);
+    const daysToNext=Math.floor((nextBday-asOn)/(1000*60*60*24));
     const zodiac=['Capricorn','Aquarius','Pisces','Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn'];
-    const zodiacDays=[20,19,20,20,21,21,22,23,23,23,22,21], month=dob.getMonth(), day=dob.getDate();
-    const sign=day<=zodiacDays[month]?zodiac[month]:zodiac[month+1];
-    document.getElementById('output').innerHTML='<div class="sec-head">Age as of '+formatDate(asOn)+'</div>'+
-      row('Age',years+' years, '+months+' months, '+days+' days')+
-      row('Total months',totalMonths.toLocaleString('en-IN')+' months')+
-      row('Total weeks',totalWeeks.toLocaleString('en-IN')+' weeks')+
-      row('Total days',totalDays.toLocaleString('en-IN')+' days')+
-      '<div class="sec-head">Upcoming</div>'+row('Next birthday in',daysToNext+' days')+row('Zodiac sign',sign)+
+    const zodiacDays=[20,19,20,20,21,21,22,23,23,23,22,21];
+    const m=dob.getMonth(),d=dob.getDate();
+    const sign=d<=zodiacDays[m]?zodiac[m]:zodiac[m+1];
+    document.getElementById('output').innerHTML =
+      `<div class="sec-head">Age</div>`+
+      row('Age',''+yrs+' years, '+mos+' months, '+days+' days')+
+      row('Total months',''+totalMonths.toLocaleString('en-IN')+' months')+
+      row('Total weeks',''+totalWeeks.toLocaleString('en-IN')+' weeks')+
+      row('Total days',''+totalDays.toLocaleString('en-IN')+' days')+
+      `<div class="sec-head">Upcoming</div>`+
+      row('Next birthday in',''+daysToNext+' days')+
+      row('Zodiac sign',sign)+
       row('Day of birth',dob.toLocaleDateString('en-IN',{weekday:'long'}));
   }
 
   function calcDiff() {
-    const startDate=parseLocalDate(document.getElementById('diffStart').value), endDate=parseLocalDate(document.getElementById('diffEnd').value);
-    if(!startDate||!endDate){document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--red);font-weight:700">Enter both valid dates to calculate the difference.</div>';return;}
-    const reversed=dayNumber(endDate)<dayNumber(startDate), dates=reversed?[endDate,startDate]:[startDate,endDate], from=dates[0], to=dates[1];
-    const first=dayNumber(from), last=dayNumber(to), totalDays=last-first;
-    let years=to.getFullYear()-from.getFullYear(), months=to.getMonth()-from.getMonth(), days=to.getDate()-from.getDate();
-    if(days<0){months--;days+=new Date(to.getFullYear(),to.getMonth(),0).getDate();}
-    if(months<0){years--;months+=12;}
-    let weekdays=0;
-    for(let n=first;n<last;n++){const weekday=dateFromDayNumber(n).getUTCDay();if(weekday!==0&&weekday!==6)weekdays++;}
-    const weekends=totalDays-weekdays, businessOnly=document.getElementById('businessDaysOnly').checked;
-    let result='<div class="sec-head">Difference'+(reversed?' (dates reversed for calculation)':'')+'</div>'+
-      row('Duration',years+' years, '+months+' months, '+days+' days')+row('Calendar days',totalDays.toLocaleString('en-IN'))+
-      row('Weekdays (Mon–Fri)',weekdays.toLocaleString('en-IN'))+row('Weekend days',weekends.toLocaleString('en-IN'));
-    result+=businessOnly?row('Working days (selected)',weekdays.toLocaleString('en-IN'))+row('Working-day basis','Monday to Friday; public holidays included'):row('Total weeks',Math.floor(totalDays/7).toLocaleString('en-IN'))+row('Average months',(totalDays/30.436875).toFixed(1));
-    document.getElementById('output').innerHTML=result;
+    const s=new Date(document.getElementById('diffStart').value);
+    const e=new Date(document.getElementById('diffEnd').value);
+    if(isNaN(s)||isNaN(e)){return;}
+    const swap=e<s;
+    const [from,to]=swap?[e,s]:[s,e];
+    const totalDays=Math.floor((to-from)/(1000*60*60*24));
+    let yrs=to.getFullYear()-from.getFullYear(),mos=to.getMonth()-from.getMonth(),days=to.getDate()-from.getDate();
+    if(days<0){mos--;const prev=new Date(to.getFullYear(),to.getMonth(),0);days+=prev.getDate();}
+    if(mos<0){yrs--;mos+=12;}
+    const weekdays=Array.from({length:totalDays},(_,i)=>{const d=new Date(from);d.setDate(from.getDate()+i);return d.getDay();}).filter(d=>d>0&&d<6).length;
+    document.getElementById('output').innerHTML =
+      `<div class="sec-head">Difference${swap?' (reversed)':''}</div>`+
+      row('Duration',''+yrs+'y '+mos+'m '+days+'d')+
+      row('Total days',''+totalDays.toLocaleString('en-IN'))+
+      row('Weekdays (approx)',''+weekdays.toLocaleString('en-IN'))+
+      row('Weekends',''+Math.floor(totalDays/7)*2+' (approx)')+
+      row('Total weeks',''+Math.floor(totalDays/7))+
+      row('Total months',''+Math.floor(totalDays/30.44).toFixed(1));
   }
 
   function calcAdd() {
-    const startDate=parseLocalDate(document.getElementById('addStart').value), raw=document.getElementById('addDays').value;
-    if(!startDate||raw===''){document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--muted)">Enter a valid start date and number of days.</div>';return;}
-    const days=Number(raw);
-    if(!Number.isSafeInteger(days)||Math.abs(days)>1000000){document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--red);font-weight:700">Enter a whole number between −1,000,000 and 1,000,000.</div>';return;}
-    const result=new Date(startDate);result.setDate(result.getDate()+days);
-    if(isNaN(result.getTime())){document.getElementById('output').innerHTML='<div style="padding:20px;text-align:center;color:var(--red);font-weight:700">The resulting date is outside the supported range.</div>';return;}
-    const label=days<0?'Subtracted '+Math.abs(days)+' days':'Added '+days+' days';
-    document.getElementById('output').innerHTML='<div class="sec-head">'+label+'</div>'+row('Start date',formatDate(startDate))+
-      row('Result date',formatDate(result),'pos')+row('Day of week',result.toLocaleDateString('en-IN',{weekday:'long'}))+
-      row('Days moved',Math.abs(days)+' days '+(days<0?'back':'forward'));
-  }</script>
+    const s=new Date(document.getElementById('addStart').value);
+    const d=parseInt(document.getElementById('addDays').value)||0;
+    if(isNaN(s)){return;}
+    const result=new Date(s);result.setDate(result.getDate()+d);
+    const label=d<0?'Subtracted '+Math.abs(d)+' days':'Added '+d+' days';
+    document.getElementById('output').innerHTML =
+      `<div class="sec-head">${label}</div>`+
+      row('Start date',s.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+
+      row('Result date',result.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}),'pos')+
+      row('Day of week',result.toLocaleDateString('en-IN',{weekday:'long'}))+
+      row('Days moved',''+Math.abs(d)+' days '+(d<0?'back':'forward'));
+  }
+
+  const _mp=document.getElementById('mobilePanel');const _mb=document.getElementById('mobileMenuBtn');const _cb=document.getElementById('closeMobileBtn');
+  if(_mb)_mb.addEventListener('click',()=>{_mp.classList.add('open');document.body.style.overflow='hidden'});
+  if(_cb)_cb.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''});
+  _mp.querySelectorAll('.mobile-link,.mobile-cta').forEach(a=>a.addEventListener('click',()=>{_mp.classList.remove('open');document.body.style.overflow=''}));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){_mp.classList.remove('open');document.body.style.overflow=''}});
+</script>
 <script>
 (function(){var p=document.getElementById('mobilePanel'),b=document.getElementById('mobileMenuBtn');
 if(!p||!b)return;
@@ -593,6 +700,5 @@ sync();
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('open')){var c=document.getElementById('closeMobileBtn');if(c)c.click();b.focus();}});
 })();
 </script>
-<script src="/mobile-menu.js"></script>
 </body>
 </html>
