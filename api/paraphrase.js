@@ -55,7 +55,8 @@ module.exports = async function handler(req, res) {
   }
 
   const instruction = MODE_INSTRUCTIONS[mode] || MODE_INSTRUCTIONS.standard;
-  const lang = String(language).slice(0, 40);
+  const LANG_MAP = { en: "English", hi: "Hindi" };
+  const lang = LANG_MAP[String(language).toLowerCase()] || String(language).slice(0, 40);
 
   const prompt = `You are an expert multilingual paraphrasing assistant.
 
