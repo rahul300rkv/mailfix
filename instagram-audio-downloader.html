@@ -218,7 +218,7 @@ html[data-theme="dark"] .disclaimer{background:#2B1C12;border-color:#9A3412;colo
   <section class="page-hero">
     <div class="page-badge">🎵 Audio & MP3 Extractor</div>
     <h1>Instagram <span class="accent">Audio &amp; MP3</span> Extractor</h1>
-    <p class="page-sub">Fetch audio from public Instagram Reel links via our yt-dlp backend, OR extract clean audio instantly from any video file already on your phone or laptop.</p>
+    <p class="page-sub">Fetch audio from public Instagram Reel links directly from Instagram, OR extract clean audio instantly from any video file already on your phone or laptop.</p>
   </section>
   <section class="tool-wrap" aria-label="Instagram Audio / MP3 Extractor">
     <div class="dl-tabs"><a href="/instagram-video-downloader" class="dl-tab">Instagram Video</a><a href="/instagram-audio-downloader" class="dl-tab active">Instagram Audio</a><a href="/instagram-photo-downloader" class="dl-tab">Instagram Photo</a><a href="/instagram-stories-downloader" class="dl-tab">Instagram Stories</a><a href="/instagram-profile-picture-downloader" class="dl-tab">Instagram Profile Picture</a><a href="/facebook-video-downloader" class="dl-tab">Facebook Video</a><a href="/twitter-video-downloader" class="dl-tab">Twitter Video</a></div>
@@ -306,16 +306,15 @@ html[data-theme="dark"] .disclaimer{background:#2B1C12;border-color:#9A3412;colo
         return;
       }
       st.className = 'status-msg ok';
-      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.';
+      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.' + (d.note ? ' ' + d.note : '');
       const metaHtml = '<div class="res-meta">' +
         (d.thumbnail ? '<img src="' + escHtml(d.thumbnail) + '" alt="Media preview" width="84" height="84" loading="lazy"/>' : '') +
         '<div><div style="font-weight:800;font-size:14.5px">' + escHtml(d.title || 'Ready to Download') + '</div>' +
         (d.author ? '<div style="font-size:12.5px;color:var(--muted);font-weight:700">' + escHtml(d.author) + '</div>' : '') +
         '</div></div>';
       const gridHtml = '<div class="res-grid">' + d.items.map(function(it) {
-        const preview = it.type === 'image'
-          ? '<img src="' + escHtml(it.url) + '" alt="Extracted image" loading="lazy"/>'
-          : (it.thumbnail ? '<img src="' + escHtml(it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
+        const preview = it.type === 'image' ? '<img src="' + escHtml(it.previewUrl || it.url) + '" alt="Extracted image" loading="lazy"/>'
+          : ((it.previewUrl || it.thumbnail) ? '<img src="' + escHtml(it.previewUrl || it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
         const dlHref = it.downloadUrl || it.url;
         return '<div class="res-item">' + preview +
           '<span class="res-qual">' + escHtml(it.quality || it.type) + '</span>' +

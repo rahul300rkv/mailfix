@@ -294,16 +294,15 @@ html[data-theme="dark"] .disclaimer{background:#2B1C12;border-color:#9A3412;colo
         return;
       }
       st.className = 'status-msg ok';
-      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.';
+      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.' + (d.note ? ' ' + d.note : '');
       const metaHtml = '<div class="res-meta">' +
         (d.thumbnail ? '<img src="' + escHtml(d.thumbnail) + '" alt="Media preview" width="84" height="84" loading="lazy"/>' : '') +
         '<div><div style="font-weight:800;font-size:14.5px">' + escHtml(d.title || 'Ready to Download') + '</div>' +
         (d.author ? '<div style="font-size:12.5px;color:var(--muted);font-weight:700">' + escHtml(d.author) + '</div>' : '') +
         '</div></div>';
       const gridHtml = '<div class="res-grid">' + d.items.map(function(it) {
-        const preview = it.type === 'image'
-          ? '<img src="' + escHtml(it.url) + '" alt="Extracted image" loading="lazy"/>'
-          : (it.thumbnail ? '<img src="' + escHtml(it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
+        const preview = it.type === 'image' ? '<img src="' + escHtml(it.previewUrl || it.url) + '" alt="Extracted image" loading="lazy"/>'
+          : ((it.previewUrl || it.thumbnail) ? '<img src="' + escHtml(it.previewUrl || it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
         const dlHref = it.downloadUrl || it.url;
         return '<div class="res-item">' + preview +
           '<span class="res-qual">' + escHtml(it.quality || it.type) + '</span>' +

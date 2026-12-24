@@ -6,18 +6,18 @@
 <title>Instagram Stories Downloader Online Free | MailFix</title>
 <link rel="canonical" href="https://mailfix.vercel.app/instagram-stories-downloader"/>
 <link rel="alternate" hreflang="en-IN" href="https://mailfix.vercel.app/instagram-stories-downloader"/>
-<meta name="description" content="Save public Instagram Stories anonymously using MailFix's yt-dlp backend. Paste the Story link or username to preview videos and photos cleanly."/>
+<meta name="description" content="Save public Instagram Stories anonymously with MailFix. Paste the Story link or username to preview videos and photos cleanly."/>
 <meta name="author" content="Renjit Kumar, MailFix"/>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://mailfix.vercel.app/instagram-stories-downloader"/>
 <meta property="og:title" content="Instagram Stories Downloader Online Free | MailFix"/>
-<meta property="og:description" content="Save public Instagram Stories anonymously using MailFix's yt-dlp backend. Paste the Story link or username to preview videos and photos cleanly."/>
+<meta property="og:description" content="Save public Instagram Stories anonymously with MailFix. Paste the Story link or username to preview videos and photos cleanly."/>
 <meta property="og:image" content="https://mailfix.vercel.app/og-image.png"/>
 <meta property="og:site_name" content="MailFix"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Instagram Stories Downloader Online Free | MailFix"/>
-<meta name="twitter:description" content="Save public Instagram Stories anonymously using MailFix's yt-dlp backend. Paste the Story link or username to preview videos and photos cleanly."/>
+<meta name="twitter:description" content="Save public Instagram Stories anonymously with MailFix. Paste the Story link or username to preview videos and photos cleanly."/>
 <meta name="twitter:image" content="https://mailfix.vercel.app/og-image.png"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mailfix.vercel.app/"},{"@type":"ListItem","position":2,"name":"All Tools","item":"https://mailfix.vercel.app/sitemap"},{"@type":"ListItem","position":3,"name":"Instagram Stories Downloader","item":"https://mailfix.vercel.app/instagram-stories-downloader"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Instagram Stories Downloader","url":"https://mailfix.vercel.app/instagram-stories-downloader","applicationCategory":"MultimediaApplication","operatingSystem":"Any","inLanguage":"en-IN","dateModified":"2026-12-24","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
@@ -218,7 +218,7 @@ html[data-theme="dark"] .disclaimer{background:#2B1C12;border-color:#9A3412;colo
   <section class="page-hero">
     <div class="page-badge">⏳ Instagram Stories</div>
     <h1>Instagram <span class="accent">Stories</span> Downloader</h1>
-    <p class="page-sub">Paste a public Instagram Story URL or username to fetch photo and video Stories through our yt-dlp extraction backend without logging in.</p>
+    <p class="page-sub">Paste a public Instagram Story URL or username to fetch photo and video Stories when a cookie-enabled Vercel yt-dlp endpoint is attached (Meta requires login cookies for Stories).</p>
   </section>
   <section class="tool-wrap" aria-label="Instagram Stories Downloader">
     <div class="dl-tabs"><a href="/instagram-video-downloader" class="dl-tab">Instagram Video</a><a href="/instagram-audio-downloader" class="dl-tab">Instagram Audio</a><a href="/instagram-photo-downloader" class="dl-tab">Instagram Photo</a><a href="/instagram-stories-downloader" class="dl-tab active">Instagram Stories</a><a href="/instagram-profile-picture-downloader" class="dl-tab">Instagram Profile Picture</a><a href="/facebook-video-downloader" class="dl-tab">Facebook Video</a><a href="/twitter-video-downloader" class="dl-tab">Twitter Video</a></div>
@@ -294,16 +294,15 @@ html[data-theme="dark"] .disclaimer{background:#2B1C12;border-color:#9A3412;colo
         return;
       }
       st.className = 'status-msg ok';
-      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.';
+      st.textContent = 'Found ' + d.items.length + ' downloadable item(s) via ' + (d.engine || 'extractor') + '.' + (d.note ? ' ' + d.note : '');
       const metaHtml = '<div class="res-meta">' +
         (d.thumbnail ? '<img src="' + escHtml(d.thumbnail) + '" alt="Media preview" width="84" height="84" loading="lazy"/>' : '') +
         '<div><div style="font-weight:800;font-size:14.5px">' + escHtml(d.title || 'Ready to Download') + '</div>' +
         (d.author ? '<div style="font-size:12.5px;color:var(--muted);font-weight:700">' + escHtml(d.author) + '</div>' : '') +
         '</div></div>';
       const gridHtml = '<div class="res-grid">' + d.items.map(function(it) {
-        const preview = it.type === 'image'
-          ? '<img src="' + escHtml(it.url) + '" alt="Extracted image" loading="lazy"/>'
-          : (it.thumbnail ? '<img src="' + escHtml(it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
+        const preview = it.type === 'image' ? '<img src="' + escHtml(it.previewUrl || it.url) + '" alt="Extracted image" loading="lazy"/>'
+          : ((it.previewUrl || it.thumbnail) ? '<img src="' + escHtml(it.previewUrl || it.thumbnail) + '" alt="Video preview" loading="lazy"/>' : '');
         const dlHref = it.downloadUrl || it.url;
         return '<div class="res-item">' + preview +
           '<span class="res-qual">' + escHtml(it.quality || it.type) + '</span>' +
