@@ -56,6 +56,13 @@
     {t:'📷 QR Code & PhonePe / UPI QR Generator',u:'/qr-generator',c:'Client Tool',k:'qr code upi phonepe gpay wifi vcard'},
     {t:'🔧 JSON Formatter, Validator & CSV/YAML',u:'/json-tools',c:'Developer',k:'json format validate minify csv yaml'},
     {t:'🔍 Free Keyword Planner & Google Suggest Miner',u:'/keyword-planner',c:'SEO Tool',k:'keyword planner google autocomplete suggestqueries mulank youtube csv'},
+    {t:'🎬 Instagram Reels & Video Downloader',u:'/instagram-video-downloader',c:'Social Video',k:'instagram reels video downloader mp4 fastvideosave'},
+    {t:'🎵 Instagram Audio & MP3 Extractor',u:'/instagram-audio-downloader',c:'Social Video',k:'instagram audio mp3 extractor video to wav local'},
+    {t:'🖼️ Instagram Photo & Carousel Downloader',u:'/instagram-photo-downloader',c:'Social Video',k:'instagram photo carousel downloader jpg hd'},
+    {t:'⏳ Instagram Stories Downloader',u:'/instagram-stories-downloader',c:'Social Video',k:'instagram stories downloader anonymous'},
+    {t:'👤 Instagram Profile Picture (DP) Downloader',u:'/instagram-profile-picture-downloader',c:'Social Video',k:'instagram profile picture dp downloader hd'},
+    {t:'📘 Facebook Video & Reel Downloader',u:'/facebook-video-downloader',c:'Social Video',k:'facebook video reel downloader hd mp4 fb.watch'},
+    {t:'𝕏 Twitter / X Video & GIF Downloader',u:'/twitter-video-downloader',c:'Social Video',k:'twitter x video gif photo downloader mp4'},
     {t:'📧 Hinglish AI Email Fixer',u:'/',c:'AI Writing',k:'email fixer rewrite polite formal'},
     {t:'🔤 Hinglish to English Email Converter',u:'/hinglish-to-english-email-converter',c:'Email Guide',k:'hinglish to english email converter template'},
     {t:'🗓️ Leave Application Email (Hinglish)',u:'/leave-application-email-hinglish',c:'Email Guide',k:'leave application email hinglish sick urgent manager'},
@@ -244,6 +251,14 @@
       '<a href="/ip-lookup" class="mobile-menu-link">🌐 IP &amp; Geo Lookup</a>'+
       '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
       '<a href="/keyword-planner" class="mobile-menu-link">🔍 Keyword Planner</a>'+
+      '<p class="mobile-menu-section">Social Media Savers</p>'+
+      '<a href="/instagram-video-downloader" class="mobile-menu-link">🎬 IG Reels &amp; Video</a>'+
+      '<a href="/instagram-audio-downloader" class="mobile-menu-link">🎵 IG Audio / MP3</a>'+
+      '<a href="/instagram-photo-downloader" class="mobile-menu-link">🖼️ IG Photo &amp; Carousel</a>'+
+      '<a href="/instagram-stories-downloader" class="mobile-menu-link">⏳ IG Stories</a>'+
+      '<a href="/instagram-profile-picture-downloader" class="mobile-menu-link">👤 IG Profile DP</a>'+
+      '<a href="/facebook-video-downloader" class="mobile-menu-link">📘 Facebook Video</a>'+
+      '<a href="/twitter-video-downloader" class="mobile-menu-link">𝕏 Twitter / X Video</a>'+
       '<p class="mobile-menu-section">AI Tools</p>'+
       '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+
       '<a href="/hinglish-to-english-email-converter" class="mobile-menu-link">🔤 Hinglish Email Guide</a>'+

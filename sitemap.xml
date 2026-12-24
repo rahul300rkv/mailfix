@@ -582,4 +582,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url><loc>https://mailfix.vercel.app/instagram-video-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/instagram-audio-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/instagram-photo-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/instagram-stories-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/instagram-profile-picture-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/facebook-video-downloader</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mailfix.vercel.app/twitter-video-downloader</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
