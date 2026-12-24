@@ -647,9 +647,7 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
   function printLetter() {
     if (!lastLetter) return;
     const win = window.open('', '_blank');
-    win.document.write(`<!DOCTYPE html><html><head><title>Sarkari Letter Generator India: Bank, Police &amp; RTI | MailFix</title><style>body{font-family:'Times New Roman',serif;font-size:14pt;line-height:1.8;margin:2cm;color:#1E1317}pre{white-space:pre-wrap;font-family:inherit;font-size:inherit}@media print{body{margin:1.5cm}}</style><link rel="sitemap" type="application/xml" title="Sitemap" href="https://mailfix.vercel.app/sitemap.xml"/>
-</head><body><pre>${lastLetter}</pre><script src="/mobile-menu.js"></script>
-</body></html>`);
+    win.document.write(`<!DOCTYPE html><html><head><title>Sarkari Letter Generator India: Bank, Police &amp; RTI | MailFix</title><style>body{font-family:'Times New Roman',serif;font-size:14pt;line-height:1.8;margin:2cm;color:#1E1317}pre{white-space:pre-wrap;font-family:inherit;font-size:inherit}@media print{body{margin:1.5cm}}</style></head><body><pre>${lastLetter}</pre></body></html>`);
     win.document.close(); win.print();
   }</script>
 <script>
@@ -661,5 +659,6 @@ sync();
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('open')){var c=document.getElementById('closeMobileBtn');if(c)c.click();b.focus();}});
 })();
 </script>
+<script src="/mobile-menu.js" defer></script>
 </body>
 </html>

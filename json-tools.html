@@ -546,19 +546,10 @@ details[open] .faq-arrow{transform:rotate(180deg);background:var(--green-xs)}
         const info=`✓ Valid JSON
 
 Type: ${Array.isArray(p)?'Array ('+p.length+' items)':'Object'}
-${keys.length?'Keys: '+keys.join(', ')+'
-':''}Characters: ${raw.length}
+${keys.length?'Keys: '+keys.join(', ')+'\n':''}Characters: ${raw.length}
 Depth: ${getDepth(p)}`;
         out.textContent=info;out.className='json-output success';setStatus('✓ Valid','valid');
-      }catch(e){out.textContent='✗ Invalid JSON
-
-'+e.message+'
-
-Common issues:
-• Missing quotes around keys
-• Trailing commas
-• Single quotes instead of double quotes
-• Unclosed brackets';out.className='json-output error-text';setStatus('✗ Invalid','invalid');}
+      }catch(e){out.textContent='✗ Invalid JSON\n\n'+e.message+'\n\nCommon issues:\n• Missing quotes around keys\n• Trailing commas\n• Single quotes instead of double quotes\n• Unclosed brackets';out.className='json-output error-text';setStatus('✗ Invalid','invalid');}
 
     } else if(currentTab==='convert') {
       if(raw.startsWith('[') || raw.startsWith('{')) {
@@ -566,14 +557,12 @@ Common issues:
           const p=JSON.parse(raw);
           const arr=Array.isArray(p)?p:[p];
           const keys=[...new Set(arr.flatMap(o=>Object.keys(o)))];
-          const csv=[keys.join(','),...arr.map(r=>keys.map(k=>{const v=r[k]??'';return typeof v==='string'&&v.includes(',')? '"'+v+'"':v;}).join(','))].join('
-');
+          const csv=[keys.join(','),...arr.map(r=>keys.map(k=>{const v=r[k]??'';return typeof v==='string'&&v.includes(',')? '"'+v+'"':v;}).join(','))].join('\n');
           out.textContent=csv;out.className='json-output';setStatus('✓ JSON → CSV','valid');
         }catch(e){out.textContent='Error: '+e.message;out.className='json-output error-text';setStatus('✗ Error','invalid');}
       } else {
         try{
-          const lines=raw.trim().split('
-');const headers=lines[0].split(',').map(h=>h.trim());
+          const lines=raw.trim().split('\n');const headers=lines[0].split(',').map(h=>h.trim());
           const result=lines.slice(1).map(line=>{const vals=line.split(',');return Object.fromEntries(headers.map((h,i)=>([h,(vals[i]||'').trim()])));});
           out.textContent=JSON.stringify(result,null,2);out.className='json-output';setStatus('✓ CSV → JSON','valid');
         }catch(e){out.textContent='Error: '+e.message;out.className='json-output error-text';setStatus('✗ Error','invalid');}
@@ -585,13 +574,8 @@ Common issues:
       try{
         const a=JSON.parse(raw),b=JSON.parse(raw2);
         const diff=diffObjects(a,b);
-        if(diff.length===0){out.textContent='✓ Identical
-
-Both JSON objects are identical.';out.className='json-output success';setStatus('✓ Identical','valid');}
-        else{out.textContent='Differences found:
-
-'+diff.join('
-');out.className='json-output error-text';setStatus(diff.length+' differences','invalid');}
+        if(diff.length===0){out.textContent='✓ Identical\n\nBoth JSON objects are identical.';out.className='json-output success';setStatus('✓ Identical','valid');}
+        else{out.textContent='Differences found:\n\n'+diff.join('\n');out.className='json-output error-text';setStatus(diff.length+' differences','invalid');}
       }catch(e){out.textContent='Error: '+e.message;out.className='json-output error-text';setStatus('✗ Parse error','invalid');}
     }
   }
@@ -606,9 +590,7 @@ Both JSON objects are identical.';out.className='json-output success';setStatus(
       if(!(k in a)){diffs.push('+ Added: '+p+' = '+JSON.stringify(b[k]));}
       else if(!(k in b)){diffs.push('- Removed: '+p);}
       else if(typeof a[k]==='object'&&a[k]!==null&&typeof b[k]==='object'){diffs.push(...diffObjects(a[k],b[k],p));}
-      else if(JSON.stringify(a[k])!==JSON.stringify(b[k])){diffs.push('~ Changed: '+p+'
-  Before: '+JSON.stringify(a[k])+'
-  After:  '+JSON.stringify(b[k]));}
+      else if(JSON.stringify(a[k])!==JSON.stringify(b[k])){diffs.push('~ Changed: '+p+'\n  Before: '+JSON.stringify(a[k])+'\n  After:  '+JSON.stringify(b[k]));}
     }
     return diffs;
   }
