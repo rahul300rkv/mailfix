@@ -1004,3 +1004,23 @@ pre,.geo-box{max-width:100%;overflow-x:auto}
   .hero h1,h1{overflow-wrap:break-word}
 }
 .mf-scroll-x{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+/* MailFix All-in-One Nav Links */
+nav[aria-label="Primary"] .nav-direct{display:inline-flex;align-items:center;padding:7px 9px;border-radius:8px;font-size:13.5px;font-weight:700;color:#525D52;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+nav[aria-label="Primary"] .nav-direct:hover{color:#1E1317;background:#EAEEE7}
+html[data-theme="dark"] nav[aria-label="Primary"] .nav-direct{color:#C2B6BA}
+html[data-theme="dark"] nav[aria-label="Primary"] .nav-direct:hover{color:#F4EFEF;background:#2B1F24}
+nav[aria-label="Primary"] .nav-trigger{white-space:nowrap;padding:7px 9px;font-size:13.5px}
+@media(max-width:1180px)and (min-width:961px){
+  nav[aria-label="Primary"] .nav-trigger,
+  nav[aria-label="Primary"] .nav-direct{padding:6px 6px;font-size:12.5px}
+}
+@media(max-width:960px){
+  nav[aria-label="Primary"] .nav-links,
+  nav[aria-label="Primary"] .nav-cta{display:none!important}
+  .mobile-menu-toggle{display:inline-flex!important}
+  .mobile-menu-panel{display:block}
+}
+@media(min-width:961px){
+  .mobile-menu-toggle,.mobile-toggle,.hamburger,.mobile-menu-panel,.mobile-panel{display:none!important}
+}

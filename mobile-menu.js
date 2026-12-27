@@ -230,59 +230,72 @@
       '<button type="button" class="mobile-menu-close" id="closeMobileBtn" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'+
       '</div>'+
       '<div class="mobile-menu-body">'+
-      '<a href="/#main-tool" class="mobile-menu-cta">Fix Email Free →</a>'+
+      '<a href="/sitemap" class="mobile-menu-cta">Explore All Tools →</a>'+
       '<button type="button" class="mobile-menu-search" data-open-search="1">🔍 Search All MailFix Tools</button>'+
-      '<p class="mobile-menu-section">100% Client-Side PDF &amp; Image</p>'+
-      '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Format &amp; Maker</a>'+
-      '<a href="/video-to-gif" class="mobile-menu-link">🎞️ Video to GIF (Size Cap)</a>'+
-      '<a href="/video-trimmer" class="mobile-menu-link">✂️ Video Trimmer</a>'+
-      '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
-      '<a href="/image-to-prompt" class="mobile-menu-link">✨ Image to Prompt</a>'+
-      '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
-      '<a href="/image-converter" class="mobile-menu-link">🔄 Image Converter</a>'+
-      '<a href="/image-resizer" class="mobile-menu-link">📐 Image Resizer</a>'+
+      '<a href="/" class="mobile-menu-link">🏠 Home</a>'+
+      '<a href="/about" class="mobile-menu-link">ℹ️ About MailFix</a>'+
+      '<p class="mobile-menu-section">Writing &amp; Communication</p>'+
+      '<a href="/" class="mobile-menu-link">📧 Hinglish Email Converter</a>'+
+      '<a href="/hr-email-generator" class="mobile-menu-link">✉️ HR Email Generator</a>'+
+      '<a href="/leave-application-email-hinglish" class="mobile-menu-link">🗓️ Leave Application Email</a>'+
+      '<a href="/job-application" class="mobile-menu-link">🎓 Job Application Writer</a>'+
+      '<a href="/resignation" class="mobile-menu-link">🚪 Resignation Letter Kit</a>'+
+      '<a href="/salary-hike-request-email-india" class="mobile-menu-link">📈 Salary Hike Email</a>'+
+      '<a href="/paraphrase" class="mobile-menu-link">✍️ Paraphrase Tool</a>'+
+      '<a href="/whatsapp-dhanda" class="mobile-menu-link">📱 WhatsApp Business Writer</a>'+
+      '<a href="/sarkari-letter" class="mobile-menu-link">🏛️ Sarkari Letter Generator</a>'+
+      '<p class="mobile-menu-section">Finance, Tax &amp; Business</p>'+
+      '<a href="/itr-calculator" class="mobile-menu-link">📊 Income Tax Calculator</a>'+
+      '<a href="/hra-calculator" class="mobile-menu-link">🏠 HRA Calculator</a>'+
+      '<a href="/gst-invoice" class="mobile-menu-link">🧾 GST Invoice Generator</a>'+
+      '<a href="/form-12bb" class="mobile-menu-link">📝 Form 12BB Generator</a>'+
+      '<a href="/rent-receipt" class="mobile-menu-link">📄 Rent Receipt Generator</a>'+
+      '<a href="/emi-calculator" class="mobile-menu-link">💳 EMI Calculator</a>'+
+      '<a href="/sip-calculator" class="mobile-menu-link">📈 SIP &amp; Step-Up Calculator</a>'+
+      '<a href="/loan-prepayment-calculator" class="mobile-menu-link">📉 Loan Prepayment</a>'+
+      '<a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a>'+
+      '<a href="/nps-calculator" class="mobile-menu-link">🏦 NPS Calculator</a>'+
+      '<a href="/gratuity-calculator" class="mobile-menu-link">💰 Gratuity Calculator</a>'+
+      '<p class="mobile-menu-section">Salary, Career &amp; Workplace</p>'+
+      '<a href="/ctc-calculator" class="mobile-menu-link">💰 CTC to In-Hand Calculator</a>'+
+      '<a href="/increment-calculator" class="mobile-menu-link">📈 Salary Increment Calculator</a>'+
+      '<a href="/salary-breakup-calculator" class="mobile-menu-link">🧾 Salary Breakup</a>'+
+      '<a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a>'+
+      '<a href="/job-offer-comparison" class="mobile-menu-link">⚖️ Job Offer Comparison</a>'+
+      '<a href="/city-compare" class="mobile-menu-link">🏙️ City Salary Comparison</a>'+
+      '<a href="/notice-period-calculator" class="mobile-menu-link">📅 Notice Period Buyout</a>'+
+      '<a href="/leave-encashment" class="mobile-menu-link">🏖️ Leave Encashment</a>'+
+      '<a href="/full-and-final-settlement" class="mobile-menu-link">✅ F&amp;F Settlement</a>'+
+      '<a href="/retirement-calculator" class="mobile-menu-link">🌅 Retirement Calculator</a>'+
+      '<p class="mobile-menu-section">PDF &amp; Document Tools</p>'+
       '<a href="/merge-pdf" class="mobile-menu-link">📑 Merge PDF</a>'+
       '<a href="/split-pdf" class="mobile-menu-link">✂️ Split PDF</a>'+
       '<a href="/compress-pdf" class="mobile-menu-link">🗜️ Compress PDF</a>'+
       '<a href="/image-to-pdf" class="mobile-menu-link">🗂️ Images to PDF</a>'+
       '<a href="/pdf-to-image" class="mobile-menu-link">📄 PDF to Images</a>'+
-      '<a href="/cgpa-to-percentage" class="mobile-menu-link">🎓 CGPA to Percentage</a>'+
-      '<a href="/photo-resizer" class="mobile-menu-link">📐 Exam Photo Resizer</a>'+
-      '<a href="/ip-lookup" class="mobile-menu-link">🌐 IP &amp; Geo Lookup</a>'+
-      '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Maker</a>'+
-      '<a href="/keyword-planner" class="mobile-menu-link">🔍 Keyword Planner</a>'+
-      '<p class="mobile-menu-section">Social Media Savers</p>'+
+      '<a href="/json-tools" class="mobile-menu-link">🔧 JSON &amp; CSV Tools</a>'+
+      '<p class="mobile-menu-section">Image &amp; Video Utilities</p>'+
+      '<a href="/image-compressor" class="mobile-menu-link">🖼️ Image Compressor</a>'+
+      '<a href="/image-converter" class="mobile-menu-link">🔄 Image Converter</a>'+
+      '<a href="/image-resizer" class="mobile-menu-link">📐 Image Resizer</a>'+
+      '<a href="/photo-resizer" class="mobile-menu-link">🪪 Photo &amp; Signature Resizer</a>'+
+      '<a href="/remove-background" class="mobile-menu-link">🪄 Background Remover</a>'+
+      '<a href="/image-to-prompt" class="mobile-menu-link">✨ Image to Prompt (AI)</a>'+
+      '<a href="/qr-generator" class="mobile-menu-link">📷 QR &amp; UPI QR Generator</a>'+
+      '<a href="/video-trimmer" class="mobile-menu-link">✂️ Video Trimmer</a>'+
+      '<a href="/video-to-gif" class="mobile-menu-link">🎞️ Video to GIF</a>'+
       '<a href="/instagram-video-downloader" class="mobile-menu-link">🎬 IG Reels &amp; Video</a>'+
-      '<a href="/instagram-audio-downloader" class="mobile-menu-link">🎵 IG Audio / MP3</a>'+
-      '<a href="/instagram-photo-downloader" class="mobile-menu-link">🖼️ IG Photo &amp; Carousel</a>'+
-      '<a href="/instagram-stories-downloader" class="mobile-menu-link">⏳ IG Stories</a>'+
-      '<a href="/instagram-profile-picture-downloader" class="mobile-menu-link">👤 IG Profile DP</a>'+
+      '<a href="/instagram-audio-downloader" class="mobile-menu-link">🎵 IG Audio / WAV</a>'+
       '<a href="/facebook-video-downloader" class="mobile-menu-link">📘 Facebook Video</a>'+
       '<a href="/twitter-video-downloader" class="mobile-menu-link">𝕏 Twitter / X Video</a>'+
-      '<p class="mobile-menu-section">AI Tools</p>'+
-      '<a href="/" class="mobile-menu-link">📧 Email Fixer</a>'+
-      '<a href="/hinglish-to-english-email-converter" class="mobile-menu-link">🔤 Hinglish Email Guide</a>'+
-      '<a href="/leave-application-email-hinglish" class="mobile-menu-link">🗓️ Leave Email (Hinglish)</a>'+
-      '<a href="/salary-hike-request-email-india" class="mobile-menu-link">📈 Hike Request Email</a>'+
-      '<a href="/resignation-email-with-notice-period-india" class="mobile-menu-link">📄 Resignation Notice Email</a>'+
-      '<a href="/hr-email-generator" class="mobile-menu-link">✉️ HR Email Generator</a>'+
-      '<a href="/job-application" class="mobile-menu-link">🎓 Job Application</a>'+
-      '<a href="/sarkari-letter" class="mobile-menu-link">🏛️ Sarkari Letter</a>'+
-      '<a href="/resignation" class="mobile-menu-link">🚪 Resignation Kit</a>'+
-      '<a href="/whatsapp-dhanda" class="mobile-menu-link">📱 WhatsApp Dhanda</a>'+
-      '<a href="/paraphrase" class="mobile-menu-link">✍️ Paraphrase Tool</a>'+
-      '<p class="mobile-menu-section">Calculators &amp; Guides</p>'+
-      '<a href="/ctc-calculator" class="mobile-menu-link">💰 CTC to In-Hand</a>'+
-      '<a href="/itr-calculator" class="mobile-menu-link">📊 ITR / Tax</a>'+
-      '<a href="/hra-calculator" class="mobile-menu-link">🏠 HRA Exemption</a>'+
-      '<a href="/sip-calculator" class="mobile-menu-link">📈 SIP &amp; Step-Up Calculator</a>'+
-      '<a href="/emi-calculator" class="mobile-menu-link">💳 EMI Calculator</a>'+
-      '<a href="/loan-prepayment-calculator" class="mobile-menu-link">📉 Loan Prepayment Sliders</a>'+
-      '<a href="/8th-pay-commission-tools" class="mobile-menu-link">📘 8th CPC Tools &amp; Guides</a>'+
-      '<a href="/pf-calculator" class="mobile-menu-link">🏦 EPF Calculator</a>'+
-      '<a href="/salary-slip-calculator" class="mobile-menu-link">📄 Salary Slip Generator</a>'+
-      '<a href="/rent-receipt" class="mobile-menu-link">📄 Rent Receipt</a>'+
-      '<a href="/sitemap" class="mobile-menu-link">🗺️ View All Tools & Guides</a>'+
+      '<p class="mobile-menu-section">Utilities &amp; Guides</p>'+
+      '<a href="/date-calculator" class="mobile-menu-link">📅 Date &amp; Age Calculator</a>'+
+      '<a href="/health-calculator" class="mobile-menu-link">❤️ Health Calculator</a>'+
+      '<a href="/cgpa-to-percentage" class="mobile-menu-link">🎓 CGPA Calculator</a>'+
+      '<a href="/ip-lookup" class="mobile-menu-link">🌐 IP Lookup</a>'+
+      '<a href="/keyword-planner" class="mobile-menu-link">🔍 Keyword Planner</a>'+
+      '<a href="/8th-pay-commission-tools" class="mobile-menu-link">📘 8th CPC Hub</a>'+
+      '<a href="/sitemap" class="mobile-menu-link">🗺️ Browse All Tools &amp; Guides</a>'+
       '</div>';
     document.body.appendChild(panel);
     var close=panel.querySelector('#closeMobileBtn');

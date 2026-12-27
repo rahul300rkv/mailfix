@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>MailFix: Free Tools &amp; Salary Calculators for Indian Professionals</title>
+    <title>MailFix – Free Online Tools, Calculators &amp; AI Writing Utilities</title>
     <link>https://mailfix.vercel.app/</link>
-    <description>Latest salary calculators, career tools, tax exemption calculators, and formal letter templates for Indian salaried professionals.</description>
+    <description>Updates on free online tools, salary and tax calculators, PDF and image utilities, video tools, AI writing helpers and guides from MailFix.</description>
     <language>en-in</language>
     <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://mailfix.vercel.app/rss.xml" rel="self" type="application/rss+xml"/>
