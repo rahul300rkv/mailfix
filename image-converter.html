@@ -265,7 +265,27 @@ footer a:hover{color:#ff6b2b}
 </div>
 <div id="status" class="status">Select or drop images to convert between JPG, PNG, and WebP locally.</div>
 <div id="imgGrid" class="img-grid"></div></div>
-      <section class="faq">
+      
+<section class="mf-kw-guide" style="max-width:960px;margin:28px auto;padding:24px;background:#fff;border:2px solid #1E1317;border-radius:14px;box-shadow:3px 3px 0 #1E1317;color:#1E1317">
+  <h2 style="font-size:20px;font-weight:800;margin:0 0 10px;line-height:1.3">Choosing the Right Format Pair (PNG, JPG & WebP)</h2>
+  <p style="font-size:14.5px;color:#3E4A3E;line-height:1.65;margin:0 0 16px">Converting locally avoids uploading private IDs, receipts, or design assets to third-party servers.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+    <div style="background:#F7F9F5;border:1.5px solid #C8D1C4;border-radius:10px;padding:14px">
+      <h3 style="font-size:14.5px;font-weight:800;margin:0 0 6px;color:#1E1317">PNG to JPG</h3>
+      <p style="font-size:13.5px;line-height:1.55;color:#3E4A3E;margin:0">Great for shrinking large screenshots or photos. Note that JPG does not support transparency—any transparent pixels turn solid white.</p>
+    </div>
+    <div style="background:#F7F9F5;border:1.5px solid #C8D1C4;border-radius:10px;padding:14px">
+      <h3 style="font-size:14.5px;font-weight:800;margin:0 0 6px;color:#1E1317">WebP to JPG / PNG</h3>
+      <p style="font-size:13.5px;line-height:1.55;color:#3E4A3E;margin:0">WebP saves bandwidth on websites, but older desktop apps and government upload forms often reject it. Convert to JPG for maximum compatibility.</p>
+    </div>
+    <div style="background:#F7F9F5;border:1.5px solid #C8D1C4;border-radius:10px;padding:14px">
+      <h3 style="font-size:14.5px;font-weight:800;margin:0 0 6px;color:#1E1317">Browser format support note</h3>
+      <p style="font-size:13.5px;line-height:1.55;color:#3E4A3E;margin:0">Support for phone formats like HEIC depends on your browser/OS. If a file won't decode locally, export it as JPG/PNG from your phone's Photos app first.</p>
+    </div>
+  </div>
+  <p style="font-size:13.5px;color:#3E4A3E;margin:16px 0 0;line-height:1.6">Related tools: <a href="/image-compressor" style="font-weight:700;color:#1E1317;text-decoration:underline">Image Compressor</a> · <a href="/image-to-pdf" style="font-weight:700;color:#1E1317;text-decoration:underline">Images to PDF</a> · <a href="/remove-background" style="font-weight:700;color:#1E1317;text-decoration:underline">AI Background Remover</a>.</p>
+</section>
+<section class="faq">
         <div class="geo-box"><strong>Quick Summary — Image Converter Online Free – JPG, PNG &amp; WebP:</strong> Yes, for websites and blogs WebP files are typically 25–45% smaller than JPG/PNG at matching visual quality while still supporting transparency.</div>
 <h2>Frequently asked questions</h2>
         <details><summary>Should I convert PNG/JPG images to WebP?</summary><p>Yes, for websites and blogs WebP files are typically 25–45% smaller than JPG/PNG at matching visual quality while still supporting transparency.</p></details><details><summary>What happens to transparent areas when converting PNG to JPG?</summary><p>JPEG does not support transparency, so transparent pixels are filled cleanly with the Background Fill color you choose (white by default).</p></details><details><summary>Are converted images uploaded anywhere?</summary><p>No. Conversion uses HTML5 Canvas directly inside your browser and packages ZIP downloads via client-side JSZip.</p></details>
